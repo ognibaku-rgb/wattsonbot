@@ -6,7 +6,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-ancestors 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>TeslaMate Alternative — Tesla Alerts Without a Server | WattsonBot</title>
 <meta name="description" content="Looking for a TeslaMate alternative without a VPS, Docker or maintenance? WattsonBot delivers the same Tesla alerts — charging, battery, TPMS, drives — straight to Telegram. Hosted for you, live in 5 minutes, $5/month.">
@@ -395,14 +395,6 @@
   }
 </style>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SCG2HR7EJV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-SCG2HR7EJV');
-</script>
 </head>
 <body>
 
@@ -608,11 +600,6 @@
   document.getElementById('lang-ru').addEventListener('click', () => { location.href = 'ru/teslamate-alternative.html'; });
 
   // Named CTA click tracking (distinct from the generic GA4 "click" auto-event)
-  document.addEventListener('click', function (e) {
-    var el = e.target.closest('[data-cta]');
-    if (!el) return;
-    gtag('event', 'click_start_bot', { cta_location: 'tm_alt_' + el.getAttribute('data-cta') });
-  });
 </script>
 
 </body>
