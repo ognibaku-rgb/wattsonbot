@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://wattsonbot.org/legal/terms-2026-12.html">
+<link rel="alternate" hreflang="en" href="https://wattsonbot.org/legal/terms-2026-12.html" />
+<link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/legal/terms-2026-12.html" />
+<link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/legal/terms-2026-12.html" />
+<title>WattsonBot Terms of Service (terms-2026-12)</title>
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WattsonBot Terms of Service">
+<meta name="twitter:description" content="How WattsonBot collects, stores, and protects your data.">
+<meta name="twitter:image" content="https://wattsonbot.org/og-image.jpg">
+<meta name="twitter:image:alt" content="WattsonBot Terms of Service">
+<style>
+  :root {
+    --bg: #ffffff; --bg-alt: #f5f5f7; --bg-dark: #1a2240;
+    --ink: #1d1d1f; --ink-mute: #6e6e73; --ink-faint: #86868b;
+    --line: #d2d2d7; --accent: #e9a431; --accent-hover: #f0b13f;
+    --radius: 18px; --maxw: 1240px; --doc-maxw: 720px;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.01em; line-height: 1.6;
+  }
+  ::selection { background: var(--ink); color: var(--bg); }
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,.72);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0,0,0,.08);
+  }
+  .nav-inner {
+    max-width: var(--maxw); margin: 0 auto;
+    padding: 0 22px; height: 52px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 14px;
+  }
+  .nav-brand {
+    display: flex; align-items: center; gap: 8px;
+    font-weight: 600; letter-spacing: -0.02em;
+    text-decoration: none; color: var(--ink);
+  }
+  .nav-logo { width: 28px; height: 28px; border-radius: 7px; overflow: hidden; display: block; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+  .nav-logo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .nav-right { display: flex; align-items: center; gap: 18px; font-size: 13px; }
+  .lang { display: flex; gap: 4px; color: var(--ink-mute); }
+  .lang button { background: none; border: none; cursor: pointer; font: inherit; color: inherit; padding: 2px 6px; border-radius: 6px; }
+  .lang button.on { color: var(--ink); font-weight: 600; }
+  .nav-home { color: var(--ink-mute); text-decoration: none; font-size: 13px; transition: color .2s; }
+  .nav-home:hover { color: var(--ink); }
+  .page-hero {
+    padding: 72px 22px 52px; text-align: center; background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--ink-faint); font-weight: 600; margin-bottom: 14px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .page-hero h1 {
+    font-size: clamp(32px, 4vw, 52px); line-height: 1.1;
+    letter-spacing: -0.028em; font-weight: 700; margin: 0 0 10px;
+  }
+  .page-hero .updated {
+    font-size: 13px; color: var(--ink-faint);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.02em;
+  }
+  .doc-body { max-width: var(--doc-maxw); margin: 0 auto; padding: 0 22px; }
+  .doc-lang { padding: 60px 0 80px; }
+  .doc-lang + .doc-lang { border-top: 1px solid var(--line); }
+  .doc-body h2 {
+    font-size: 18px; font-weight: 600; letter-spacing: -0.015em;
+    color: var(--ink); margin: 40px 0 10px; line-height: 1.3;
+  }
+  .doc-body h2:first-of-type { margin-top: 0; }
+  .doc-body p { font-size: 16px; color: var(--ink-mute); line-height: 1.65; margin: 0 0 16px; }
+  .doc-body ul { margin: 0 0 16px; padding-left: 0; list-style: none; }
+  .doc-body ul li { font-size: 16px; color: var(--ink-mute); line-height: 1.6; padding: 5px 0 5px 20px; position: relative; }
+  .doc-body ul li::before { content: "–"; position: absolute; left: 0; color: var(--accent); }
+  .doc-body a { color: var(--accent); text-decoration: none; }
+  .doc-body a:hover { text-decoration: underline; }
+  code {
+    background: var(--bg-alt); border: 1px solid var(--line);
+    padding: 1px 6px; border-radius: 5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85em; color: var(--ink);
+  }
+  footer {
+    background: #f5f5f7; padding: 70px 22px 30px;
+    border-top: 1px solid rgba(0,0,0,.06);
+    font-size: 12px; color: var(--ink-mute); line-height: 1.6;
+  }
+  .foot-inner { max-width: var(--maxw); margin: 0 auto; }
+  .foot-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px; padding-bottom: 40px;
+    border-bottom: 1px solid rgba(0,0,0,.08);
+  }
+  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top a { display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0; }
+  .foot-top a:hover { color: var(--ink); }
+  .foot-top p { margin: 8px 0 0; max-width: 36ch; }
+  .foot-bottom { display: flex; justify-content: space-between; padding-top: 24px; flex-wrap: wrap; gap: 16px; }
+  @media (max-width: 700px) {
+    .page-hero { padding: 52px 18px 36px; }
+    .doc-body { padding: 0 18px; }
+    .doc-lang { padding: 44px 0 56px; }
+    .foot-top { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 420px) {
+    .nav-home { display: none; }
+    .foot-top { grid-template-columns: 1fr; }
+    .foot-bottom { flex-direction: column; gap: 6px; }
+  }
+
+  .doc-body table { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 15px; }
+  .doc-body th, .doc-body td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink-mute); }
+  .doc-body th { color: var(--ink); font-weight: 600; }
+  .doc-body ul ul { margin: 4px 0 0; }
+  .doc-body strong { color: var(--ink); font-weight: 600; }
+</style>
+
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-brand">
+      <div class="nav-logo"><img src="/logo.jpg" alt="WattsonBot" /></div>
+      WattsonBot
+    </a>
+    <div class="nav-right">
+      <a href="/" class="nav-home">← Home</a>
+      <div class="lang">
+        <button class="on" id="lang-en">EN</button>
+        <span>·</span>
+        <button id="lang-ru">RU</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="eyebrow">Legal</div>
+  <h1>WattsonBot Terms of Service</h1>
+  <div class="updated">Version terms-2026-12 · Effective from December 1, 2026</div>
+</div>
+
+<div class="doc-body">
+
+  <div class="doc-lang">
+<h2>1. What WattsonBot is</h2>
+<p>WattsonBot ("the Service", "we") is a Telegram service, including a Mini App, for Tesla notifications, drive and charging history, and statistics. The Service is provided by Baysongur Binoyevskiy, a private individual, Tbilisi, Georgia.</p>
+<p>WattsonBot is an independent project and is not affiliated with Tesla, Inc. Tesla is a trademark of Tesla, Inc.</p>
+<h2>2. Account</h2>
+<ul>
+<li>Your WattsonBot account is your Telegram account. You create it with the "Create account" button in the bot. By doing so you accept these Terms and confirm that you have read the Privacy Policy. We record the versions of both documents and the time of registration.</li>
+<li>The Service is not intended for, or offered to, residents of the European Union, the European Economic Area, the United Kingdom or Switzerland. By creating an account you confirm that you do not live in those countries.</li>
+<li>You must be at least 16. If the law of your country requires a higher age or a legal guardian's consent for this kind of contract, that requirement must be met as well.</li>
+<li>Signing in to Tesla gives no access to your WattsonBot account and does not prove who you are. Access to the account is determined by your Telegram account, so keep it safe.</li>
+<li>If you lose access to your Telegram account, write to <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>. We move an account only after reliable confirmation, for example with payment receipts.</li>
+</ul>
+<h2>3. Connecting a car</h2>
+<ul>
+<li>One car can be connected to an account.</li>
+<li>You connect a car by signing in to your Tesla account on Tesla's page. Then you choose the car and add the WattsonBot key or turn on data sharing in the car.</li>
+<li>By connecting a car you confirm that you own it or have the owner's permission. Do not connect someone else's car without permission. You are responsible for this confirmation.</li>
+<li>A car can be connected to only one WattsonBot account.</li>
+<li>If we receive a substantiated complaint that a car was connected without permission, we may suspend service for that car until the matter is resolved.</li>
+<li>If other people drive the car, tell them that its drives and location are recorded in WattsonBot.</li>
+<li>WattsonBot only reads the car's data and location and never controls the car.</li>
+</ul>
+<h2>4. Removing a car</h2>
+<ul>
+<li>You can remove the car at any time through /support. Access to its data is closed at once and its drive and charging history is erased permanently. The car's viewers and notification settings are deleted with it.</li>
+<li>Export the history with /export before removing the car.</li>
+<li>The account and subscription are kept when a car is removed. The trial is not granted again.</li>
+<li>Reconnecting the same car after removal is done through /support.</li>
+</ul>
+<h2>5. Trial, subscription and payment</h2>
+<ul>
+<li>The trial is granted once. We may check whether it was used before with this Telegram account.</li>
+<li>A subscription lasts 30 days from payment. If you renew early, 30 days are added to the remaining term. Subscriptions do not renew automatically: renew manually with /billing.</li>
+<li>We accept Telegram Stars, or USDT through @CryptoBot. Current prices are shown in the bot before payment.</li>
+<li>If you do not renew, access continues until the end of the paid term.</li>
+<li>Refunds follow the Refund Policy.</li>
+</ul>
+<h2>6. Dependence on Tesla and Telegram</h2>
+<ul>
+<li>Data comes from Tesla. We pay Tesla for requests to its API and may limit their number.</li>
+<li>Tesla may change its services, revoke access or temporarily stop sending data. Some features may then not work.</li>
+<li>If you or Tesla revoke access, new data stops arriving and the history remains. To resume collection, sign in to Tesla again.</li>
+</ul>
+<h2>7. Acceptable use</h2>
+<p>You must not:</p>
+<ul>
+<li>break the law;</li>
+<li>track people without their knowledge, including connecting a car that another person drives without their consent;</li>
+<li>try to obtain other people's data or unauthorised access;</li>
+<li>disrupt the Service;</li>
+<li>resell access.</li>
+</ul>
+<p>If you do, we may suspend or close your account.</p>
+<h2>8. Availability and liability</h2>
+<ul>
+<li>We aim for uninterrupted operation, but interruptions are possible: maintenance, or outages at Tesla or Telegram.</li>
+<li>Notifications may be delayed or not arrive. Do not rely on the Service in emergencies or to protect people or property.</li>
+<li>Your consumer rights under the law of your country, including rights where the service does not conform, are not affected.</li>
+</ul>
+<h2>9. Termination</h2>
+<ul>
+<li>You can delete your account at any time through /support.</li>
+<li>If the trial or subscription ends without renewal, the account, the car and its history are deleted within the periods set out in the Privacy Policy.</li>
+</ul>
+<h2>10. Changes to these Terms</h2>
+<p>Each revision gets a new version and its own address. We will announce material changes in the bot at least 14 days in advance. If you do not agree with a new revision, you can delete your account. If a revision materially changes your rights, we will ask you to accept it explicitly.</p>
+<h2>11. Governing law</h2>
+<p>These Terms are governed by the law of Georgia. If you are a consumer living in another country, you keep the protection that the law of your country does not allow to be excluded. We first try to resolve disputes through support.</p>
+<h2>12. Contact</h2>
+<p>The /support command in the @WattsonEVBot bot, or <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>.</p>
+  </div>
+
+</div>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <h4>WattsonBot</h4>
+        <p>Tesla monitoring delivered through Telegram. Independent, owner-built. Not affiliated with Tesla, Inc.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <div>
+          <a href="/index.html#features">Features</a>
+          <a href="/index.html#pricing">Pricing</a>
+          <a href="/docs.html">Documentation</a>
+        </div>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <div>
+          <a href="/terms.html">Terms of Use</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/refund.html">Refund Policy</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
+        <a href="https://t.me/WattsonEVBot">@WattsonEVBot</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 WattsonBot. All rights reserved.</div>
+      <div>Made for Tesla owners, by a Tesla owner.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('lang-ru').addEventListener('click', () => { location.href = '/ru/legal/terms-2026-12.html'; });
+</script>
+</body>
+</html>
