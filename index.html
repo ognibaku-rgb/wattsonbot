@@ -6,7 +6,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-ancestors 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none';">
 
 <title>WattsonBot — Tesla Monitoring Bot for Telegram</title>
 <meta name="description" content="Real-time Tesla alerts in Telegram, plus a live Mini App dashboard, battery health and trip reports. $5/month — up and running in 5 minutes.">
@@ -1090,14 +1090,6 @@
   @media (max-width:560px) { .mini-grid { grid-template-columns:1fr; } }
 </style>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SCG2HR7EJV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-SCG2HR7EJV');
-</script>
 </head>
 <body>
 
@@ -1569,15 +1561,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-  // Named CTA click tracking (distinct from the generic GA4 "click" auto-event)
-  document.addEventListener('click', function (e) {
-    var el = e.target.closest('[data-cta]');
-    if (!el) return;
-    gtag('event', 'click_start_bot', { cta_location: el.getAttribute('data-cta') });
-  });
-</script>
 
 <script>
   // ───────── Bilingual support ─────────

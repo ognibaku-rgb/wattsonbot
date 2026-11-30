@@ -6,7 +6,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-ancestors 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Как получить Tesla refresh token (гайд 2026) | WattsonBot</title>
 <meta name="description" content="Пошаговая инструкция, как безопасно получить Tesla refresh token — для Auth App for Tesla (iOS/Mac) и Tesla Auth (Windows/Linux/Mac). Пароль не покидает страницу входа Tesla; что умеет токен и как его отозвать.">
@@ -368,14 +368,6 @@
   }
 </style>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SCG2HR7EJV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-SCG2HR7EJV');
-</script>
 </head>
 <body>
 
@@ -608,11 +600,6 @@
 <script>
   document.getElementById('lang-en').addEventListener('click', () => { location.href = '../tesla-refresh-token-guide.html'; });
 
-  document.addEventListener('click', function (e) {
-    var el = e.target.closest('[data-cta]');
-    if (!el) return;
-    gtag('event', 'click_start_bot', { cta_location: 'token_guide_ru_' + el.getAttribute('data-cta') });
-  });
 </script>
 
 </body>

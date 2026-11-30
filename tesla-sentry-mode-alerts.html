@@ -6,7 +6,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-ancestors 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Tesla Sentry Mode Telegram Alerts | WattsonBot</title>
 <meta name="description" content="Get a Telegram alert the moment Sentry Mode turns on or off on your Tesla — plus alerts for charging, battery, TPMS, drives and unlocked doors. Confirm it activated at your destination without opening the app. $5/month.">
@@ -371,14 +371,6 @@
   }
 </style>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SCG2HR7EJV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-SCG2HR7EJV');
-</script>
 </head>
 <body>
 
@@ -625,11 +617,6 @@
 <script>
   document.getElementById('lang-ru').addEventListener('click', () => { location.href = 'ru/tesla-sentry-mode-alerts.html'; });
 
-  document.addEventListener('click', function (e) {
-    var el = e.target.closest('[data-cta]');
-    if (!el) return;
-    gtag('event', 'click_start_bot', { cta_location: 'sentry_alerts_' + el.getAttribute('data-cta') });
-  });
 </script>
 
 </body>
