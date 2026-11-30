@@ -10,7 +10,7 @@ A published version never changes: a new text gets a new version and new files.
   python3 scripts/build-legal.py --src /home/ruflo/wt/legal-drafts/docs/legal --version 2026-12 --date 2026-12-01
 
 Output: legal/<doc>-<version>.html (EN) and ru/legal/<doc>-<version>.html (RU).
-The page chrome (head styles, nav, footer) is taken from privacy.html / ru/privacy.html so the look stays in sync.
+The page chrome (head styles, nav, footer) comes from scripts/legal-template.<lang>.html.
 """
 import argparse
 import datetime
@@ -25,16 +25,16 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://wattsonbot.org'
 DOCS = ('terms', 'privacy')
 LANGS = {
-    'en': {'chrome': 'privacy.html', 'dir': 'legal', 'eyebrow': 'Legal',
+    'en': {'dir': 'legal', 'eyebrow': 'Legal',
            'effective': 'Version {v} · Effective from {d}',
            'months': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September',
                       'October', 'November', 'December'],
-           'date': lambda d, m: f'{m[d.month - 1]} {d.day}, {d.year}'},
-    'ru': {'chrome': 'ru/privacy.html', 'dir': 'ru/legal', 'eyebrow': 'Юридическая информация',
+           'date': lambda d, m: f'{m[d.month - 1]} {d.day}, {d.year}', 'previous': 'Previous versions'},
+    'ru': {'dir': 'ru/legal', 'eyebrow': 'Юридическая информация',
            'effective': 'Версия {v} · Действует с {d}',
            'months': ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября',
                       'октября', 'ноября', 'декабря'],
-           'date': lambda d, m: f'{d.day} {m[d.month - 1]} {d.year} г.'},
+           'date': lambda d, m: f'{d.day} {m[d.month - 1]} {d.year} г.', 'previous': 'Прежние редакции'},
 }
 EXTRA_CSS = """
   .doc-body table { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 15px; }
@@ -69,7 +69,7 @@ def render(body):
 
 
 def chrome(lang):
-    page = (ROOT / LANGS[lang]['chrome']).read_text(encoding='utf-8')
+    page = (ROOT / 'scripts' / f'legal-template.{lang}.html').read_text(encoding='utf-8')
     head_end = page.index('<div class="doc-body">')
     foot_start = page.index('<footer>')
     head, foot = page[:head_end], page[foot_start:]
@@ -95,8 +95,12 @@ def build(src, version, date, lang, doc):
     if leftover:
         sys.exit(f'{path.name}: placeholder or owner note left: {leftover[:3]}')
 
-    head, foot = chrome(lang)
     rel = f"{meta['dir']}/{doc}-{version}.html"
+    older = sorted(p.name for p in (ROOT / meta['dir']).glob(f'{doc}-*.html') if p.name < f'{doc}-{version}.html')
+    if older:
+        links = ', '.join(f'<a href="/{meta["dir"]}/{n}">{n[:-5]}</a>' for n in reversed(older))
+        body_html += f'\n<p class="previous">{meta["previous"]}: {links}</p>'
+    head, foot = chrome(lang)
     url = f'{SITE}/{rel}'
     en_url, ru_url = f"{SITE}/legal/{doc}-{version}.html", f"{SITE}/ru/legal/{doc}-{version}.html"
     head = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="{url}">', head)
