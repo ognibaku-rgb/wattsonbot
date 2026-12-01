@@ -130,9 +130,10 @@ def main():
     ap.add_argument('--src', required=True, type=pathlib.Path)
     ap.add_argument('--version', required=True)
     ap.add_argument('--date', required=True, help='effective date, YYYY-MM-DD')
+    ap.add_argument('--docs', nargs='+', choices=DOCS, default=list(DOCS), help='only these documents (a new version of one)')
     a = ap.parse_args()
     for lang in LANGS:
-        for doc in DOCS:
+        for doc in a.docs:
             print(build(a.src, a.version, a.date, lang, doc))
 
 
