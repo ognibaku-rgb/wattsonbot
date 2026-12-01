@@ -78,7 +78,7 @@
       "name": "Is my Tesla password shared with WattsonBot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Authentication happens on Tesla's own login page. WattsonBot only ever receives a revocable refresh token, never your password."
+        "text": "No. Authentication happens on Tesla's own login page. WattsonBot only ever receives a revocable access grant, never your password."
       }
     },
     {
@@ -467,7 +467,7 @@
   <div class="doc-section" id="how">
     <div class="section-eyebrow">03 / Setup</div>
     <h2>Alongside the app, not instead of it.</h2>
-    <p>WattsonBot connects to your Tesla with a refresh token — the same kind of credential third-party dashboards like TeslaMate use — and only reads data with it. It runs in parallel to the Tesla app; nothing about your account or your car's control changes.</p>
+    <p>WattsonBot connects to your Tesla through Tesla's official sign-in (Fleet API) and only reads data with it. It runs in parallel to the Tesla app; nothing about your account or your car's control changes.</p>
     <div class="steps">
       <div class="step-card">
         <div class="step-num">1</div>
@@ -487,7 +487,7 @@
         <div class="step-num">3</div>
         <div class="step-body">
           <h4>Link your Tesla</h4>
-          <p>Get your refresh token with a free helper app and paste it into the bot — the bot only reads data, your password never leaves Tesla. <a href="docs.html#token">Step-by-step token guide</a>.</p>
+          <p>Tap Sign in with Tesla in the bot and approve read-only access on Tesla's own page — the bot only reads data, your password never leaves Tesla. <a href="docs.html#token-faq">Connection guide</a>.</p>
         </div>
       </div>
       <div class="step-card">
@@ -519,7 +519,7 @@
       </div>
       <div class="faq-item">
         <h4>Is my Tesla password shared with WattsonBot?</h4>
-        <p>No. You log in on Tesla's own page; WattsonBot only ever receives a revocable refresh token.</p>
+        <p>No. You log in on Tesla's own page; WattsonBot only ever receives revocable read access to vehicle data.</p>
       </div>
       <div class="faq-item">
         <h4>What alerts does it send that the app doesn't?</h4>

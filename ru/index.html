@@ -93,7 +93,7 @@
       "name": "Безопасно ли подключать Tesla к WattsonBot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да. WattsonBot подключается через Tesla refresh token, а не пароль от аккаунта. Бот только читает данные и никогда не отправляет машине команд — не открывает, не заводит и не меняет зарядку. Токен хранится в зашифрованном виде, а смена пароля Tesla в любой момент отзывает доступ."
+        "text": "Да. Вы входите на официальной странице Tesla, поэтому пароль никогда не попадает в WattsonBot. Бот запрашивает только чтение данных автомобиля и местоположения и никогда не просит разрешений на управление: не открывает, не заводит и не меняет зарядку. Токены доступа хранятся в зашифрованном виде, а отозвать доступ можно в любой момент в аккаунте Tesla."
       }
     },
     {
@@ -109,7 +109,7 @@
       "name": "Нужно ли устанавливать приложение для WattsonBot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Всё работает внутри Telegram — откройте чат с @WattsonEVBot, подключите Tesla через refresh token, и уведомления начнут приходить прямо в этот чат."
+        "text": "Нет. Всё работает внутри Telegram — откройте чат с @WattsonEVBot, нажмите «Войти через Tesla», подтвердите доступ на чтение на странице Tesla — и уведомления начнут приходить прямо в этот чат."
       }
     },
     {
@@ -125,15 +125,15 @@
       "name": "Хранит ли WattsonBot мой пароль от Tesla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — только refresh token, с которым бот читает данные автомобиля и ничего больше."
+        "text": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — Вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля."
       }
     },
     {
       "@type": "Question",
-      "name": "Как получить Tesla refresh token?",
+      "name": "Как подключить Tesla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Установите Auth App for Tesla (iPhone/Mac) или Tesla Auth (Windows/Linux/Mac), войдите в аккаунт Tesla и скопируйте показанный Refresh Token. Полная пошаговая инструкция — на странице документации, займёт около двух минут."
+        "text": "Откройте @WattsonEVBot, нажмите «Войти через Tesla», войдите на официальной странице Tesla и подтвердите доступ на чтение, затем выберите машину в чате. Если Tesla попросит добавить виртуальный ключ WattsonBot, бот пришлёт ссылку. Подробнее — инструкция по подключению в документации."
       }
     },
     {
@@ -141,7 +141,7 @@
       "name": "Нужно ли стороннее приложение для подключения Tesla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Только бесплатный разовый помощник: войдите на официальной странице Tesla через Auth App for Tesla или Tesla Auth, скопируйте показанный refresh token и вставьте его в бот. Пароль никому не передаётся."
+        "text": "Нет. Вы входите на официальной странице Tesla прямо из бота — никаких утилит и токенов копировать не нужно. Пароль никому не передаётся."
       }
     }
   ]
@@ -1261,7 +1261,7 @@
           <div class="feat-num">03 / SECURE</div>
           <h3 class="feat-title" data-i18n="feat.sec.title">Только по токену</h3>
         </div>
-        <p class="feat-body" data-i18n="feat.sec.body">Используем Tesla refresh-токен, целиком. Никаких паролей, отзывается в любой момент.</p>
+        <p class="feat-body" data-i18n="feat.sec.body">Вход — на официальной странице Tesla. Пароль не передаётся, команд машине нет — только чтение данных, доступ отзывается в аккаунте Tesla в любой момент.</p>
       </div>
     </div>
 
@@ -1407,19 +1407,19 @@
       </div>
       <div class="step">
         <div class="step-num">STEP 02</div>
-        <div class="step-title" data-i18n="how.s2.title">Выберите план</div>
-        <p class="step-body" data-i18n="how.s2.body">Solo — один автомобиль, всё включено.</p>
+        <div class="step-title" data-i18n="how.s2.title">Создайте аккаунт</div>
+        <p class="step-body" data-i18n="how.s2.body">Выберите язык и примите Условия и Политику конфиденциальности.</p>
       </div>
       <div class="step">
         <div class="step-num">STEP 03</div>
-        <div class="step-title" data-i18n="how.s3.title">Оформите подписку</div>
-        <p class="step-body" data-i18n="how.s3.body">Оплата за несколько кликов. Мгновенная активация.</p>
+        <div class="step-title" data-i18n="how.s3.title">Подключите Tesla</div>
+        <p class="step-body" data-i18n="how.s3.body">Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на официальной странице Tesla. Бот только читает данные; доступ можно отозвать в аккаунте Tesla в любой момент.</p>
+        <a class="btn-link" style="font-size:14px;display:inline-block;margin-top:4px;" href="../ru/docs.html#token-faq" data-i18n="how.s3.link">Не знаете как? Смотрите инструкцию (2 минуты)</a>
       </div>
       <div class="step">
         <div class="step-num">STEP 04</div>
-        <div class="step-title" data-i18n="how.s4.title">Подключите Tesla</div>
-        <p class="step-body" data-i18n="how.s4.body">Получите Tesla refresh-токен (около 2 минут) и отправьте его боту. Бот только читает данные; смена пароля Tesla отзывает доступ.</p>
-        <a class="btn-link" style="font-size:14px;display:inline-block;margin-top:4px;" href="../ru/docs.html#token-faq" data-i18n="how.s4.link">Не знаете как? Смотрите инструкцию (2 минуты)</a>
+        <div class="step-title" data-i18n="how.s4.title">Бесплатный пробный период, затем $5/месяц</div>
+        <p class="step-body" data-i18n="how.s4.body">7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.</p>
       </div>
     </div>
   </div>
@@ -1469,7 +1469,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q2">Безопасно ли подключать Tesla к WattsonBot?</summary>
-        <p data-i18n="faq.a2">Да. WattsonBot подключается через Tesla refresh token, а не пароль от аккаунта. Бот только читает данные и никогда не отправляет машине команд — не открывает, не заводит и не меняет зарядку. Токен хранится в зашифрованном виде, а смена пароля Tesla в любой момент отзывает доступ.</p>
+        <p data-i18n="faq.a2">Да. Вы входите на официальной странице Tesla, поэтому пароль никогда не попадает в WattsonBot. Бот запрашивает только чтение данных автомобиля и местоположения и никогда не просит разрешений на управление: не открывает, не заводит и не меняет зарядку. Токены доступа хранятся в зашифрованном виде, а отозвать доступ можно в любой момент в аккаунте Tesla.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q3">Какие уведомления присылает WattsonBot?</summary>
@@ -1477,7 +1477,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q4">Нужно ли устанавливать приложение для WattsonBot?</summary>
-        <p data-i18n="faq.a4">Нет. Всё работает внутри Telegram — откройте чат с @WattsonEVBot, подключите Tesla через refresh token, и уведомления начнут приходить прямо в этот чат.</p>
+        <p data-i18n="faq.a4">Нет. Всё работает внутри Telegram — откройте чат с @WattsonEVBot, нажмите «Войти через Tesla», подтвердите доступ на чтение на странице Tesla — и уведомления начнут приходить прямо в этот чат.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q5">Сколько стоит WattsonBot?</summary>
@@ -1485,15 +1485,15 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q6">Хранит ли WattsonBot мой пароль от Tesla?</summary>
-        <p data-i18n="faq.a6">Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — только refresh token, с которым бот читает данные автомобиля и ничего больше.</p>
+        <p data-i18n="faq.a6">Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — Вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля.</p>
       </details>
       <details class="faq-item">
-        <summary data-i18n="faq.q7">Как получить Tesla refresh token?</summary>
-        <p data-i18n="faq.a7">Установите <a href="https://apps.apple.com/us/app/auth-app-for-tesla/id1552058613">Auth App for Tesla</a> (iPhone/Mac) или <a href="https://github.com/adriankumpf/tesla_auth/releases/latest">Tesla Auth</a> (Windows/Linux/Mac), войдите в аккаунт Tesla и скопируйте показанный Refresh Token. Полная пошаговая инструкция — <a href="../ru/docs.html#token-faq">здесь</a>, займёт около двух минут.</p>
+        <summary data-i18n="faq.q7">Как подключить Tesla?</summary>
+        <p data-i18n="faq.a7">Откройте @WattsonEVBot, нажмите «Войти через Tesla», войдите на официальной странице Tesla и подтвердите доступ на чтение, затем выберите машину в чате. Если Tesla попросит добавить виртуальный ключ WattsonBot, бот пришлёт ссылку. Подробнее — инструкция по подключению в документации.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q8">Нужно ли стороннее приложение для подключения Tesla?</summary>
-        <p data-i18n="faq.a8">Только бесплатный разовый помощник: войдите на официальной странице Tesla через Auth App for Tesla или Tesla Auth, скопируйте показанный refresh token и вставьте его в бот. Пароль никому не передаётся.</p>
+        <p data-i18n="faq.a8">Нет. Вы входите на официальной странице Tesla прямо из бота — никаких утилит и токенов копировать не нужно. Пароль никому не передаётся.</p>
       </details>
     </div>
   </div>
@@ -1631,7 +1631,7 @@
       "feat.cfg.title": "Configurable, per-channel",
       "feat.cfg.body": "Toggle each alert type directly from Telegram commands. No app to install. No menu to dig through.",
       "feat.sec.title": "Token-only access",
-      "feat.sec.body": "We use your Tesla refresh token, end-to-end. No password, no credentials, revocable at any time.",
+      "feat.sec.body": "Sign-in happens on Tesla's own page. No password shared, no commands to the car — read-only data access you can revoke in your Tesla account at any time.",
       "stmt.title": "Watch your car. <em>From anywhere.</em>",
       "stmt.sub": "No new app. No new account. The chat you already use, doing one more useful thing.",
       "replay.eyebrow": "Trip route replay",
@@ -1642,13 +1642,13 @@
       "how.title": 'Up and running.<br/><span style="color:#86868b;">In about 5 minutes.</span>',
       "how.s1.title": "Open the bot",
       "how.s1.body": "Find @WattsonEVBot on Telegram and press Start.",
-      "how.s2.title": "Choose a plan",
-      "how.s2.body": "Solo — one car, everything included.",
-      "how.s3.title": "Subscribe",
-      "how.s3.body": "Pay in a few clicks. Instant activation, no waiting.",
-      "how.s4.title": "Connect your Tesla",
-      "how.s4.body": "Get your Tesla refresh token (about 2 minutes) and send it to the bot. The bot only reads data; changing your Tesla password revokes access.",
-      "how.s4.link": "Not sure how? See the 2-minute guide",
+      "how.s2.title": "Create your account",
+      "how.s2.body": "Pick your language and accept the Terms and Privacy Policy.",
+      "how.s3.title": "Connect your Tesla",
+      "how.s3.body": "Tap Sign in with Tesla in the bot and approve read-only access on Tesla's own page. The bot only reads data; you can revoke access in your Tesla account at any time.",
+      "how.s4.title": "Free trial, then $5/month",
+      "how.s4.body": "The 7-day trial starts when the car sends its first data. After that each month is a separate payment in Telegram (Stars or crypto) — no auto-renewal.",
+      "how.s3.link": "Not sure how? See the connection guide",
       "price.eyebrow": "Pricing",
       "price.title": "Simple. Honest.<br/>One plan.",
       "price.sub": "7-day free trial, no card needed. Everything included, no add-ons. You pay month by month — no auto-renewal.",
@@ -1678,19 +1678,19 @@
       "faq.q1": "What is the best Telegram bot for Tesla monitoring?",
       "faq.a1": "WattsonBot is a secure Telegram bot for Tesla owners that delivers real-time alerts for charging status, battery health, and tire pressure (TPMS) — no extra app to install, no dashboard to check.",
       "faq.q2": "Is it safe to connect my Tesla to WattsonBot?",
-      "faq.a2": "Yes. WattsonBot connects using a Tesla refresh token, not your account password. The bot only reads vehicle data and never sends commands to the car — it can't unlock, start or change charging. The token is stored encrypted, and changing your Tesla password revokes it at any time.",
+      "faq.a2": "Yes. You sign in on Tesla's own official login page, so your password never reaches WattsonBot. The bot asks only for read access to vehicle data and location and never requests permission to control the car — it can't unlock, start or change charging. Access tokens are stored encrypted, and you can revoke access at any time in your Tesla account.",
       "faq.q3": "What alerts does WattsonBot send?",
       "faq.a3": "Real-time notifications for charging start/stop/target reached, low-battery and range warnings, tire pressure (TPMS) alerts, drive start/end summaries with location and energy used, and warnings the car itself shows on its screen. Beyond alerts: a live Mini App dashboard, battery health tracking, a /calc charge-time calculator.",
       "faq.q4": "Do I need to install an app to use WattsonBot?",
-      "faq.a4": "No. Everything runs inside Telegram — open the chat with @WattsonEVBot, link your Tesla with a refresh token, and alerts start arriving in the same chat.",
+      "faq.a4": "No. Everything runs inside Telegram — open the chat with @WattsonEVBot, tap Sign in with Tesla, approve read-only access on Tesla's page, and alerts start arriving in the same chat.",
       "faq.q5": "How much does WattsonBot cost?",
       "faq.a5": "WattsonBot is $5/month, covering one Tesla with unlimited alerts, stats, and history on demand. Start with a 7-day free trial — no card needed. There is no auto-renewal: each month is a separate payment in Telegram (Stars or crypto), and /billing shows your status.",
       "faq.q6": "Is my Tesla password stored by WattsonBot?",
-      "faq.a6": "No. WattsonBot never sees or stores your Tesla password — only the refresh token, which the bot uses to read vehicle data and nothing else.",
-      "faq.q7": "How do I get a Tesla refresh token?",
-      "faq.a7": "Install <a href=\"https://apps.apple.com/us/app/auth-app-for-tesla/id1552058613\">Auth App for Tesla</a> (iPhone/Mac) or <a href=\"https://github.com/adriankumpf/tesla_auth/releases/latest\">Tesla Auth</a> (Windows/Linux/Mac), sign in with your Tesla account, and copy the Refresh Token it shows. See the <a href=\"../docs.html#token-faq\">full step-by-step guide</a> — it takes about two minutes.",
+      "faq.a6": "No. WattsonBot never sees or stores your Tesla password — You sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else.",
+      "faq.q7": "How do I connect my Tesla?",
+      "faq.a7": "Open @WattsonEVBot, tap Sign in with Tesla, sign in on Tesla's official page and approve read-only access, then pick your car in the chat. If Tesla asks you to add the WattsonBot virtual key, the bot shows the link. Details: the connection guide in the docs.",
       "faq.q8": "Do I need a third-party app to connect my Tesla?",
-      "faq.a8": "Only a free, one-time helper: sign in on Tesla's own page with Auth App for Tesla or Tesla Auth, copy the refresh token it shows and paste it into the bot. Your password is never shared.",
+      "faq.a8": "No. You sign in on Tesla's own page straight from the bot — no helper apps and no tokens to copy. Your password is never shared.",
       "cta.btn": "Start in Telegram",
       "cta.docs": "Read the docs",
       "foot.about": "Tesla monitoring delivered through Telegram. Independent, owner-built. Not affiliated with Tesla, Inc.",
@@ -1789,7 +1789,7 @@
       "feat.cfg.title": "Гибкая настройка",
       "feat.cfg.body": "Включайте и отключайте каждый тип уведомлений прямо в Telegram. Без приложения. Без меню.",
       "feat.sec.title": "Только по токену",
-      "feat.sec.body": "Используем Tesla refresh-токен, целиком. Никаких паролей, отзывается в любой момент.",
+      "feat.sec.body": "Вход — на официальной странице Tesla. Пароль не передаётся, команд машине нет — только чтение данных, доступ отзывается в аккаунте Tesla в любой момент.",
       "stmt.title": "Следите за машиной. <em>Откуда угодно.</em>",
       "stmt.sub": "Никаких новых приложений. Никаких новых аккаунтов. Знакомый чат — с ещё одной полезной функцией.",
       "replay.eyebrow": "Маршрут поездки",
@@ -1800,13 +1800,13 @@
       "how.title": 'Готово к работе.<br/><span style="color:#86868b;">Примерно за 5 минут.</span>',
       "how.s1.title": "Откройте бота",
       "how.s1.body": "Найдите @WattsonEVBot в Telegram и нажмите Старт.",
-      "how.s2.title": "Выберите план",
-      "how.s2.body": "Solo — один автомобиль, всё включено.",
-      "how.s3.title": "Оформите подписку",
-      "how.s3.body": "Оплата за несколько кликов. Мгновенная активация.",
-      "how.s4.title": "Подключите Tesla",
-      "how.s4.body": "Получите Tesla refresh-токен (около 2 минут) и отправьте его боту. Бот только читает данные; смена пароля Tesla отзывает доступ.",
-      "how.s4.link": "Не знаете как? Смотрите инструкцию (2 минуты)",
+      "how.s2.title": "Создайте аккаунт",
+      "how.s2.body": "Выберите язык и примите Условия и Политику конфиденциальности.",
+      "how.s3.title": "Подключите Tesla",
+      "how.s3.body": "Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на официальной странице Tesla. Бот только читает данные; доступ можно отозвать в аккаунте Tesla в любой момент.",
+      "how.s4.title": "Бесплатный пробный период, затем $5/месяц",
+      "how.s4.body": "7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.",
+      "how.s3.link": "Не знаете как? Смотрите инструкцию (2 минуты)",
       "price.eyebrow": "Тарифы",
       "price.title": "Просто. Честно.<br/>Один план.",
       "price.sub": "7 дней бесплатно, без карты. Всё включено, без доплат. Оплата помесячно — без автосписаний.",
@@ -1836,19 +1836,19 @@
       "faq.q1": "Какой телеграм-бот лучше всего подходит для мониторинга Tesla?",
       "faq.a1": "WattsonBot — безопасный Telegram-бот для владельцев Tesla с уведомлениями о зарядке, здоровье батареи и давлении в шинах (TPMS) в реальном времени. Не нужно ставить приложение или заходить в отдельный дашборд.",
       "faq.q2": "Безопасно ли подключать Tesla к WattsonBot?",
-      "faq.a2": "Да. WattsonBot подключается через Tesla refresh token, а не пароль от аккаунта. Бот только читает данные и никогда не отправляет машине команд — не открывает, не заводит и не меняет зарядку. Токен хранится в зашифрованном виде, а смена пароля Tesla в любой момент отзывает доступ.",
+      "faq.a2": "Да. Вы входите на официальной странице Tesla, поэтому пароль никогда не попадает в WattsonBot. Бот запрашивает только чтение данных автомобиля и местоположения и никогда не просит разрешений на управление: не открывает, не заводит и не меняет зарядку. Токены доступа хранятся в зашифрованном виде, а отозвать доступ можно в любой момент в аккаунте Tesla.",
       "faq.q3": "Какие уведомления присылает WattsonBot?",
       "faq.a3": "Уведомления в реальном времени о начале/окончании зарядки и достижении цели, предупреждения о низком заряде и запасе хода, о давлении в шинах (TPMS), сводки о поездках с геолокацией и расходом энергии, а также предупреждения, которые машина показывает на своём экране. Кроме уведомлений: живой дашборд Mini App, здоровье батареи, калькулятор зарядки /calc.",
       "faq.q4": "Нужно ли устанавливать приложение для WattsonBot?",
-      "faq.a4": "Нет. Всё работает внутри Telegram — откройте чат с @WattsonEVBot, подключите Tesla через refresh token, и уведомления начнут приходить прямо в этот чат.",
+      "faq.a4": "Нет. Всё работает внутри Telegram — откройте чат с @WattsonEVBot, нажмите «Войти через Tesla», подтвердите доступ на чтение на странице Tesla — и уведомления начнут приходить прямо в этот чат.",
       "faq.q5": "Сколько стоит WattsonBot?",
       "faq.a5": "WattsonBot стоит $5/месяц за один автомобиль с неограниченными уведомлениями, статистикой и историей по запросу. Начать можно с бесплатного 7-дневного пробного периода — без карты. Автосписаний нет: каждый месяц — отдельная оплата в Telegram (Stars или крипта), статус — командой /billing.",
       "faq.q6": "Хранит ли WattsonBot мой пароль от Tesla?",
-      "faq.a6": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — только refresh token, с которым бот читает данные автомобиля и ничего больше.",
-      "faq.q7": "Как получить Tesla refresh token?",
-      "faq.a7": "Установите <a href=\"https://apps.apple.com/us/app/auth-app-for-tesla/id1552058613\">Auth App for Tesla</a> (iPhone/Mac) или <a href=\"https://github.com/adriankumpf/tesla_auth/releases/latest\">Tesla Auth</a> (Windows/Linux/Mac), войдите в аккаунт Tesla и скопируйте показанный Refresh Token. Полная пошаговая инструкция — <a href=\"../ru/docs.html#token-faq\">здесь</a>, займёт около двух минут.",
+      "faq.a6": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — Вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля.",
+      "faq.q7": "Как подключить Tesla?",
+      "faq.a7": "Откройте @WattsonEVBot, нажмите «Войти через Tesla», войдите на официальной странице Tesla и подтвердите доступ на чтение, затем выберите машину в чате. Если Tesla попросит добавить виртуальный ключ WattsonBot, бот пришлёт ссылку. Подробнее — инструкция по подключению в документации.",
       "faq.q8": "Нужно ли стороннее приложение для подключения Tesla?",
-      "faq.a8": "Только бесплатный разовый помощник: войдите на официальной странице Tesla через Auth App for Tesla или Tesla Auth, скопируйте показанный refresh token и вставьте его в бот. Пароль никому не передаётся.",
+      "faq.a8": "Нет. Вы входите на официальной странице Tesla прямо из бота — никаких утилит и токенов копировать не нужно. Пароль никому не передаётся.",
       "cta.btn": "Открыть в Telegram",
       "cta.docs": "Читать документацию",
       "foot.about": "Мониторинг Tesla через Telegram. Независимый проект, создан владельцем. Не аффилирован с Tesla, Inc.",

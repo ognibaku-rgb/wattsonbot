@@ -92,24 +92,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/teslafi-alternative.html" />
   </url>
   <url>
-    <loc>https://wattsonbot.org/tesla-refresh-token-guide.html</loc>
-    <lastmod>2026-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-refresh-token-guide.html" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/tesla-refresh-token-guide.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/tesla-refresh-token-guide.html" />
-  </url>
-  <url>
-    <loc>https://wattsonbot.org/ru/tesla-refresh-token-guide.html</loc>
-    <lastmod>2026-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-refresh-token-guide.html" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/tesla-refresh-token-guide.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/tesla-refresh-token-guide.html" />
-  </url>
-  <url>
     <loc>https://wattsonbot.org/tesla-sentry-mode-alerts.html</loc>
     <lastmod>2026-08-13</lastmod>
     <changefreq>monthly</changefreq>
