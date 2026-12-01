@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://wattsonbot.org/legal/privacy-2026-12c.html">
+<link rel="alternate" hreflang="en" href="https://wattsonbot.org/legal/privacy-2026-12c.html" />
+<link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/legal/privacy-2026-12c.html" />
+<link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/legal/privacy-2026-12c.html" />
+<title>WattsonBot Privacy Policy (privacy-2026-12c)</title>
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WattsonBot Privacy Policy">
+<meta name="twitter:description" content="How WattsonBot collects, stores, and protects your data.">
+<meta name="twitter:image" content="https://wattsonbot.org/og-image.jpg">
+<meta name="twitter:image:alt" content="WattsonBot Privacy Policy">
+<style>
+  :root {
+    --bg: #ffffff; --bg-alt: #f5f5f7; --bg-dark: #1a2240;
+    --ink: #1d1d1f; --ink-mute: #6e6e73; --ink-faint: #86868b;
+    --line: #d2d2d7; --accent: #e9a431; --accent-hover: #f0b13f;
+    --radius: 18px; --maxw: 1240px; --doc-maxw: 720px;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.01em; line-height: 1.6;
+  }
+  ::selection { background: var(--ink); color: var(--bg); }
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,.72);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0,0,0,.08);
+  }
+  .nav-inner {
+    max-width: var(--maxw); margin: 0 auto;
+    padding: 0 22px; height: 52px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 14px;
+  }
+  .nav-brand {
+    display: flex; align-items: center; gap: 8px;
+    font-weight: 600; letter-spacing: -0.02em;
+    text-decoration: none; color: var(--ink);
+  }
+  .nav-logo { width: 28px; height: 28px; border-radius: 7px; overflow: hidden; display: block; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+  .nav-logo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .nav-right { display: flex; align-items: center; gap: 18px; font-size: 13px; }
+  .lang { display: flex; gap: 4px; color: var(--ink-mute); }
+  .lang button { background: none; border: none; cursor: pointer; font: inherit; color: inherit; padding: 2px 6px; border-radius: 6px; }
+  .lang button.on { color: var(--ink); font-weight: 600; }
+  .nav-home { color: var(--ink-mute); text-decoration: none; font-size: 13px; transition: color .2s; }
+  .nav-home:hover { color: var(--ink); }
+  .page-hero {
+    padding: 72px 22px 52px; text-align: center; background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--ink-faint); font-weight: 600; margin-bottom: 14px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .page-hero h1 {
+    font-size: clamp(32px, 4vw, 52px); line-height: 1.1;
+    letter-spacing: -0.028em; font-weight: 700; margin: 0 0 10px;
+  }
+  .page-hero .updated {
+    font-size: 13px; color: var(--ink-faint);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.02em;
+  }
+  .doc-body { max-width: var(--doc-maxw); margin: 0 auto; padding: 0 22px; }
+  .doc-lang { padding: 60px 0 80px; }
+  .doc-lang + .doc-lang { border-top: 1px solid var(--line); }
+  .doc-body h2 {
+    font-size: 18px; font-weight: 600; letter-spacing: -0.015em;
+    color: var(--ink); margin: 40px 0 10px; line-height: 1.3;
+  }
+  .doc-body h2:first-of-type { margin-top: 0; }
+  .doc-body p { font-size: 16px; color: var(--ink-mute); line-height: 1.65; margin: 0 0 16px; }
+  .doc-body ul { margin: 0 0 16px; padding-left: 0; list-style: none; }
+  .doc-body ul li { font-size: 16px; color: var(--ink-mute); line-height: 1.6; padding: 5px 0 5px 20px; position: relative; }
+  .doc-body ul li::before { content: "–"; position: absolute; left: 0; color: var(--accent); }
+  .doc-body a { color: var(--accent); text-decoration: none; }
+  .doc-body a:hover { text-decoration: underline; }
+  code {
+    background: var(--bg-alt); border: 1px solid var(--line);
+    padding: 1px 6px; border-radius: 5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85em; color: var(--ink);
+  }
+  footer {
+    background: #f5f5f7; padding: 70px 22px 30px;
+    border-top: 1px solid rgba(0,0,0,.06);
+    font-size: 12px; color: var(--ink-mute); line-height: 1.6;
+  }
+  .foot-inner { max-width: var(--maxw); margin: 0 auto; }
+  .foot-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px; padding-bottom: 40px;
+    border-bottom: 1px solid rgba(0,0,0,.08);
+  }
+  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top a { display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0; }
+  .foot-top a:hover { color: var(--ink); }
+  .foot-top p { margin: 8px 0 0; max-width: 36ch; }
+  .foot-bottom { display: flex; justify-content: space-between; padding-top: 24px; flex-wrap: wrap; gap: 16px; }
+  @media (max-width: 700px) {
+    .page-hero { padding: 52px 18px 36px; }
+    .doc-body { padding: 0 18px; }
+    .doc-lang { padding: 44px 0 56px; }
+    .foot-top { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 420px) {
+    .nav-home { display: none; }
+    .foot-top { grid-template-columns: 1fr; }
+    .foot-bottom { flex-direction: column; gap: 6px; }
+  }
+
+  .doc-body table { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 15px; }
+  .doc-body th, .doc-body td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink-mute); }
+  .doc-body th { color: var(--ink); font-weight: 600; }
+  .doc-body ul ul { margin: 4px 0 0; }
+  .doc-body strong { color: var(--ink); font-weight: 600; }
+</style>
+
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-brand">
+      <div class="nav-logo"><img src="/logo.jpg" alt="WattsonBot" /></div>
+      WattsonBot
+    </a>
+    <div class="nav-right">
+      <a href="/" class="nav-home">← Home</a>
+      <div class="lang">
+        <button class="on" id="lang-en">EN</button>
+        <span>·</span>
+        <button id="lang-ru">RU</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="eyebrow">Legal</div>
+  <h1>WattsonBot Privacy Policy</h1>
+  <div class="updated">Version privacy-2026-12c · Effective from December 1, 2026</div>
+</div>
+
+<div class="doc-body">
+
+  <div class="doc-lang">
+<h2>1. Who we are</h2>
+<p>WattsonBot ("we", "the Service") is a Telegram service for Tesla notifications, drive and charging history, and statistics. The controller of personal data is Baysongur Binoyevskiy, a private individual, Tbilisi, Georgia.</p>
+<p>The processing is governed by the Law of Georgia on Personal Data Protection.</p>
+<p>The Service is not intended for, or offered to, residents of the European Union, the European Economic Area, the United Kingdom or Switzerland.</p>
+<p>Data questions: the /support command in the @WattsonEVBot bot, or <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>.</p>
+<p>WattsonBot is an independent project and is not affiliated with Tesla, Inc.</p>
+<h2>2. What data we process</h2>
+<p><strong>Account.</strong> Your WattsonBot account is your Telegram account. We store:</p>
+<ul>
+<li>your Telegram ID, Telegram username, internal account number and chosen language;</li>
+<li>the versions of the Terms and of this Policy in force when you registered, and the time of registration;</li>
+<li>your consent to the transfer of data outside Georgia: the text version, the language and the time of consent;</li>
+<li>where you came from or your referral code, if you arrived through a link. Before registration this is kept temporarily, for up to 24 hours;</li>
+<li>the link to the user who invited you and the status of the referral reward;</li>
+<li>the list of viewers you gave access to your car.</li>
+</ul>
+<p><strong>Tesla login.</strong> You sign in on Tesla's own page; we never see your Tesla password. We store:</p>
+<ul>
+<li>your Tesla access tokens, encrypted (AES-256-GCM);</li>
+<li>their expiry and status;</li>
+<li>the Tesla account identifier that Tesla sends us;</li>
+<li>technical data about login attempts.</li>
+</ul>
+<p>We request only these permissions from Tesla:</p>
+<ul>
+<li><code>vehicle_device_data</code> — vehicle data;</li>
+<li><code>vehicle_location</code> — location;</li>
+<li><code>openid</code> — identifying the login;</li>
+<li><code>offline_access</code> — renewing access without signing in again.</li>
+</ul>
+<p>We do not request permissions to control the car (locks, climate, charging and so on) and we never control it.</p>
+<p><strong>Car connection.</strong></p>
+<ul>
+<li>Your Tesla region (Europe or North America).</li>
+<li>A temporary list of the cars in your Tesla account, with VINs and names, so that you can pick one. It includes the cars you do not pick.</li>
+<li>The VIN of the chosen car and its hash, the model and the name.</li>
+<li>The state of the connection and its timestamps.</li>
+<li>Your confirmation "I own this car or have the owner's permission", with its version and time.</li>
+</ul>
+<p><strong>Car data.</strong> Through Tesla Fleet Telemetry the car sends:</p>
+<ul>
+<li>location, speed and routes;</li>
+<li>drives and odometer;</li>
+<li>charging sessions, charge level and battery health, energy use;</li>
+<li>temperatures, tyre pressures, the state of doors, locks and Sentry Mode;</li>
+<li>the software version.</li>
+</ul>
+<p>From this we build drive and charging history, addresses, statistics, charts and notifications. If you imported history from another service, it is kept too. The data is kept in a shared telemetry database with access separated per car.</p>
+<p><strong>Payments.</strong> Plan, subscription status and term, transaction number, payment method and type, time. We do not receive card or wallet details: payment goes through Telegram Stars or @CryptoBot.</p>
+<p><strong>Support requests.</strong> Messages sent with /support or /paysupport (payment questions) are forwarded to the administrator in Telegram together with your username, Telegram ID and plan.</p>
+<p><strong>Technical logs.</strong> Request times and results, and errors. Logs may contain Telegram IDs and the last characters of VINs. Tokens and passwords are deliberately not logged.</p>
+<h2>3. Why, and on what basis</h2>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Connecting your Tesla account, receiving the car's data, including its precise location</td>
+<td>Your separate consent to the processing of Tesla data (see below)</td>
+</tr>
+<tr>
+<td>Account, history, statistics, notifications, Mini App, export</td>
+<td>Performing our contract with you (Terms of Service)</td>
+</tr>
+<tr>
+<td>Subscription, payment, referral programme</td>
+<td>Performing the contract; keeping payment records is also a legal obligation</td>
+</tr>
+<tr>
+<td>Preventing connection of someone else's car, repeat trials and abuse; the erasure log</td>
+<td>Our legitimate interest in the security of the Service and its users</td>
+</tr>
+<tr>
+<td>Support, finding and fixing faults</td>
+<td>Performing the contract and our legitimate interest in a working Service</td>
+</tr>
+</tbody>
+</table>
+<p>Your data is not sold, rented out or used for advertising. We do not take decisions with legal or similarly significant effects on you based solely on automated processing.</p>
+<p><strong>Consent to the processing of Tesla data.</strong> Before your first Tesla login the bot shows a separate screen, "Consent to the processing of Tesla data". It has two separate ticks: the car data the Service cannot work without, and the car's precise location. It can only be confirmed with both, and Tesla cannot be connected without them. With the same consent you acknowledge receipt of the <a href="https://www.tesla.com/legal/privacy">Tesla Customer Privacy Notice</a> and consent to the processing of data by Tesla under that Notice.</p>
+<p>We keep the exact text you accepted, its checksum (SHA-256), the name in your Telegram profile, the date, and the VINs of the cars the consent covers. A withdrawal does not delete this record; it adds the withdrawal date. A new consent is kept as a separate record. With /consents you can see the date of your consent to transfers outside Georgia and the texts of your recent Tesla consents, and withdraw the Tesla consent.</p>
+<p>After you consent, the bot pins the message "📍 The car's location is recorded while it is connected to WattsonBot" in the chat. It is unpinned when you withdraw the consent.</p>
+<p>After a withdrawal the Service stops accepting new data from the car within seconds and asks Tesla to stop sending it. If Tesla does not confirm the stop, or the car is connected another way, the administrator stops the data flow manually. Coordinates received before the withdrawal that are still waiting for an address lookup may be sent to Geoapify. New Tesla logins are closed. The administrator deletes the Tesla data within 30 days, including logs, service copies and backups, and we let you know.</p>
+<h2>4. Who receives data</h2>
+<ul>
+<li><strong>Tesla, Inc.</strong> We receive car data from Tesla with your permission and send Tesla the data-streaming configuration for the chosen car. Tesla is an independent controller: it processes the data it receives under its own <a href="https://www.tesla.com/legal/privacy">Privacy Notice</a>.</li>
+<li><strong>Telegram</strong> — delivers messages, export files and the Mini App, forwards support requests to the administrator, and processes Telegram Stars payments. Telegram is an independent controller and processes data under its own <a href="https://telegram.org/privacy">privacy policy</a>.</li>
+<li><strong>@CryptoBot</strong> — USDT payments, if you choose that method. It receives your Telegram ID, plan, car name and the type of operation.</li>
+<li><strong>Geoapify</strong> — finds addresses for drives, charging sessions and the current location, and draws static route maps. It receives precise coordinates and route points, without your Telegram ID or VIN.</li>
+<li><strong>Open-Meteo</strong> — weather for coordinates rounded to about 1 km.</li>
+<li><strong>QuickChart</strong> — draws charts. It receives the chart's number series, without your Telegram ID or VIN.</li>
+<li><strong>OpenFreeMap</strong> — the map in the Mini App. Map tiles are loaded through our server, so OpenFreeMap sees only the requested map areas, without your IP address, Telegram ID or VIN.</li>
+<li><strong>Open Charge Map</strong> — charging-station search for the bounds of the visible map area.</li>
+<li><strong>Anthropic (Claude)</strong> — helps the administrator investigate faults. Automated reports and log excerpts carry no Telegram IDs (a pseudonym instead), precise coordinates or e-mail addresses, and VINs are cut to their last four characters. When the administrator investigates a fault manually, Claude may also see other data in the server's files.</li>
+<li><strong>HostHatch AB (Malmö, Sweden)</strong> — hosting. The server with the databases is in the United States (Chicago).</li>
+<li><strong>Cloudflare and GitHub Pages</strong> — hosting of the wattsonbot.org website.</li>
+</ul>
+<p>We disclose data to anyone else only when the law requires it.</p>
+<p><strong>Transfers outside Georgia.</strong> The Service's server is in the United States (hosted by HostHatch). Tesla and Anthropic are in the United States too; Geoapify is in Cyprus with servers in Germany and Finland, and some of its requests pass through Cloudflare (United States); the other recipients are in various countries.</p>
+<p>We do not hold a permit of the State Audit Office of Georgia for transfers under a contract, and the United States is not on the approved list of countries with appropriate data protection. Therefore, apart from handling the consent request itself, data is transferred outside Georgia on the basis of your written consent, which the bot asks for in its very first message, before you start using the Service. This request itself is already processed on the server in the United States: before you consent we use your Telegram ID, language and, if you came through an invitation link, its code (valid for no longer than an hour) to show the request. If a Telegram Stars payment is completed before you consent, we store the payment and set up the account and subscription it pays for: Telegram ID, username, language, plan, operation type, car name and payment number. Nothing else is stored before consent apart from technical logs (Article 37 of the Law of Georgia on Personal Data Protection).</p>
+<p>The risks of such a transfer: the laws of the recipient's country may protect data less than Georgian law does; public authorities of that country may obtain access to the data under their own laws; and enforcing your rights there may be harder. To reduce these risks we encrypt Tesla tokens and database backups, and give each recipient only what it needs for its function (section 4 above).</p>
+<p>You can withdraw this consent through /support. The Service cannot work without sending data to the server in the United States, so after withdrawal we delete the car and the account in the same way as an account deletion (section 6).</p>
+<h2>5. How long we keep data</h2>
+<ul>
+<li><strong>While the car is connected.</strong> Drive and charging history is kept for as long as the car is connected to the account.</li>
+<li><strong>Withdrawal of the Tesla data consent.</strong> Tesla data is deleted within 30 days of the withdrawal, including logs and backups (section 3).</li>
+<li><strong>Raw telemetry frames.</strong> Kept for up to 3 days, unprocessed ones for up to 7. After a fault they may sit temporarily in a queue on the server's disk. Frames that could not be stored because of an error are set aside in a separate file on the server for investigation; they are deleted together with the car or manually after the investigation.</li>
+<li><strong>Removing the car.</strong> Currently done on request through /support. Access to the car's data is closed at once and its history is erased permanently. The car's viewers and notification settings are deleted with it. The account and subscription remain. You can export the history first (section 6).</li>
+<li><strong>Trial ended without payment.</strong> 7 days after the end, deletion of the car, its history and the account starts.</li>
+<li><strong>Paid subscription expired.</strong> 30 days after the end, deletion of the car, its history and the account starts.</li>
+<li><strong>Payment records.</strong> Kept as long as the law requires. When the account is deleted, their link to you is removed.</li>
+<li><strong>Account event log.</strong> Kept for 90 days.</li>
+<li><strong>What remains after deletion.</strong> The erasure log: an irreversible hash of the VIN, the car's database number, the operation number and the time. A trial marker in the form of a hash of the Telegram ID, for up to 97 days from the start of the trial, so that the trial cannot be claimed again. An event-log entry recording that the deletion took place, for 90 days.</li>
+<li><strong>Backups.</strong> Regular database backups are encrypted.<ul>
+<li>Two kinds of copies are not encrypted: bot state files (the car's last known readings) and service copies of the main accounts database made before a schema update. State files are normally kept on the server for up to 8 days and, like the other copies, are pulled to the operator's storage device. Service copies never leave the server and are kept for up to 30 days.</li>
+<li>On the server, backups are kept for up to 7 days, and per-car backups for up to 3 days. The latest backup of each database is always kept.</li>
+<li>Off the server, on a separate storage device of the controller in Georgia, only the latest backup of each database is kept. It is replaced by a new one about every 6 hours.</li>
+<li>Deleted data stays in backups until they are replaced. Backups are used only for disaster recovery.</li>
+<li>If a database is restored from a backup, before access is reopened we erase again everything that was deleted after that backup was made.</li>
+</ul>
+</li>
+</ul>
+<h2>6. Your rights</h2>
+<p>You can:</p>
+<ul>
+<li>find out what data we hold about you and get a copy of it;</li>
+<li>correct inaccurate data;</li>
+<li>delete the car or the whole account;</li>
+<li>restrict processing while a dispute about the data is resolved;</li>
+<li>receive the data you gave us in a machine-readable form (portability);</li>
+<li>object to processing based on our legitimate interest;</li>
+<li>complain to the State Audit Office of Georgia, which supervises personal data protection.</li>
+</ul>
+<p>Send your request through /support or to <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>. We will reply within the time set by Georgian law. If that time is extended, we will tell you.</p>
+<p><strong>Exporting history.</strong> The /export command sends up to two CSV files for the chosen period to the chat: drives and charging sessions with times, addresses, distance, energy and calculated figures. Raw frames and tracks are not included; you can request them through /support. The files stay in your Telegram chat; we keep no separate copy of the export.</p>
+<p><strong>Deleting the account.</strong> Currently done through /support. The car and its history, the Tesla tokens, the account and the records linked to your Telegram ID are deleted. Only the records listed under "What remains after deletion" in section 5 and payment records no longer linked to you remain.</p>
+<p><strong>Withdrawing the Tesla consent.</strong> With /consents, free of charge and at any time. What happens after a withdrawal is described in section 3.</p>
+<p><strong>Revoking Tesla access.</strong> You can also revoke access in the Tesla app or account, under third-party apps. New data then stops arriving. The history stays in the account until you delete the car or the account.</p>
+<p><strong>Other drivers of the car.</strong> If other people drive the car, their drives and locations are recorded in the history too. The account holder must tell them so (Terms, section 3). Other drivers can contact us directly at <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>.</p>
+<h2>7. Security</h2>
+<ul>
+<li>Tesla tokens are stored encrypted (AES-256-GCM).</li>
+<li>Connections are protected with TLS.</li>
+<li>Databases are not reachable from the outside network.</li>
+<li>Access to each car's data is separated.</li>
+<li>A car's history in the Mini App is visible only to the account holder and the viewers they invited.</li>
+</ul>
+<h2>8. Age</h2>
+<p>The Service is intended for people aged 16 and over. We do not knowingly process data of children under that age.</p>
+<h2>9. Cookies and website analytics</h2>
+<ul>
+<li><strong>Tesla login.</strong> Our login page sets two functional cookies, each for 15 minutes. They protect the login against request forgery and are removed after login.</li>
+<li><strong>The wattsonbot.org website.</strong> Sets no cookies and uses no analytics. Until 30 November 2026 the website used Google Analytics; it has been removed.</li>
+</ul>
+<h2>10. Changes to this Policy</h2>
+<p>Each revision gets a new version and its own address. Earlier revisions remain available. We will announce material changes in the bot and, where needed, ask you to accept the new revision.</p>
+<p class="previous">Previous versions: <a href="/legal/privacy-2026-12b.html">privacy-2026-12b</a>, <a href="/legal/privacy-2026-12.html">privacy-2026-12</a>, <a href="/legal/privacy-2026-11.html">privacy-2026-11</a></p>
+  </div>
+
+</div>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <h4>WattsonBot</h4>
+        <p>Tesla monitoring delivered through Telegram. Independent, owner-built. Not affiliated with Tesla, Inc.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <div>
+          <a href="/index.html#features">Features</a>
+          <a href="/index.html#pricing">Pricing</a>
+          <a href="/docs.html">Documentation</a>
+        </div>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <div>
+          <a href="/terms.html">Terms of Use</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/refund.html">Refund Policy</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
+        <a href="https://t.me/WattsonEVBot">@WattsonEVBot</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 WattsonBot. All rights reserved.</div>
+      <div>Made for Tesla owners, by a Tesla owner.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('lang-ru').addEventListener('click', () => { location.href = '/ru/legal/privacy-2026-12c.html'; });
+</script>
+</body>
+</html>
