@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://wattsonbot.org/ru/legal/privacy-2026-12d.html">
+<link rel="alternate" hreflang="en" href="https://wattsonbot.org/legal/privacy-2026-12d.html" />
+<link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/legal/privacy-2026-12d.html" />
+<link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/legal/privacy-2026-12d.html" />
+<title>Политика конфиденциальности WattsonBot (privacy-2026-12d)</title>
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Политика конфиденциальности WattsonBot">
+<meta name="twitter:description" content="Как WattsonBot собирает, хранит и защищает ваши данные.">
+<meta name="twitter:image" content="https://wattsonbot.org/og-image.jpg">
+<meta name="twitter:image:alt" content="Политика конфиденциальности WattsonBot">
+<style>
+  :root {
+    --bg: #ffffff; --bg-alt: #f5f5f7; --bg-dark: #1a2240;
+    --ink: #1d1d1f; --ink-mute: #6e6e73; --ink-faint: #86868b;
+    --line: #d2d2d7; --accent: #e9a431; --accent-hover: #f0b13f;
+    --radius: 18px; --maxw: 1240px; --doc-maxw: 720px;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.01em; line-height: 1.6;
+  }
+  ::selection { background: var(--ink); color: var(--bg); }
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,.72);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0,0,0,.08);
+  }
+  .nav-inner {
+    max-width: var(--maxw); margin: 0 auto;
+    padding: 0 22px; height: 52px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 14px;
+  }
+  .nav-brand {
+    display: flex; align-items: center; gap: 8px;
+    font-weight: 600; letter-spacing: -0.02em;
+    text-decoration: none; color: var(--ink);
+  }
+  .nav-logo { width: 28px; height: 28px; border-radius: 7px; overflow: hidden; display: block; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+  .nav-logo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .nav-right { display: flex; align-items: center; gap: 18px; font-size: 13px; }
+  .lang { display: flex; gap: 4px; color: var(--ink-mute); }
+  .lang button { background: none; border: none; cursor: pointer; font: inherit; color: inherit; padding: 2px 6px; border-radius: 6px; }
+  .lang button.on { color: var(--ink); font-weight: 600; }
+  .nav-home { color: var(--ink-mute); text-decoration: none; font-size: 13px; transition: color .2s; }
+  .nav-home:hover { color: var(--ink); }
+  .page-hero {
+    padding: 72px 22px 52px; text-align: center; background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--ink-faint); font-weight: 600; margin-bottom: 14px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .page-hero h1 {
+    font-size: clamp(32px, 4vw, 52px); line-height: 1.1;
+    letter-spacing: -0.028em; font-weight: 700; margin: 0 0 10px;
+  }
+  .page-hero .updated {
+    font-size: 13px; color: var(--ink-faint);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.02em;
+  }
+  .doc-body { max-width: var(--doc-maxw); margin: 0 auto; padding: 0 22px; }
+  .doc-lang { padding: 60px 0 80px; }
+  .doc-body h2 {
+    font-size: 18px; font-weight: 600; letter-spacing: -0.015em;
+    color: var(--ink); margin: 40px 0 10px; line-height: 1.3;
+  }
+  .doc-body h2:first-of-type { margin-top: 0; }
+  .doc-body p { font-size: 16px; color: var(--ink-mute); line-height: 1.65; margin: 0 0 16px; }
+  .doc-body ul { margin: 0 0 16px; padding-left: 0; list-style: none; }
+  .doc-body ul li { font-size: 16px; color: var(--ink-mute); line-height: 1.6; padding: 5px 0 5px 20px; position: relative; }
+  .doc-body ul li::before { content: "–"; position: absolute; left: 0; color: var(--accent); }
+  .doc-body a { color: var(--accent); text-decoration: none; }
+  .doc-body a:hover { text-decoration: underline; }
+  code {
+    background: var(--bg-alt); border: 1px solid var(--line);
+    padding: 1px 6px; border-radius: 5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85em; color: var(--ink);
+  }
+  footer {
+    background: #f5f5f7; padding: 70px 22px 30px;
+    border-top: 1px solid rgba(0,0,0,.06);
+    font-size: 12px; color: var(--ink-mute); line-height: 1.6;
+  }
+  .foot-inner { max-width: var(--maxw); margin: 0 auto; }
+  .foot-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px; padding-bottom: 40px;
+    border-bottom: 1px solid rgba(0,0,0,.08);
+  }
+  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top a { display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0; }
+  .foot-top a:hover { color: var(--ink); }
+  .foot-top p { margin: 8px 0 0; max-width: 36ch; }
+  .foot-bottom { display: flex; justify-content: space-between; padding-top: 24px; flex-wrap: wrap; gap: 16px; }
+  @media (max-width: 700px) {
+    .page-hero { padding: 52px 18px 36px; }
+    .doc-body { padding: 0 18px; }
+    .doc-lang { padding: 44px 0 56px; }
+    .foot-top { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 420px) {
+    .nav-home { display: none; }
+    .foot-top { grid-template-columns: 1fr; }
+    .foot-bottom { flex-direction: column; gap: 6px; }
+  }
+
+  .doc-body table { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 15px; }
+  .doc-body th, .doc-body td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink-mute); }
+  .doc-body th { color: var(--ink); font-weight: 600; }
+  .doc-body ul ul { margin: 4px 0 0; }
+  .doc-body strong { color: var(--ink); font-weight: 600; }
+</style>
+
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/ru/" class="nav-brand">
+      <div class="nav-logo"><img src="/ru/../logo.jpg" alt="WattsonBot" /></div>
+      WattsonBot
+    </a>
+    <div class="nav-right">
+      <a href="/ru/" class="nav-home">← Главная</a>
+      <div class="lang">
+        <button id="lang-en">EN</button>
+        <span>·</span>
+        <button class="on" id="lang-ru">RU</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="eyebrow">Юридическая информация</div>
+  <h1>Политика конфиденциальности WattsonBot</h1>
+  <div class="updated">Версия privacy-2026-12d · Действует с 3 декабря 2026 г.</div>
+</div>
+
+<div class="doc-body">
+
+  <div class="doc-lang">
+<h2>1. Кто мы</h2>
+<p>WattsonBot («мы», «Сервис») — сервис уведомлений, истории поездок и зарядок и статистики для автомобилей Tesla в Telegram. Оператор персональных данных: Байсонгур Биноевский (Baysongur Binoyevskiy), частное лицо, Тбилиси, Грузия.</p>
+<p>К обработке применяется закон Грузии «О защите персональных данных».</p>
+<p>Сервис не предназначен для жителей Европейского союза, Европейской экономической зоны, Великобритании и Швейцарии и не предлагается им.</p>
+<p>Связь по вопросам данных: команда /support в боте @WattsonEVBot или почта <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>.</p>
+<p>WattsonBot — независимый проект и не связан с Tesla, Inc.</p>
+<h2>2. Какие данные мы обрабатываем</h2>
+<p><strong>Аккаунт.</strong> Аккаунт WattsonBot — это ваш Telegram-аккаунт. Мы храним:</p>
+<ul>
+<li>Telegram ID, имя пользователя Telegram, внутренний номер аккаунта и выбранный язык;</li>
+<li>версии Условий и этой Политики, действовавшие при регистрации, и время регистрации;</li>
+<li>ваше согласие на передачу данных за пределы Грузии: версию текста, язык и время согласия;</li>
+<li>источник прихода или реферальный код, если вы пришли по ссылке. До регистрации эти данные хранятся временно, до 24 часов;</li>
+<li>связь с пригласившим вас пользователем и статус реферального бонуса;</li>
+<li>список зрителей, которым вы открыли доступ к машине.</li>
+</ul>
+<p><strong>Вход в Tesla.</strong> Вход выполняется на странице Tesla, ваш пароль Tesla мы не видим. Мы храним:</p>
+<ul>
+<li>токены доступа Tesla, в зашифрованном виде (AES-256-GCM);</li>
+<li>сроки действия и статус доступа;</li>
+<li>идентификатор вашего Tesla-аккаунта, который присылает Tesla;</li>
+<li>технические данные попыток входа.</li>
+</ul>
+<p>Мы запрашиваем у Tesla только эти права:</p>
+<ul>
+<li><code>vehicle_device_data</code> — данные машины;</li>
+<li><code>vehicle_location</code> — местоположение;</li>
+<li><code>openid</code> — идентификация входа;</li>
+<li><code>offline_access</code> — обновление доступа без повторного входа.</li>
+</ul>
+<p>Права на управление машиной (открытие, климат, зарядка и т. п.) мы не запрашиваем и машиной не управляем.</p>
+<p><strong>Подключение машины.</strong></p>
+<ul>
+<li>Регион Tesla (Европа или Северная Америка).</li>
+<li>Временный список машин вашего Tesla-аккаунта с VIN и названиями, чтобы вы выбрали одну. В него входят и машины, которые вы не выбрали.</li>
+<li>VIN выбранной машины и его хеш, модель и название.</li>
+<li>Состояние подключения и время.</li>
+<li>Ваше подтверждение «Я владелец этой машины или у меня есть разрешение владельца» с его версией и временем.</li>
+</ul>
+<p><strong>Данные машины.</strong> Через Tesla Fleet Telemetry машина присылает:</p>
+<ul>
+<li>местоположение, скорость и маршруты;</li>
+<li>поездки и пробег;</li>
+<li>зарядки, заряд и состояние батареи, затраты энергии;</li>
+<li>температуры, давление в шинах, состояние дверей, замков и режима «Охрана»;</li>
+<li>версию ПО.</li>
+</ul>
+<p>Из этих данных мы строим историю поездок и зарядок, адреса, статистику, графики и уведомления. Если вы переносили историю из другого сервиса, хранится и она. Данные хранятся в общей базе телеметрии, доступ к данным каждой машины разграничен.</p>
+<p><strong>Оплата.</strong> Тариф, статус и срок подписки, номер транзакции, способ и тип оплаты, время. Платёжные данные карт и кошельков мы не получаем: оплата проходит в Telegram Stars или через @CryptoBot.</p>
+<p><strong>Обращения в поддержку.</strong> Сообщения, отправленные через /support или /paysupport (вопросы по оплате), пересылаются администратору в Telegram вместе с вашим именем пользователя, Telegram ID и тарифом.</p>
+<p><strong>Технические журналы.</strong> Время и результат запросов и ошибки. Журналы могут содержать Telegram ID и последние символы VIN. Токены и пароли в журналы намеренно не пишутся.</p>
+<h2>3. Зачем и на каком основании</h2>
+<table>
+<thead>
+<tr>
+<th>Цель</th>
+<th>Основание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Подключение аккаунта Tesla, получение данных машины, в том числе её точного местоположения</td>
+<td>Ваше отдельное согласие на обработку данных Tesla (см. ниже)</td>
+</tr>
+<tr>
+<td>Аккаунт, история, статистика, уведомления, Mini App, выгрузка</td>
+<td>Исполнение договора с вами (Условия использования)</td>
+</tr>
+<tr>
+<td>Подписка, оплата, реферальная программа</td>
+<td>Исполнение договора; хранение платёжных записей — также требования закона</td>
+</tr>
+<tr>
+<td>Защита от подключения чужой машины, повторного пробного периода и злоупотреблений; журнал удалений</td>
+<td>Наш законный интерес в безопасности Сервиса и его пользователей</td>
+</tr>
+<tr>
+<td>Поддержка, поиск и исправление сбоев</td>
+<td>Исполнение договора и наш законный интерес в работоспособности Сервиса</td>
+</tr>
+</tbody>
+</table>
+<p>Данные не продаются, не сдаются в аренду и не используются для рекламы. Решений, которые юридически значимо влияют на вас, только на основании автоматической обработки мы не принимаем.</p>
+<p><strong>Согласие на обработку данных Tesla.</strong> Перед первым входом в Tesla бот показывает отдельный экран «Согласие на обработку данных Tesla». На нём две отдельные отметки: данные машины, без которых Сервис не работает, и точное местоположение машины. Подтвердить можно только обе вместе, без них подключить Tesla нельзя. Этим же согласием вы подтверждаете, что получили <a href="https://www.tesla.com/legal/privacy">Уведомление о конфиденциальности Tesla</a>, и соглашаетесь на обработку данных компанией Tesla по этому уведомлению.</p>
+<p>Мы сохраняем точный текст, который вы приняли, его контрольную сумму (SHA-256), имя из вашего профиля Telegram, дату и VIN машин, к которым относится согласие. При отзыве запись не удаляется, а получает дату отзыва. Новое согласие сохраняется отдельной записью. Командой /consents можно посмотреть дату согласия на передачу данных за пределы Грузии и тексты последних согласий Tesla, а также отозвать согласие Tesla.</p>
+<p>После согласия бот закрепляет в чате сообщение «📍 Местоположение машины записывается, пока она подключена к WattsonBot». При отзыве согласия оно открепляется.</p>
+<p>После отзыва Сервис в течение нескольких секунд перестаёт принимать новые данные машины и просит Tesla прекратить их отправку. Если машина подключена входом в Tesla через /start, подключена иным способом или Tesla не подтвердила остановку, отправку у Tesla останавливает администратор вручную. Координаты, полученные до отзыва и ещё ожидающие определения адреса, могут быть отправлены в Geoapify. Новые входы в Tesla закрываются. Данные Tesla администратор удаляет в течение 30 дней, включая журналы, служебные и резервные копии, и мы сообщаем вам об этом.</p>
+<h2>4. Кому передаются данные</h2>
+<ul>
+<li><strong>Tesla, Inc.</strong> Мы получаем от Tesla данные машины по вашему разрешению и передаём Tesla настройку отправки данных для выбранной машины. Tesla — самостоятельный оператор: данные, которые она получает, Tesla обрабатывает по своей <a href="https://www.tesla.com/legal/privacy">Политике конфиденциальности</a>.</li>
+<li><strong>Telegram</strong> — доставка сообщений, файлов выгрузки и Mini App, пересылка обращений администратору, оплата в Telegram Stars. Telegram — самостоятельный оператор и обрабатывает данные по своей <a href="https://telegram.org/privacy">политике конфиденциальности</a>.</li>
+<li><strong>@CryptoBot</strong> — оплата в USDT, если вы выбрали этот способ. Ему передаются Telegram ID, тариф, название машины и тип операции.</li>
+<li><strong>Geoapify</strong> — определяет адреса поездок, зарядок и текущего местоположения и рисует статические карты маршрутов. Передаются точные координаты и точки маршрута, без Telegram ID и VIN.</li>
+<li><strong>Open-Meteo</strong> — погода по координатам, округлённым примерно до 1 км.</li>
+<li><strong>QuickChart</strong> — рисует графики. Передаются числовые ряды графика, без Telegram ID и VIN.</li>
+<li><strong>OpenFreeMap</strong> — карта в Mini App. Фрагменты карты загружаются через наш сервер, поэтому OpenFreeMap видит только запрошенные районы карты, без вашего IP-адреса, Telegram ID и VIN.</li>
+<li><strong>Open Charge Map</strong> — поиск зарядных станций по границам видимой области карты.</li>
+<li><strong>Anthropic (Claude)</strong> — помогает администратору разбирать сбои. В автоматические отчёты и выдержки из журналов Telegram ID не попадают (вместо них псевдоним), как и точные координаты и почта; от VIN остаются последние четыре символа. При ручном разборе сбоя администратором Claude может увидеть и другие данные из файлов сервера.</li>
+<li><strong>HostHatch AB (Мальмё, Швеция)</strong> — хостинг. Сервер с базами находится в США (Чикаго).</li>
+<li><strong>Cloudflare и GitHub Pages</strong> — размещение сайта wattsonbot.org.</li>
+</ul>
+<p>Раскрыть данные иным лицам мы можем только по требованию закона.</p>
+<p><strong>Передача за пределы Грузии.</strong> Сервер Сервиса находится в США (хостинг HostHatch). Tesla и Anthropic тоже находятся в США; Geoapify — на Кипре, с серверами в Германии и Финляндии, а часть его запросов проходит через Cloudflare (США); остальные получатели — в разных странах.</p>
+<p>У нас нет разрешения Государственной аудиторской службы Грузии на передачу данных по договору, а США не входят в утверждённый список стран с надлежащей защитой данных. Поэтому, кроме обработки самого запроса согласия, данные передаются за пределы Грузии на основании вашего письменного согласия, которое бот запрашивает первым же сообщением, до начала использования Сервиса. Сам этот запрос уже обрабатывается на сервере в США: до согласия мы используем ваш Telegram ID, язык и код приглашения из ссылки, если вы пришли по ней (он действует не дольше часа), чтобы показать запрос. Если до согласия завершается оплата в Telegram Stars, мы сохраняем платёж и оформляем по нему аккаунт и подписку: Telegram ID, имя пользователя, язык, тариф, тип операции, название машины и номер платежа. Больше до согласия ничего не сохраняется, кроме технических журналов (статья 37 закона Грузии «О защите персональных данных»).</p>
+<p>Риски такой передачи: законы страны получателя могут защищать данные слабее, чем закон Грузии; государственные органы этой страны могут получить к ним доступ по своим законам; защитить свои права там может быть сложнее. Чтобы снизить риски, мы шифруем токены Tesla и резервные копии баз данных и передаём каждому получателю только то, что нужно для его работы (раздел 4 выше).</p>
+<p>Согласие можно отозвать через /support. Без передачи данных на сервер в США Сервис работать не может, поэтому после отзыва мы удалим машину и аккаунт так же, как при удалении аккаунта (раздел 6).</p>
+<h2>5. Сколько мы храним данные</h2>
+<ul>
+<li><strong>История машины.</strong> История поездок и зарядок хранится, пока вы не попросите удалить машину или аккаунт либо не отзовёте согласие на обработку данных Tesla.</li>
+<li><strong>Отзыв согласия на обработку данных Tesla.</strong> Данные Tesla удаляются в течение 30 дней после отзыва, включая журналы и резервные копии (раздел 3).</li>
+<li><strong>Сырые кадры телеметрии.</strong> Хранятся до 3 дней, необработанные — до 7. При сбое они могут временно храниться в очереди на диске сервера. Кадры, которые не удалось сохранить из-за ошибки, откладываются в отдельный файл на сервере для разбора; они удаляются вместе с машиной или вручную после разбора.</li>
+<li><strong>Удаление машины.</strong> Сейчас выполняется администратором по запросу через /support. При выполнении запроса доступ к данным машины закрывается, история стирается без возврата. Вместе с историей удаляются зрители и настройки уведомлений этой машины. Аккаунт и подписка остаются. Перед удалением можно выгрузить историю (раздел 6).</li>
+<li><strong>Пробный период или подписка закончились.</strong> Сбор новых данных прекращается: мы просим Tesla остановить отправку и останавливаем бота машины. Аккаунт, подключение машины и уже собранная история сохраняются. Автоматического удаления по сроку нет. После оплаты сбор можно возобновить; иногда для этого нужно снова войти в Tesla через /start и подтвердить настройку передачи данных. Если после возобновления машина передаст часть записей, сделанных во время перерыва, они могут попасть в историю.</li>
+<li><strong>Платёжные записи.</strong> Хранятся столько, сколько требует закон. При удалении аккаунта их связь с вами обнуляется.</li>
+<li><strong>Журнал событий аккаунта.</strong> Хранится 90 дней.</li>
+<li><strong>Что остаётся после удаления.</strong> Журнал удалений: хеш VIN (SHA-256), номер машины в базе, номер операции и время. Он не мешает подключить ту же машину снова: новое подключение принимает только новые данные. Запись в журнале событий о том, что удаление выполнено, — 90 дней.</li>
+<li><strong>Отметки о пробном периоде.</strong> Хеш вашего Telegram ID и хеш VIN машины, вычисленные с секретным ключом сервера, — около 97 дней с начала пробного периода, чтобы его нельзя было получать повторно. Они сохраняются и после удаления аккаунта.</li>
+<li><strong>Резервные копии.</strong> Регулярные копии баз шифруются.<ul>
+<li>Не шифруются два вида копий: файлы состояния ботов (последние известные показания машины) и служебные копии основной базы аккаунтов, которые создаются перед обновлением её структуры. Файлы состояния обычно хранятся на сервере до 8 дней и, как и остальные копии, забираются на накопитель оператора. Служебные копии не покидают сервер и хранятся до 30 дней.</li>
+<li>На сервере копии хранятся до 7 дней, копии отдельных машин — до 3 дней. Последняя копия каждой базы сохраняется всегда.</li>
+<li>Вне сервера, на отдельном накопителе оператора в Грузии, хранится только последняя копия каждой базы. Она заменяется новой примерно каждые 6 часов.</li>
+<li>Удалённые данные остаются в копиях, пока копии не заменятся. Копии используются только для восстановления после аварии.</li>
+<li>Если базу восстанавливают из копии, мы до открытия доступа повторно стираем всё, что было удалено после создания этой копии.</li>
+</ul>
+</li>
+</ul>
+<h2>6. Ваши права</h2>
+<p>Вы можете:</p>
+<ul>
+<li>узнать, какие данные о вас мы храним, и получить их копию;</li>
+<li>исправить неточные данные;</li>
+<li>удалить машину или весь аккаунт;</li>
+<li>ограничить обработку, пока решается спор о данных;</li>
+<li>получить данные, которые вы нам предоставили, в машиночитаемом виде (переносимость);</li>
+<li>возразить против обработки на основании нашего законного интереса;</li>
+<li>подать жалобу в Государственную аудиторскую службу Грузии, которая надзирает за защитой персональных данных.</li>
+</ul>
+<p>Запрос отправьте через /support или на <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>. Ответим в срок, установленный законом Грузии. Если срок продлевается, мы сообщим об этом.</p>
+<p><strong>Выгрузка истории.</strong> Команда /export присылает в чат до двух CSV-файлов за выбранный период: поездки и зарядки с временем, адресами, пробегом, энергией и расчётными показателями. Сырые кадры и треки в выгрузку не входят, их можно запросить через /support. Файлы остаются в вашем чате Telegram, отдельной копии выгрузки мы не храним. Команда работает в личном чате с ботом, пока бот машины активен; в остальных случаях копию истории можно запросить через /support.</p>
+<p><strong>Удаление аккаунта.</strong> Сейчас выполняется через /support. Удаляются машина и её история, токены Tesla, аккаунт и записи, связанные с вашим Telegram ID. Остаются записи из раздела 5 «Что остаётся после удаления» и «Отметки о пробном периоде», прежние записи журнала событий аккаунта с вашим Telegram ID (до 90 дней), платёжные записи без связи с вами и резервные копии до их замены.</p>
+<p><strong>Отзыв согласия Tesla.</strong> Командой /consents, бесплатно и в любой момент. Что происходит после отзыва, описано в разделе 3.</p>
+<p><strong>Отзыв доступа Tesla.</strong> Доступ можно также отозвать в приложении или аккаунте Tesla, в разделе сторонних приложений. После этого новые данные перестают поступать. История остаётся в аккаунте, пока вы не удалите машину или аккаунт.</p>
+<p><strong>Другие водители машины.</strong> Если машиной пользуются другие люди, их поездки и местоположение тоже попадают в историю. Владелец аккаунта обязан предупредить их об этом (Условия, раздел 3). Другие водители могут обратиться к нам напрямую через <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>.</p>
+<h2>7. Безопасность</h2>
+<ul>
+<li>Токены Tesla хранятся зашифрованными (AES-256-GCM).</li>
+<li>Соединения защищены TLS.</li>
+<li>Базы закрыты от внешней сети.</li>
+<li>Доступ к данным каждой машины разграничен.</li>
+<li>Историю машины в Mini App видят только владелец аккаунта и приглашённые им зрители.</li>
+</ul>
+<h2>8. Возраст</h2>
+<p>Сервис предназначен для лиц от 16 лет. Мы сознательно не обрабатываем данные детей младше этого возраста.</p>
+<h2>9. Cookie и аналитика сайта</h2>
+<ul>
+<li><strong>Вход в Tesla.</strong> Наша страница входа ставит два служебных cookie, каждый на 15 минут. Они защищают вход от подделки запроса и удаляются после входа.</li>
+<li><strong>Сайт wattsonbot.org.</strong> Не ставит cookie и не использует аналитику. До 30 ноября 2026 г. на сайте работал Google Analytics, теперь он отключён.</li>
+</ul>
+<h2>10. Изменения Политики</h2>
+<p>Каждая редакция получает новую версию и отдельный адрес. Прежние редакции остаются доступными. О существенных изменениях мы сообщим в боте и, если нужно, попросим принять новую редакцию.</p>
+<p class="previous">Прежние редакции: <a href="/ru/legal/privacy-2026-12c.html">privacy-2026-12c</a>, <a href="/ru/legal/privacy-2026-12b.html">privacy-2026-12b</a>, <a href="/ru/legal/privacy-2026-12.html">privacy-2026-12</a>, <a href="/ru/legal/privacy-2026-11.html">privacy-2026-11</a></p>
+  </div>
+
+</div>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <h4>WattsonBot</h4>
+        <p>Мониторинг Tesla через Telegram. Независимый проект, создан владельцем. Не аффилирован с Tesla, Inc.</p>
+      </div>
+      <div>
+        <h4>Продукт</h4>
+        <div>
+          <a href="/ru/index.html#features">Возможности</a>
+          <a href="/ru/index.html#pricing">Тарифы</a>
+          <a href="/ru/docs.html">Документация</a>
+        </div>
+      </div>
+      <div>
+        <h4>Юридическая информация</h4>
+        <div>
+          <a href="/ru/terms.html">Условия использования</a>
+          <a href="/ru/privacy.html">Политика конфиденциальности</a>
+          <a href="/ru/refund.html">Политика возврата</a>
+        </div>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
+        <a href="https://t.me/WattsonEVBot">@WattsonEVBot</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 WattsonBot. Все права защищены.</div>
+      <div>Для владельцев Tesla, от владельца Tesla.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('lang-en').addEventListener('click', () => { location.href = '/legal/privacy-2026-12d.html'; });
+</script>
+</body>
+</html>
