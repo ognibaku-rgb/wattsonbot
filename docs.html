@@ -431,35 +431,35 @@
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Choose a plan</h4>
-          <p>Select <strong>Solo</strong> ($5/mo) for full access to all commands, stats and alerts.</p>
+          <h4>Create your account</h4>
+          <p>Choose your language and accept the Terms and Privacy Policy. This creates your WattsonBot account before anything is connected to Tesla.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Complete payment</h4>
-          <p>You'll receive a secure checkout link. After payment your bot is provisioned automatically — takes about 1 minute.</p>
+          <h4>Sign in with Tesla</h4>
+          <p>Tap <strong>Sign in with Tesla</strong>, log in on Tesla's own page and approve read-only access. Then pick your car in the chat and confirm that you are its owner or have the owner's permission.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">4</div>
         <div class="step-body">
-          <h4>Connect your Tesla</h4>
-          <p>Get your refresh token as described in <a href="#token">how to get a refresh token</a> below and paste it into the bot. Either way, the bot only reads car data with it — it never sends commands to the car.</p>
+          <h4>Wait for the first data</h4>
+          <p>The car may need to be awake and online. If Tesla asks you to add the WattsonBot virtual key, the bot shows the link. Details: <a href="#token">how to connect your Tesla</a> below.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">5</div>
         <div class="step-body">
-          <h4>You're live</h4>
-          <p>The bot sends a first status message and alerts begin automatically. Use the keyboard or type commands to query your car anytime.</p>
+          <h4>Free trial, then $5/month</h4>
+          <p>The bot confirms when the car sends its first data, and the 7-day free trial starts then. After the trial each month is a separate payment in Telegram (Stars or crypto), with no auto-renewal. Use the keyboard or type commands to query your car anytime.</p>
         </div>
       </div>
     </div>
 
-    <h3 id="token">How to get a Tesla refresh token</h3>
-    <p>Both tools are third-party open-source apps recommended by the <a href="https://docs.teslamate.org/docs/faq/">TeslaMate FAQ</a>. Full step-by-step for each: see <a href="#token-faq">How do I get a Tesla refresh token?</a> in the FAQ below.</p>
+    <h3 id="token">How to connect your Tesla</h3>
+    <p>WattsonBot uses Tesla's official sign-in (Fleet API). Full step-by-step: see <a href="#token-faq">How do I connect my Tesla?</a> in the FAQ below.</p>
   </div>
 
   <!-- COMMANDS -->
@@ -537,7 +537,7 @@
         <div class="alert-icon">⚡</div>
         <div class="alert-body">
           <h4>Charging started</h4>
-          <p>Sent ~35 seconds after plug is connected and charging begins. Delay filters false triggers.</p>
+          <p>Sent after the plug is connected and charging begins.</p>
         </div>
       </div>
       <div class="alert-card">
@@ -671,7 +671,7 @@
       </div>
       <div class="setting-item">
         <h4>Cancel</h4>
-        <p>Use the billing portal link in the /billing message. Cancellation takes effect at the end of the current billing period — you keep access until then.</p>
+        <p>There is no auto-renewal, so there is nothing to cancel: if you don't pay for the next month, access ends after the current period. /billing shows your status.</p>
       </div>
     </div>
   </div>
@@ -686,31 +686,20 @@
         <p>Check ℹ️ /status to see if MQTT is connected. If not, tap 🔄 /reconnect. If it persists, contact <a href="mailto:wattsonevbot@gmail.com">support</a>.</p>
       </div>
       <div class="faq-item" id="token-faq">
-        <h4>How do I get a Tesla refresh token?</h4>
-        <p>A refresh token is a long-lived credential that lets the bot read your car's data without your password. The token itself gives the same access as the Tesla app, so share it only with a service you trust: WattsonBot uses it only to read data and never sends commands to the car. Changing your Tesla password invalidates it.</p>
-        <p><strong>📱 iPhone / Mac — Auth App for Tesla</strong></p>
+        <h4>How do I connect my Tesla?</h4>
+        <p>WattsonBot uses Tesla's official sign-in (Fleet API). You sign in on Tesla's own page, so your password never reaches us, and you approve read-only access to vehicle data and location. The bot never asks for permission to control the car.</p>
         <ol>
-          <li>Install <a href="https://apps.apple.com/us/app/auth-app-for-tesla/id1552058613">Auth App for Tesla</a> from the App Store</li>
-          <li>Open the app, tap Sign In</li>
-          <li>Log in with your Tesla account in the in-app browser — this is Tesla's own login page, your password never passes through the app or WattsonBot</li>
-          <li>Enter your MFA code if prompted</li>
-          <li>Find the card labeled <strong>Refresh Token</strong> ("Long-lived") and tap Copy</li>
-          <li>Paste it into the WattsonBot chat</li>
+          <li>Open @WattsonEVBot and tap <strong>Sign in with Tesla</strong></li>
+          <li>Log in on Tesla's page in your browser and enter your MFA code if prompted</li>
+          <li>Approve read-only access and return to the bot</li>
+          <li>Pick your car in the chat. If Tesla asks you to add the WattsonBot virtual key to the car, the bot shows the link and how</li>
+          <li>When the car sends its first data, the bot confirms and alerts start</li>
         </ol>
-        <p><strong>💻 Windows / Linux / Mac — Tesla Auth</strong></p>
-        <ol>
-          <li>Download the latest release for your OS from <a href="https://github.com/adriankumpf/tesla_auth/releases/latest">Tesla Auth</a></li>
-          <li>Run it (macOS/Linux may require allowing it in Security settings)</li>
-          <li>It opens a browser to Tesla's real login page — sign in, enter MFA if enabled</li>
-          <li>The final window shows your Access Token and Refresh Token</li>
-          <li>Copy the Refresh Token</li>
-          <li>Paste it into the WattsonBot chat</li>
-        </ol>
-        <p>Stuck? Send /support in the bot chat — we'll walk you through it.</p>
+        <p>You can revoke access at any time in your Tesla account under third-party apps. Stuck? Send /support in the bot chat.</p>
       </div>
       <div class="faq-item">
         <h4>How do I change my plan?</h4>
-        <p>Use 💳 /billing to get a billing portal link where you can upgrade, downgrade, or cancel.</p>
+        <p>Use 💳 /billing to see your subscription status and renew. There is no auto-renewal: each month is a separate payment in Telegram (Stars or crypto).</p>
       </div>
       <div class="faq-item">
         <h4>Why did I get a false drive alert?</h4>
@@ -722,7 +711,7 @@
       </div>
       <div class="faq-item">
         <h4>Is my Tesla password stored?</h4>
-        <p>No. WattsonBot only uses your refresh token. Your password is never sent to us. To revoke it at any time, change your Tesla password — that invalidates the token.</p>
+        <p>No. You sign in on Tesla's own page, so your password is never sent to us. You can revoke WattsonBot's access at any time in your Tesla account under third-party apps.</p>
       </div>
     </div>
   </div>
