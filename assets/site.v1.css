@@ -896,3 +896,68 @@
   .mini-cap p { color:var(--ink-mute); font-size:14px; line-height:1.5; max-width:250px; }
   @media (max-width:1000px) { .mini-grid { grid-template-columns:repeat(2,1fr); } }
   @media (max-width:560px) { .mini-grid { grid-template-columns:1fr; } }
+
+  /* ───────── ROUTE REPLAY POSTER ───────── */
+  .replay-embed {
+    position: relative;
+    max-width: 1000px;
+    margin: 40px auto 24px;
+    aspect-ratio: 21 / 9;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid #27313f;
+    background: #0d1117;
+  }
+  .replay-embed svg { display: block; width: 100%; height: 100%; }
+  .replay-embed .replay-open {
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 17px;
+  }
+  .replay-embed.live { aspect-ratio: auto; }
+  .replay-embed iframe { display: block; width: 100%; height: 640px; border: 0; }
+  @media (max-width: 768px) {
+    .replay-embed { aspect-ratio: 4 / 3; }
+    .replay-embed iframe { height: 560px; }
+  }
+
+  /* ───────── HERO TRUST ROW + MOBILE STICKY CTA ───────── */
+  .hero-trust {
+    list-style: none;
+    margin: 14px auto 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 22px;
+    font-size: 13px;
+    color: var(--ink-mute);
+  }
+  .hero-trust li { display: inline-flex; align-items: center; gap: 7px; }
+  .hero-trust li::before {
+    content: "";
+    width: 14px; height: 14px;
+    background: var(--accent);
+    -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3 8.5l3.2 3L13 5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/contain no-repeat;
+    mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3 8.5l3.2 3L13 5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/contain no-repeat;
+  }
+  .sticky-cta { display: none; }
+  @media (max-width: 768px) {
+    .sticky-cta {
+      display: flex;
+      position: fixed;
+      left: 16px; right: 16px;
+      bottom: max(16px, env(safe-area-inset-bottom));
+      justify-content: center;
+      z-index: 60;
+      padding: 14px 24px;
+      box-shadow: 0 10px 30px -8px rgba(3,105,161,0.55);
+      transform: translateY(160%);
+      visibility: hidden;
+      transition: transform .2s ease, visibility 0s linear .2s;
+    }
+    .sticky-cta.show { transform: none; visibility: visible; transition: transform .2s ease; }
+    footer { padding-bottom: 96px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .sticky-cta, .sticky-cta.show { transition: none; } }

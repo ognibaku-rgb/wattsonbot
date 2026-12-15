@@ -169,6 +169,7 @@
 </head>
 <body>
 
+<a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary sticky-cta" data-i18n="hero.cta" data-cta="sticky" aria-hidden="true" tabindex="-1">Start free trial in Telegram</a>
 <!-- NAV -->
 <nav class="nav">
   <div class="nav-inner">
@@ -206,6 +207,11 @@
     <a href="#how" class="btn btn-link" data-i18n="hero.learn">Learn how it works</a>
   </div>
   <p class="hero-note" data-i18n="hero.note">7-day free trial · no card needed · then $5/month</p>
+  <ul class="hero-trust">
+    <li data-i18n="hero.t1">Sign-in on Tesla's own page</li>
+    <li data-i18n="hero.t2">No password shared</li>
+    <li data-i18n="hero.t3">Revoke any time</li>
+  </ul>
 
   <div class="hero-stage">
     <div class="stage-bg">
@@ -269,7 +275,7 @@ Battery: 78% · 320 km range</div>
         <div class="tile-art">
           <div class="art-bolt">
             <svg viewBox="0 0 24 24" fill="none">
-              <path d="M13 2L4.5 14h6L9 22l9.5-12h-6L13 2z" fill="#e9a431"/>
+              <path d="M13 2L4.5 14h6L9 22l9.5-12h-6L13 2z" fill="#38bdf8"/>
             </svg>
           </div>
         </div>
@@ -301,12 +307,12 @@ Battery: 78% · 320 km range</div>
             <svg viewBox="0 0 400 240" preserveAspectRatio="none">
               <defs>
                 <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#e9a431" stop-opacity="0.3"/>
-                  <stop offset="100%" stop-color="#e9a431" stop-opacity="0"/>
+                  <stop offset="0%" stop-color="#0284c7" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
                 </linearGradient>
               </defs>
               <path d="M0,180 L40,160 L80,170 L120,120 L160,140 L200,90 L240,110 L280,60 L320,80 L360,40 L400,55 L400,240 L0,240 Z" fill="url(#g1)"/>
-              <path d="M0,180 L40,160 L80,170 L120,120 L160,140 L200,90 L240,110 L280,60 L320,80 L360,40 L400,55" fill="none" stroke="#e9a431" stroke-width="2.5"/>
+              <path d="M0,180 L40,160 L80,170 L120,120 L160,140 L200,90 L240,110 L280,60 L320,80 L360,40 L400,55" fill="none" stroke="#0284c7" stroke-width="2.5"/>
             </svg>
           </div>
         </div>
@@ -321,9 +327,9 @@ Battery: 78% · 320 km range</div>
         </div>
         <div class="tile-art">
           <svg viewBox="0 0 600 200" style="width:100%; height: 180px;">
-            <path d="M40,160 Q200,40 300,100 T560,80" fill="none" stroke="#e9a431" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
-            <circle cx="40" cy="160" r="6" fill="#e9a431"/>
-            <circle cx="560" cy="80" r="6" fill="#e9a431"/>
+            <path d="M40,160 Q200,40 300,100 T560,80" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
+            <circle cx="40" cy="160" r="6" fill="#38bdf8"/>
+            <circle cx="560" cy="80" r="6" fill="#38bdf8"/>
             <text x="56" y="180" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">HOME</text>
             <text x="500" y="68" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">SUPERCHARGER</text>
           </svg>
@@ -402,6 +408,39 @@ Battery: 78% · 320 km range</div>
   </div>
 </section>
 
+<!-- ROUTE REPLAY TEASER -->
+<section id="replay">
+  <div class="wrap" style="text-align:center;">
+    <div class="section-eyebrow" data-i18n="replay.eyebrow">Trip route replay</div>
+    <h2 class="headline center" data-i18n="replay.title">See where the range went.</h2>
+    <p class="section-sub center" data-i18n="replay.sub">Every drive comes back as a speed-coloured map — battery, route, and where the car plugged in. Try the interactive demo.</p>
+    <div class="replay-embed" data-src="route-replay.html?embed=1">
+      <svg viewBox="0 0 900 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Speed-coloured route map from a sample drive">
+        <rect width="900" height="420" fill="#0d1117"/>
+        <g stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" fill="none"><path d="M0,60 H900"/><path d="M0,120 H900"/><path d="M0,180 H900"/><path d="M0,240 H900"/><path d="M0,300 H900"/><path d="M0,360 H900"/><path d="M100,0 V420"/><path d="M200,0 V420"/><path d="M300,0 V420"/><path d="M400,0 V420"/><path d="M500,0 V420"/><path d="M600,0 V420"/><path d="M700,0 V420"/><path d="M800,0 V420"/></g>
+        <g fill="none" stroke-width="7" stroke-linecap="round">
+        <path d="M70,320 L130,300" stroke="#2ecc71"/>
+        <path d="M130,300 L190,285" stroke="#2ecc71"/>
+        <path d="M190,285 L250,250" stroke="#1abc9c"/>
+        <path d="M250,250 L300,215" stroke="#1abc9c"/>
+        <path d="M300,215 L360,190" stroke="#3498db"/>
+        <path d="M360,190 L430,170" stroke="#3498db"/>
+        <path d="M430,170 L500,140" stroke="#3498db"/>
+        <path d="M500,140 L560,110" stroke="#e67e22"/>
+        <path d="M560,110 L640,100" stroke="#e67e22"/>
+        <path d="M640,100 L720,115" stroke="#e74c3c"/>
+        <path d="M720,115 L790,90" stroke="#e67e22"/>
+        <path d="M790,90 L850,70" stroke="#3498db"/>
+        </g>
+        <circle cx="70" cy="320" r="9" fill="#2ecc71" stroke="#0d1117" stroke-width="3"/>
+        <circle cx="850" cy="70" r="9" fill="#e74c3c" stroke="#0d1117" stroke-width="3"/>
+      </svg>
+      <button type="button" class="replay-open btn btn-primary" data-i18n="replay.play">▶ Play the demo</button>
+    </div>
+    <a href="route-replay.html" class="btn btn-link" data-i18n="replay.link" data-cta="route_replay_teaser">Open the replay demo</a>
+  </div>
+</section>
+
 <!-- MINI APP SHOWCASE -->
 <section class="alt" id="miniapp" data-screen-label="02b Mini App">
   <div class="wrap">
@@ -471,16 +510,6 @@ Battery: 78% · 320 km range</div>
     <span>Web</span>
     <span>macOS</span>
     <span>Telegram Desktop</span>
-  </div>
-</section>
-
-<!-- ROUTE REPLAY TEASER -->
-<section class="alt">
-  <div class="wrap" style="text-align:center;">
-    <div class="section-eyebrow" data-i18n="replay.eyebrow">Trip route replay</div>
-    <h2 class="headline center" data-i18n="replay.title">See where the range went.</h2>
-    <p class="section-sub center" data-i18n="replay.sub">Every drive comes back as a speed-coloured map — battery, route, and where the car plugged in. Try the interactive demo.</p>
-    <a href="route-replay.html" class="btn btn-link" data-i18n="replay.link" data-cta="route_replay_teaser">Open the replay demo</a>
   </div>
 </section>
 
@@ -708,6 +737,9 @@ Battery: 78% · 320 km range</div>
       "hero.cta": "Start free trial in Telegram",
       "hero.learn": "Learn how it works",
       "hero.note": "7-day free trial · no card needed · then $5/month",
+      "hero.t1": "Sign-in on Tesla's own page",
+      "hero.t2": "No password shared",
+      "hero.t3": "Revoke any time",
       "feat.eyebrow": "Features",
       "feat.title": 'Everything you need. <br/><span style="color:var(--ink-mute)">Nothing you don\'t.</span>',
       "feat.charge.title": "Know the moment current flows.",
@@ -730,6 +762,7 @@ Battery: 78% · 320 km range</div>
       "replay.title": "See where the range went.",
       "replay.sub": "Every drive comes back as a speed-coloured map — battery, route, and where the car plugged in. Try the interactive demo.",
       "replay.link": "Open the replay demo",
+      "replay.play": "▶ Play the demo",
       "how.eyebrow": "Setup",
       "how.title": 'Up and running. <br/><span style="color:#86868b;">In about 5 minutes.</span>',
       "how.s1.title": "Open the bot",
@@ -867,6 +900,9 @@ Battery: 78% · 320 km range</div>
       "hero.cta": "Начать бесплатно в Telegram",
       "hero.learn": "Как это работает",
       "hero.note": "7 дней бесплатно · без карты · затем $5 в месяц",
+      "hero.t1": "Вход на странице Tesla",
+      "hero.t2": "Пароль не передаётся",
+      "hero.t3": "Отзыв доступа в любой момент",
       "feat.eyebrow": "Возможности",
       "feat.title": 'Всё необходимое. <br/><span style="color:var(--ink-mute)">И ничего лишнего.</span>',
       "feat.charge.title": "Знайте момент, когда пошёл ток.",
@@ -889,6 +925,7 @@ Battery: 78% · 320 km range</div>
       "replay.title": "Видно, куда ушёл запас хода.",
       "replay.sub": "Каждая поездка возвращается картой в цветах скорости — заряд, маршрут и где машина встала на зарядку. Попробуй интерактивное демо.",
       "replay.link": "Открыть демо",
+      "replay.play": "▶ Запустить демо",
       "how.eyebrow": "Настройка",
       "how.title": 'Готово к работе. <br/><span style="color:#86868b;">Примерно за 5 минут.</span>',
       "how.s1.title": "Откройте бота",
@@ -987,5 +1024,39 @@ Battery: 78% · 320 km range</div>
 </script>
 
 
+<script>
+  // Replay demo: the poster is static; the real map (OpenStreetMap tiles) loads only after a click.
+  (function () {
+    var box = document.querySelector('.replay-embed');
+    if (!box) return;
+    box.querySelector('.replay-open').addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = box.getAttribute('data-src');
+      f.title = 'Trip route replay demo';
+      f.height = '640';
+      f.setAttribute('loading', 'lazy');
+      box.replaceChildren(f);
+      box.classList.add('live');
+    });
+  })();
+</script>
+<script>
+  // Mobile sticky CTA: visible once the hero buttons have scrolled away, hidden again at the closing CTA.
+  (function () {
+    var bar = document.querySelector('.sticky-cta');
+    var heroCta = document.querySelector('.hero .cta-row');
+    var endCta = document.querySelector('[data-screen-label="06 CTA"]');
+    if (!bar || !heroCta || !('IntersectionObserver' in window)) return;
+    var heroOut = false, endIn = false;
+    function sync() {
+      var on = heroOut && !endIn;
+      bar.classList.toggle('show', on);
+      bar.setAttribute('aria-hidden', on ? 'false' : 'true');
+      bar.tabIndex = on ? 0 : -1;
+    }
+    new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; sync(); }).observe(heroCta);
+    if (endCta) new IntersectionObserver(function (e) { endIn = e[0].isIntersecting; sync(); }).observe(endCta);
+  })();
+</script>
 </body>
 </html>
