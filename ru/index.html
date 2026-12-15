@@ -147,6 +147,7 @@
   ]
 }
 </script>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.v1.css">
 
 </head>
@@ -197,41 +198,39 @@
           <div class="car-card-head">
             <div>
               <div class="car-card-name">Model 3 Performance</div>
-              <div class="car-card-sub">Home · Garage</div>
+              <div class="car-card-sub">Дом · Гараж</div>
             </div>
-            <div class="car-card-status">Charging</div>
+            <div class="car-card-status">Зарядка</div>
           </div>
-          <div class="car-card-big">78<sup>%</sup></div>
-          <div class="car-card-big-sub">243 mi est. · ETA full 47 min</div>
+          <div class="car-card-big">62<sup>%</sup></div>
+          <div class="car-card-big-sub">290 км запаса · до 80% — 38 мин</div>
           <div class="car-card-bar"><span></span></div>
           <div class="car-card-row">
-            <div><span class="k">Rate</span><span class="v">9.6 kW</span></div>
-            <div><span class="k">Cabin</span><span class="v">21°C</span></div>
-            <div><span class="k">TPMS</span><span class="v">38 PSI</span></div>
+            <div><span class="k">Мощность</span><span class="v">11 кВт</span></div>
+            <div><span class="k">Салон</span><span class="v">21°C</span></div>
+            <div><span class="k">Лимит</span><span class="v">80%</span></div>
           </div>
         </div>
       </div>
 
-      <div class="chip left">
-        <div class="k">Charge started</div>
-        <div class="v">22:14 · Home</div>
-      </div>
-      <div class="chip bot">
-        <div class="k">Last drive</div>
-        <div class="v">42 mi · 11.8 kWh</div>
-      </div>
       <div class="phone-card">
         <div class="phone-head">
           <div class="phone-avatar">⚡</div>
           <div>
             <div class="phone-name">WattsonBot</div>
-            <div class="phone-sub">Tesla · Online</div>
+            <div class="phone-sub">Пример уведомлений</div>
           </div>
         </div>
-        <div class="phone-msg"><span class="msg-emoji">⚡</span>Charging started at home. Target 80%.</div>
-        <div class="phone-msg"><span class="msg-emoji">🔋</span>Battery now 64%. ETA full · 47 min.</div>
-        <div class="phone-msg"><span class="msg-emoji">🛞</span>Front-left tire 38 PSI · within range.</div>
-        <div class="phone-time">just now</div>
+        <div class="phone-msg"><span class="t">22:14</span>🔌 <b>Зарядка началась!</b>
+Заряд: 47% → 80% · 11 кВт · ~1 ч 20 мин</div>
+        <div class="phone-msg"><span class="t">23:36</span>✅ <b>Зарядка завершена!</b>
+Заряд: 80%
+⚡ Добавлено: 31.2 кВт·ч
+⏱ Длительность: 1 ч 22 мин
+💰 Стоимость: $4.68</div>
+        <div class="phone-msg"><span class="t">07:52</span>🚗 <b>Поездка началась!</b>
+Заряд: 78% · 320 км запаса</div>
+        <div class="phone-msg"><span class="t">08:10</span>⚠️ Низкое давление в шине (перед-лево): 2.1 бар!</div>
       </div>
     </div>
   </div>

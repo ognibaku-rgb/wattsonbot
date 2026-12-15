@@ -163,6 +163,7 @@
   }
 }
 </script>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.v1.css">
 
 </head>
@@ -217,37 +218,35 @@
             </div>
             <div class="car-card-status">Charging</div>
           </div>
-          <div class="car-card-big">78<sup>%</sup></div>
-          <div class="car-card-big-sub">243 mi est. · ETA full 47 min</div>
+          <div class="car-card-big">62<sup>%</sup></div>
+          <div class="car-card-big-sub">290 km est. · 80% in 38 min</div>
           <div class="car-card-bar"><span></span></div>
           <div class="car-card-row">
-            <div><span class="k">Rate</span><span class="v">9.6 kW</span></div>
+            <div><span class="k">Rate</span><span class="v">11 kW</span></div>
             <div><span class="k">Cabin</span><span class="v">21°C</span></div>
-            <div><span class="k">TPMS</span><span class="v">38 PSI</span></div>
+            <div><span class="k">Limit</span><span class="v">80%</span></div>
           </div>
         </div>
       </div>
 
-      <div class="chip left">
-        <div class="k">Charge started</div>
-        <div class="v">22:14 · Home</div>
-      </div>
-      <div class="chip bot">
-        <div class="k">Last drive</div>
-        <div class="v">42 mi · 11.8 kWh</div>
-      </div>
       <div class="phone-card">
         <div class="phone-head">
           <div class="phone-avatar">⚡</div>
           <div>
             <div class="phone-name">WattsonBot</div>
-            <div class="phone-sub">Tesla · Online</div>
+            <div class="phone-sub">Sample alerts</div>
           </div>
         </div>
-        <div class="phone-msg"><span class="msg-emoji">⚡</span>Charging started at home. Target 80%.</div>
-        <div class="phone-msg"><span class="msg-emoji">🔋</span>Battery now 64%. ETA full · 47 min.</div>
-        <div class="phone-msg"><span class="msg-emoji">🛞</span>Front-left tire 38 PSI · within range.</div>
-        <div class="phone-time">just now</div>
+        <div class="phone-msg"><span class="t">22:14</span>🔌 <b>Charging started!</b>
+Battery: 47% → 80% · 11 kW · ~1 h 20 min</div>
+        <div class="phone-msg"><span class="t">23:36</span>✅ <b>Charging complete!</b>
+Battery: 80%
+⚡ Added: 31.2 kWh
+⏱ Duration: 1 h 22 min
+💰 Cost: $4.68</div>
+        <div class="phone-msg"><span class="t">07:52</span>🚗 <b>Trip started!</b>
+Battery: 78% · 320 km range</div>
+        <div class="phone-msg"><span class="t">08:10</span>⚠️ Low tire pressure (front-left): 2.1 bar!</div>
       </div>
     </div>
   </div>
