@@ -1,18 +1,4 @@
-@font-face{font-family:"Wattson Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"Wattson Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-  /* Volt Editorial tokens, the same palette as the web cabinet */
   :root {
-    --bg: #f6f8fa;
-    --bg-alt: #eef2f6;
-    --bg-dark: #0d1117;
-    --surface: #ffffff;
-    --ink: #111827;
-    --ink-mute: #52606f;
-    --ink-faint: #637083;
-    --line: #dde3ea;
-    --accent: #0369a1;
-    --accent-hover: #0284c7;
-    --accent-dark: #38bdf8;
     --radius: 18px;
     --radius-lg: 28px;
     --maxw: 1240px;
@@ -25,7 +11,6 @@
     padding: 0;
     background: var(--bg);
     color: var(--ink);
-    font-family: "Wattson Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     font-feature-settings: "kern", "liga", "ss01";
@@ -40,7 +25,6 @@
     position: sticky;
     top: 0;
     z-index: 50;
-    background: rgba(246, 248, 250, 0.78);
     backdrop-filter: saturate(180%) blur(20px);
     -webkit-backdrop-filter: saturate(180%) blur(20px);
     border-bottom: 1px solid rgba(0, 0, 0, 0.08);
@@ -501,40 +485,40 @@
   .col-12 { grid-column: span 12; }
 
   /* features grid (small) */
-  .feat-grid {
+  /* Compact block: every smaller feature in one grid */
+  .fc-head { margin-top: 96px; text-align: center; }
+  .fc-h2 {
+    font-size: clamp(28px, 3.2vw, 40px);
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+    margin: 0 auto 10px;
+  }
+  .fc-head .section-sub { margin: 0 auto; max-width: 560px; }
+  .fc-grid {
+    list-style: none;
+    margin: 44px 0 0;
+    padding: 0;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    margin-top: 60px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 36px 32px;
   }
-  .feat {
-    background: #fff;
-    border-radius: var(--radius);
-    padding: 36px 32px;
-    border: 1px solid var(--line);
-    min-height: 240px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-  section.alt .feat { background: #fff; border-color: transparent; }
-  .feat-num {
+  .fc { border-top: 1px solid var(--line); padding-top: 18px; }
+  .fc-tag {
+    display: block;
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 12px;
+    font-size: 11px;
     color: var(--ink-faint);
     letter-spacing: 0.1em;
+    text-transform: uppercase;
   }
-  .feat-title {
-    font-size: 22px;
+  .fc-title {
+    font-size: 17px;
     font-weight: 600;
-    letter-spacing: -0.015em;
-    margin: 6px 0 10px;
+    letter-spacing: -0.012em;
+    margin: 8px 0 6px;
   }
-  .feat-body {
-    font-size: 15px;
-    color: var(--ink-mute);
-    line-height: 1.45;
-  }
+  .fc-body { margin: 0; font-size: 14px; color: var(--ink-mute); line-height: 1.5; }
 
   /* ───────── HOW IT WORKS ───────── */
   .steps {
@@ -801,7 +785,7 @@
 
   /* responsive */
   @media (max-width: 900px) {
-    .tile-grid, .feat-grid, .steps, .price-grid, .foot-top {
+    .tile-grid, .steps, .price-grid, .foot-top {
       grid-template-columns: 1fr;
     }
     .col-7, .col-5, .col-6, .col-4 { grid-column: span 1; }
@@ -835,7 +819,6 @@
     }
     .tile-title { font-size: 26px; }
     .tile-art { min-height: 140px; margin-top: 24px; }
-    .feat { padding: 28px 24px; min-height: 0; border-radius: 16px; }
     .step { padding: 28px 0 0; }
     .step-title { font-size: 22px; }
     .price { padding: 32px 26px; border-radius: 22px; }
@@ -861,7 +844,6 @@
     .nav-brand { font-size: 14px; }
     .stage-bg { padding: 20px 12px; }
     .tile { padding: 24px; }
-    .feat { padding: 24px 20px; }
     .price { padding: 26px 22px; }
     .ticker { font-size: 10px; gap: 18px; }
   }
@@ -961,3 +943,6 @@
     footer { padding-bottom: 96px; }
   }
   @media (prefers-reduced-motion: reduce) { .sticky-cta, .sticky-cta.show { transition: none; } }
+
+  @media (max-width: 1000px) { .fc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px)  { .fc-head { margin-top: 64px; } .fc-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; } }

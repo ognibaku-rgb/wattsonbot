@@ -148,6 +148,7 @@
 }
 </script>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.v1.css">
 <link rel="stylesheet" href="/assets/site.v1.css">
 
 </head>
@@ -321,74 +322,54 @@
       </div>
     </div>
 
-    <!-- secondary feature row -->
-    <div class="feat-grid">
-      <div class="feat">
-        <div>
-          <div class="feat-num">01 / TPMS</div>
-          <h3 class="feat-title" data-i18n="feat.tpms.title">Давление в шинах</h3>
-        </div>
-        <p class="feat-body" data-i18n="feat.tpms.body">Мгновенные оповещения, если давление выходит из нормы. Остановитесь до того, как поедете на спущенной.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">02 / CONTROL</div>
-          <h3 class="feat-title" data-i18n="feat.cfg.title">Гибкая настройка</h3>
-        </div>
-        <p class="feat-body" data-i18n="feat.cfg.body">Включайте и отключайте каждый тип уведомлений прямо в Telegram. Без приложения. Без меню.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">03 / SECURE</div>
-          <h3 class="feat-title" data-i18n="feat.sec.title">Только по токену</h3>
-        </div>
-        <p class="feat-body" data-i18n="feat.sec.body">Вход — на официальной странице Tesla. Пароль не передаётся, команд машине нет — только чтение данных, доступ отзывается в аккаунте Tesla в любой момент.</p>
-      </div>
-    </div>
-
-    <!-- NEW FEATURES -->
-    <div style="margin-top:100px;text-align:center;">
+    <!-- Everything else in one compact block -->
+    <div class="fc-head">
       <div class="section-eyebrow" data-i18n="new.eyebrow">Новое</div>
-      <h2 class="headline center" data-i18n="new.title">Больше, чем уведомления.</h2>
-      <p class="section-sub center" data-i18n="new.sub">Mini App, здоровье батареи и отчёты — всё в том же чате.</p>
+      <h2 class="fc-h2" data-i18n="new.title">Больше, чем уведомления.</h2>
+      <p class="section-sub" data-i18n="new.sub">Mini App, здоровье батареи и отчёты — всё в том же чате.</p>
     </div>
-    <div class="feat-grid">
-      <div class="feat">
-        <div>
-          <div class="feat-num">01 / MINI APP</div>
-          <h3 class="feat-title" data-i18n="new.mini.title">Дашборд прямо в Telegram</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.mini.body">Поездки, зарядки, тренды и живая вкладка «Сейчас» в одном Mini App. Переключатель: сегодня, неделя, месяц.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">02 / BATTERY HEALTH</div>
-          <h3 class="feat-title" data-i18n="new.soh.title">Здоровье батареи под контролем</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.soh.body">Реальная ёмкость и износ относительно заводской, помесячный тренд — в /stats и в Mini App.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">03 / CHARGE CALC</div>
-          <h3 class="feat-title" data-i18n="new.calc.title">Сколько заряжаться?</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.calc.body">/calc 32 80 покажет время и стоимость зарядки с 32% до 80% — по вашей собственной истории зарядок.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">04 / REPORTS</div>
-          <h3 class="feat-title" data-i18n="new.report.title">Отчёты о поездках</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.report.body">Отчёт по любой поездке и сводка за 30 дней со сравнением по дням. Открывается одной кнопкой из карточки поездки.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">05 / CAR MESSAGES</div>
-          <h3 class="feat-title" data-i18n="new.alerts.title">Сообщения от машины</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.alerts.body">Предупреждения, которые машина показывает на экране, приходят и в Telegram — не нужно открывать приложение Tesla.</p>
-      </div>
-    </div>
+    <ul class="fc-grid">
+      <li class="fc">
+        <span class="fc-tag">TPMS</span>
+        <h3 class="fc-title" data-i18n="feat.tpms.title">Давление в шинах</h3>
+        <p class="fc-body" data-i18n="feat.tpms.body">Мгновенные оповещения, если давление выходит из нормы. Остановитесь до того, как поедете на спущенной.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">CONTROL</span>
+        <h3 class="fc-title" data-i18n="feat.cfg.title">Гибкая настройка</h3>
+        <p class="fc-body" data-i18n="feat.cfg.body">Включайте и отключайте каждый тип уведомлений прямо в Telegram. Без приложения. Без меню.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">SECURE</span>
+        <h3 class="fc-title" data-i18n="feat.sec.title">Только по токену</h3>
+        <p class="fc-body" data-i18n="feat.sec.body">Вход — на официальной странице Tesla. Пароль не передаётся, команд машине нет — только чтение данных, доступ отзывается в аккаунте Tesla в любой момент.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">MINI APP</span>
+        <h3 class="fc-title" data-i18n="new.mini.title">Дашборд прямо в Telegram</h3>
+        <p class="fc-body" data-i18n="new.mini.body">Поездки, зарядки, тренды и живая вкладка «Сейчас» в одном Mini App. Переключатель: сегодня, неделя, месяц.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">BATTERY HEALTH</span>
+        <h3 class="fc-title" data-i18n="new.soh.title">Здоровье батареи под контролем</h3>
+        <p class="fc-body" data-i18n="new.soh.body">Реальная ёмкость и износ относительно заводской, помесячный тренд — в /stats и в Mini App.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">CHARGE CALC</span>
+        <h3 class="fc-title" data-i18n="new.calc.title">Сколько заряжаться?</h3>
+        <p class="fc-body" data-i18n="new.calc.body">/calc 32 80 покажет время и стоимость зарядки с 32% до 80% — по вашей собственной истории зарядок.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">REPORTS</span>
+        <h3 class="fc-title" data-i18n="new.report.title">Отчёты о поездках</h3>
+        <p class="fc-body" data-i18n="new.report.body">Отчёт по любой поездке и сводка за 30 дней со сравнением по дням. Открывается одной кнопкой из карточки поездки.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">CAR MESSAGES</span>
+        <h3 class="fc-title" data-i18n="new.alerts.title">Сообщения от машины</h3>
+        <p class="fc-body" data-i18n="new.alerts.body">Предупреждения, которые машина показывает на экране, приходят и в Telegram — не нужно открывать приложение Tesla.</p>
+      </li>
+    </ul>
   </div>
 </section>
 

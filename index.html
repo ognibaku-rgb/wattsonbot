@@ -164,6 +164,7 @@
 }
 </script>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.v1.css">
 <link rel="stylesheet" href="/assets/site.v1.css">
 
 </head>
@@ -337,74 +338,54 @@ Battery: 78% · 320 km range</div>
       </div>
     </div>
 
-    <!-- secondary feature row -->
-    <div class="feat-grid">
-      <div class="feat">
-        <div>
-          <div class="feat-num">01 / TPMS</div>
-          <h3 class="feat-title" data-i18n="feat.tpms.title">Tire pressure alerts</h3>
-        </div>
-        <p class="feat-body" data-i18n="feat.tpms.body">Instant warnings when a tire drops out of range. Stop before you're driving on a flat.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">02 / CONTROL</div>
-          <h3 class="feat-title" data-i18n="feat.cfg.title">Configurable, per-channel</h3>
-        </div>
-        <p class="feat-body" data-i18n="feat.cfg.body">Toggle each alert type directly from Telegram commands. No app to install. No menu to dig through.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">03 / SECURE</div>
-          <h3 class="feat-title" data-i18n="feat.sec.title">Token-only access</h3>
-        </div>
-        <p class="feat-body" data-i18n="feat.sec.body">Sign-in happens on Tesla's own page. No password shared, no commands to the car — read-only data access you can revoke in your Tesla account at any time.</p>
-      </div>
-    </div>
-
-    <!-- NEW FEATURES -->
-    <div style="margin-top:100px;text-align:center;">
+    <!-- Everything else in one compact block -->
+    <div class="fc-head">
       <div class="section-eyebrow" data-i18n="new.eyebrow">New</div>
-      <h2 class="headline center" data-i18n="new.title">More than alerts.</h2>
-      <p class="section-sub center" data-i18n="new.sub">Mini App, battery health and reports — all inside the same chat.</p>
+      <h2 class="fc-h2" data-i18n="new.title">More than alerts.</h2>
+      <p class="section-sub" data-i18n="new.sub">Mini App, battery health and reports — all inside the same chat.</p>
     </div>
-    <div class="feat-grid">
-      <div class="feat">
-        <div>
-          <div class="feat-num">01 / MINI APP</div>
-          <h3 class="feat-title" data-i18n="new.mini.title">Live dashboard in Telegram</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.mini.body">Trips, charges, trends and a live “Now” tab in one Mini App. Switch between Today, Week and Month.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">02 / BATTERY HEALTH</div>
-          <h3 class="feat-title" data-i18n="new.soh.title">Battery health, tracked</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.soh.body">Usable capacity and state of health against factory spec, with a monthly trend in /stats and the Mini App.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">03 / CHARGE CALC</div>
-          <h3 class="feat-title" data-i18n="new.calc.title">How long to charge?</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.calc.body">/calc 32 80 tells you the time and cost to go from 32% to 80%, based on your own charging history.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">04 / REPORTS</div>
-          <h3 class="feat-title" data-i18n="new.report.title">Trip and 30-day reports</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.report.body">A shareable report for any drive, plus a 30-day summary with day-by-day comparison. One tap from the trip card.</p>
-      </div>
-      <div class="feat">
-        <div>
-          <div class="feat-num">05 / CAR MESSAGES</div>
-          <h3 class="feat-title" data-i18n="new.alerts.title">Messages from the car</h3>
-        </div>
-        <p class="feat-body" data-i18n="new.alerts.body">Warnings and notices the car shows on its own screen arrive in Telegram too, so you see them without opening the Tesla app.</p>
-      </div>
-    </div>
+    <ul class="fc-grid">
+      <li class="fc">
+        <span class="fc-tag">TPMS</span>
+        <h3 class="fc-title" data-i18n="feat.tpms.title">Tire pressure alerts</h3>
+        <p class="fc-body" data-i18n="feat.tpms.body">Instant warnings when a tire drops out of range. Stop before you're driving on a flat.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">CONTROL</span>
+        <h3 class="fc-title" data-i18n="feat.cfg.title">Configurable, per-channel</h3>
+        <p class="fc-body" data-i18n="feat.cfg.body">Toggle each alert type directly from Telegram commands. No app to install. No menu to dig through.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">SECURE</span>
+        <h3 class="fc-title" data-i18n="feat.sec.title">Token-only access</h3>
+        <p class="fc-body" data-i18n="feat.sec.body">Sign-in happens on Tesla's own page. No password shared, no commands to the car — read-only data access you can revoke in your Tesla account at any time.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">MINI APP</span>
+        <h3 class="fc-title" data-i18n="new.mini.title">Live dashboard in Telegram</h3>
+        <p class="fc-body" data-i18n="new.mini.body">Trips, charges, trends and a live “Now” tab in one Mini App. Switch between Today, Week and Month.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">BATTERY HEALTH</span>
+        <h3 class="fc-title" data-i18n="new.soh.title">Battery health, tracked</h3>
+        <p class="fc-body" data-i18n="new.soh.body">Usable capacity and state of health against factory spec, with a monthly trend in /stats and the Mini App.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">CHARGE CALC</span>
+        <h3 class="fc-title" data-i18n="new.calc.title">How long to charge?</h3>
+        <p class="fc-body" data-i18n="new.calc.body">/calc 32 80 tells you the time and cost to go from 32% to 80%, based on your own charging history.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">REPORTS</span>
+        <h3 class="fc-title" data-i18n="new.report.title">Trip and 30-day reports</h3>
+        <p class="fc-body" data-i18n="new.report.body">A shareable report for any drive, plus a 30-day summary with day-by-day comparison. One tap from the trip card.</p>
+      </li>
+      <li class="fc">
+        <span class="fc-tag">CAR MESSAGES</span>
+        <h3 class="fc-title" data-i18n="new.alerts.title">Messages from the car</h3>
+        <p class="fc-body" data-i18n="new.alerts.body">Warnings and notices the car shows on its own screen arrive in Telegram too, so you see them without opening the Tesla app.</p>
+      </li>
+    </ul>
   </div>
 </section>
 
