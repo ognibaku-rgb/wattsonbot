@@ -9,7 +9,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>TeslaMate Alternative — Tesla Alerts Without a Server | WattsonBot</title>
-<meta name="description" content="Looking for a TeslaMate alternative without a VPS, Docker or maintenance? WattsonBot delivers the same Tesla alerts — charging, battery, TPMS, drives — straight to Telegram. Hosted for you, live in 5 minutes, $5/month.">
+<meta name="description" content="Looking for a TeslaMate alternative without a VPS, Docker or maintenance? WattsonBot delivers the same Tesla alerts — charging, battery, TPMS, drives — straight to Telegram. Hosted for you. Free trial, then $5/month.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/teslamate-alternative.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/teslamate-alternative.html" />
@@ -70,7 +70,7 @@
       "name": "Can WattsonBot control or unlock my Tesla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. WattsonBot only reads vehicle data — it never sends commands, unlocks doors or drives the car. The token is stored encrypted, and changing your Tesla password revokes it at any time."
+        "text": "No. WattsonBot only reads vehicle data — it never sends commands, unlocks doors or drives the car. You sign in on Tesla's own page and can revoke access at any time in your Tesla account under third-party apps."
       }
     },
     {
@@ -78,7 +78,7 @@
       "name": "Can I switch back to self-hosted TeslaMate later?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, there is no lock-in. Cancel anytime with /billing in the bot, revoke the token by changing your Tesla password, and set up your own TeslaMate whenever you like."
+        "text": "Yes, there is no lock-in. There is no auto-renewal, so there is nothing to cancel (/billing shows your status); revoke access in your Tesla account under third-party apps, and set up your own TeslaMate whenever you like."
       }
     },
     {
@@ -422,7 +422,7 @@
 <div class="page-hero">
   <div class="eyebrow">TeslaMate Alternative</div>
   <h1>TeslaMate, minus<br/>the server.</h1>
-  <p>All the Tesla alerts you'd set up TeslaMate for — charging, battery, tyres, drives — delivered in Telegram and hosted for you. Live in about 5 minutes.</p>
+  <p>All the Tesla alerts you'd set up TeslaMate for — charging, battery, tyres, drives — delivered in Telegram and hosted for you.</p>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=seo_tm_alt" class="btn btn-primary" data-cta="hero">Start in Telegram</a>
     <a href="#compare" class="btn btn-link">See the comparison</a>
@@ -435,7 +435,7 @@
   <!-- SHORT ANSWER -->
   <div class="doc-section" id="answer">
     <h2>Do I need my own TeslaMate?</h2>
-    <p class="doc-lead"><strong>No.</strong> WattsonBot runs its own isolated TeslaMate instance for you, so you need no server, Docker or backups. You connect your Tesla with a refresh token and get alerts and stats in Telegram. Self-host TeslaMate instead if you want full Grafana dashboards and control of the data on your own hardware.</p>
+    <p class="doc-lead"><strong>No.</strong> WattsonBot runs its own isolated TeslaMate instance for you, so you need no server, Docker or backups. You connect your Tesla with Tesla's official sign-in and get alerts and stats in Telegram. Self-host TeslaMate instead if you want full Grafana dashboards and control of the data on your own hardware.</p>
   </div>
 
   <!-- THE TRADE-OFF -->
@@ -461,13 +461,13 @@
       <table class="cmp-table">
         <thead><tr><th></th><th>Self-hosted TeslaMate</th><th>WattsonBot</th></tr></thead>
         <tbody>
-          <tr><td>Time to first alert</td><td>An evening of setup, plus MQTT/Node-RED wiring for notifications</td><td>~5 minutes in Telegram</td></tr>
+          <tr><td>Time to first alert</td><td>An evening of setup, plus MQTT/Node-RED wiring for notifications</td><td>Right after the car is linked</td></tr>
           <tr><td>Monthly cost</td><td>Free software + $5–10 VPS + your time</td><td>$5 flat, free trial first</td></tr>
           <tr><td>Maintenance</td><td>Updates, migrations, backups, uptime — all yours</td><td>All handled for you</td></tr>
           <tr><td>Push alerts</td><td>DIY via MQTT + Node-RED/scripts</td><td>9 alert types built in: charging, battery, TPMS, drives, Sentry, left-unlocked</td></tr>
           <tr><td>Where you look</td><td>Grafana dashboards in a browser</td><td>Telegram chat you already have open</td></tr>
           <tr><td>Stats &amp; history</td><td>Full Grafana suite, raw SQL access</td><td>16 chat commands: trips, charts, monthly reports, costs</td></tr>
-          <tr><td>Data &amp; control</td><td>Everything on your hardware</td><td>Isolated private instance; read-only bot, token revoked by changing your Tesla password</td></tr>
+          <tr><td>Data &amp; control</td><td>Everything on your hardware</td><td>Isolated private instance; read-only bot, access revoked in your Tesla account</td></tr>
           <tr><td>Best for</td><td>Tinkerers who want dashboards and full ownership</td><td>Owners who want the alerts, not the ops</td></tr>
         </tbody>
       </table>
@@ -499,15 +499,15 @@
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Pick a plan</h4>
-          <p>Start with the free trial or go straight to Solo ($5/mo). Pay with Telegram Stars or crypto.</p>
+          <h4>Link your Tesla</h4>
+          <p>Tap Sign in with Tesla in the bot and approve read-only access on Tesla's own page — the bot only reads data, your password never leaves Tesla. <a href="docs.html#token-faq">Connection guide</a>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Link your Tesla</h4>
-          <p>Tap Sign in with Tesla in the bot and approve read-only access on Tesla's own page — the bot only reads data, your password never leaves Tesla. <a href="docs.html#token-faq">Connection guide</a>.</p>
+          <h4>Free trial, then $5/month</h4>
+          <p>The 7-day free trial starts when the car sends its first data. After that each month is a separate payment in Telegram (Stars or crypto), with no auto-renewal.</p>
         </div>
       </div>
       <div class="step-card">
@@ -535,11 +535,11 @@
       </div>
       <div class="faq-item">
         <h4>Can it control or unlock my car?</h4>
-        <p>No. WattsonBot only reads vehicle data and never sends commands to the car. You can revoke the token at any time by changing your Tesla password.</p>
+        <p>No. WattsonBot only reads vehicle data and never sends commands to the car. You can revoke access at any time in your Tesla account under third-party apps.</p>
       </div>
       <div class="faq-item">
         <h4>Can I switch back to self-hosting later?</h4>
-        <p>Anytime. There's no lock-in: cancel with /billing, revoke the token, and spin up your own TeslaMate whenever you like.</p>
+        <p>Anytime. There's no lock-in: there is no auto-renewal, you can revoke access in your Tesla account, and spin up your own TeslaMate whenever you like.</p>
       </div>
       <div class="faq-item">
         <h4>How is this different from the Tesla app?</h4>
@@ -547,7 +547,7 @@
       </div>
       <div class="faq-item">
         <h4>What does it cost?</h4>
-        <p>$5/month for the Solo plan — one car, all alerts, all 16 commands, stats and history. There's a free trial, and you can cancel anytime from Telegram.</p>
+        <p>$5/month for the Solo plan — one car, all alerts, all 16 commands, stats and history. There's a free trial and no auto-renewal: each month is a separate payment in Telegram.</p>
       </div>
     </div>
   </div>
@@ -557,7 +557,7 @@
 <!-- FINAL CTA -->
 <div class="final-cta">
   <h2>Skip the server.<br/>Keep the alerts.</h2>
-  <p>Live in 5 minutes. Free trial, then $5/month. Cancel anytime.</p>
+  <p>Free trial, then $5/month. No auto-renewal.</p>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=seo_tm_alt" class="btn btn-primary" data-cta="final_cta">Start in Telegram</a>
   </div>

@@ -9,7 +9,7 @@
   --surface: #ffffff;
   --ink: #111827;
   --ink-mute: #52606f;
-  --ink-faint: #637083;
+  --ink-faint: #5b6878;
   --line: #dde3ea;
   --accent: #0369a1;
   --accent-hover: #0284c7;
@@ -17,3 +17,11 @@
 }
 html, body { font-family: "Wattson Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; }
 .nav { background: rgba(246, 248, 250, 0.78); }
+/* Keyboard focus: a ring that is visible on the light pages, a lighter one on dark surfaces */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.btn:focus-visible { border-radius: 999px; }
+.stage-bg :focus-visible, .replay-embed :focus-visible, .tile.dark :focus-visible, section.dark :focus-visible, footer :focus-visible { outline-color: #38bdf8; }

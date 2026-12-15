@@ -9,7 +9,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Альтернатива TeslaFi — уведомления Tesla в Telegram вместо дашборда | WattsonBot</title>
-<meta name="description" content="Ищете альтернативу TeslaFi, которая живёт там, где вы уже есть? WattsonBot присылает уведомления о зарядке, батарее, давлении в шинах и поездках прямо в Telegram — без отдельного дашборда. Запуск за 5 минут, $5/мес.">
+<meta name="description" content="Ищете альтернативу TeslaFi, которая живёт там, где вы уже есть? WattsonBot присылает уведомления о зарядке, батарее, давлении в шинах и поездках прямо в Telegram — без отдельного дашборда. Бесплатный триал, затем $5/мес.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/teslafi-alternative.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/teslafi-alternative.html" />
@@ -70,7 +70,7 @@
       "name": "Может ли WattsonBot управлять машиной или открыть её?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Бот только читает данные и никогда не отправляет машине команд. Отозвать токен можно в любой момент, сменив пароль Tesla."
+        "text": "Нет. Бот только читает данные и никогда не отправляет машине команд. Доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений."
       }
     },
     {
@@ -383,6 +383,7 @@
   }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.v1.css">
 
 </head>
@@ -445,9 +446,9 @@
           <tr><td>Каналы уведомлений</td><td>Email, SMS, Pushover, Telegram, Discord (по данным сайта TeslaFi, проверено 24.11.2026)</td><td>Только Telegram, включено по умолчанию</td></tr>
           <tr><td>Уведомления Sentry Mode</td><td>Сообщение, когда Sentry Mode срабатывает в ваше отсутствие</td><td>Сообщение о включении и выключении Sentry Mode (без определения инцидентов и записей камер)</td></tr>
           <tr><td>Быстрая статистика</td><td>Открыть дашборд, найти отчёт</td><td>Ввести команду (например /stats, /month)</td></tr>
-          <tr><td>Настройка</td><td>Аккаунт + конфигурация дашборда</td><td>Открыть бота, отправить токен — готово, ~5 минут</td></tr>
+          <tr><td>Настройка</td><td>Аккаунт + конфигурация дашборда</td><td>Открыть бота, войти через Tesla — готово</td></tr>
           <tr><td>Движок под капотом</td><td>Проприетарный сервис логирования</td><td>Open-source TeslaMate, развёрнут лично для вас</td></tr>
-          <tr><td>Данные и контроль</td><td>Хранятся на серверах TeslaFi</td><td>Изолированный приватный инстанс; бот только читает, токен отзывается сменой пароля Tesla</td></tr>
+          <tr><td>Данные и контроль</td><td>Хранятся на серверах TeslaFi</td><td>Изолированный приватный инстанс; бот только читает, доступ отзывается в аккаунте Tesla</td></tr>
           <tr><td>Кому подходит</td><td>Владельцам, которым нужен полноценный аналитический дашборд</td><td>Владельцам, которым нужны уведомления и быстрые запросы в чате</td></tr>
         </tbody>
       </table>
@@ -480,15 +481,15 @@
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Выберите план</h4>
-          <p>Начните с бесплатного триала или сразу возьмите Solo ($5/мес). Оплата Telegram Stars или крипто.</p>
+          <h4>Привяжите Tesla</h4>
+          <p>Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на странице Tesla — бот только читает данные, пароль не покидает Tesla. <a href="docs.html#token-faq">Инструкция по подключению</a>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Привяжите Tesla</h4>
-          <p>Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на странице Tesla — бот только читает данные, пароль не покидает Tesla. <a href="docs.html#token-faq">Инструкция по подключению</a>.</p>
+          <h4>Бесплатный триал, затем $5/мес</h4>
+          <p>7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.</p>
         </div>
       </div>
       <div class="step-card">
@@ -516,7 +517,7 @@
       </div>
       <div class="faq-item">
         <h4>Может ли он управлять машиной или открыть её?</h4>
-        <p>Нет. Бот только читает данные и никогда не отправляет машине команд. Отозвать токен можно в любой момент, сменив пароль Tesla.</p>
+        <p>Нет. Бот только читает данные и никогда не отправляет машине команд. Доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений.</p>
       </div>
       <div class="faq-item">
         <h4>Сколько это стоит по сравнению с TeslaFi?</h4>
@@ -538,7 +539,7 @@
 <!-- FINAL CTA -->
 <div class="final-cta">
   <h2>Без дашборда.<br/>С уведомлениями.</h2>
-  <p>Запуск за 5 минут. Бесплатный триал, затем $5/мес. Отмена в любой момент.</p>
+  <p>Бесплатный триал, затем $5/мес. Без автосписаний.</p>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=seo_teslafi_alt_ru" class="btn btn-primary" data-cta="final_cta">Начать в Telegram</a>
   </div>
