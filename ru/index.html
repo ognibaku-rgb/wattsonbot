@@ -9,7 +9,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none';">
 
 <title>WattsonBot — Телеграм-бот для мониторинга Tesla</title>
-<meta name="description" content="Уведомления Tesla в Telegram, живой дашборд Mini App, здоровье батареи и отчёты о поездках. Подключение по токену, без пароля. $5/мес — запуск за 5 минут.">
+<meta name="description" content="Уведомления Tesla в Telegram, живой дашборд Mini App, здоровье батареи и отчёты о поездках. Вход через официальную страницу Tesla, без пароля. $5/мес, 7 дней бесплатно.">
 <meta name="author" content="WattsonBot">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/">
@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://wattsonbot.org/ru/">
 <meta property="og:site_name" content="WattsonBot">
 <meta property="og:title" content="WattsonBot — Телеграм-бот для мониторинга Tesla">
-<meta property="og:description" content="Уведомления Tesla в Telegram, живой дашборд Mini App, здоровье батареи и отчёты. $5/мес, запуск за 5 минут.">
+<meta property="og:description" content="Уведомления Tesla в Telegram, живой дашборд Mini App, здоровье батареи и отчёты. $5/мес, 7 дней бесплатно.">
 <meta property="og:image" content="https://wattsonbot.org/og-image.jpg">
 <meta property="og:image:width" content="1424">
 <meta property="og:image:height" content="752">
@@ -148,13 +148,13 @@
 }
 </script>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.v1.css">
 <link rel="stylesheet" href="/assets/site.v1.css">
 
 </head>
 <body>
 
-<a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-primary sticky-cta" data-i18n="hero.cta" data-cta="sticky" aria-hidden="true" tabindex="-1">Начать бесплатно в Telegram</a>
 <!-- NAV -->
 <nav class="nav">
   <div class="nav-inner">
@@ -341,7 +341,7 @@
       </li>
       <li class="fc">
         <span class="fc-tag">SECURE</span>
-        <h3 class="fc-title" data-i18n="feat.sec.title">Только по токену</h3>
+        <h3 class="fc-title" data-i18n="feat.sec.title">Вход через Tesla</h3>
         <p class="fc-body" data-i18n="feat.sec.body">Вход — на официальной странице Tesla. Пароль не передаётся, команд машине нет — только чтение данных, доступ отзывается в аккаунте Tesla в любой момент.</p>
       </li>
       <li class="fc">
@@ -482,7 +482,7 @@
 <section class="dark" id="how" data-screen-label="03 How it works">
   <div class="wrap">
     <div class="section-eyebrow" style="color:#a1a1a6;" data-i18n="how.eyebrow">Настройка</div>
-    <h2 class="headline" data-i18n="how.title">Готово к работе. <br/><span style="color:#86868b;">Примерно за 5 минут.</span></h2>
+    <h2 class="headline" data-i18n="how.title">Готово к работе. <br/><span style="color:#86868b;">За несколько шагов.</span></h2>
 
     <div class="steps">
       <div class="step">
@@ -610,6 +610,7 @@
         <a href="teslamate-alternative.html">Альтернатива TeslaMate</a>
         <a href="tesla-app-alternative.html">Альтернатива приложению Tesla</a>
         <a href="teslafi-alternative.html">Альтернатива TeslaFi</a>
+        <a href="tesla-charging-notifications.html">Уведомления о зарядке</a>
         <a href="tesla-sentry-mode-alerts.html">Уведомления Sentry Mode</a>
       </div>
       <div>
@@ -719,7 +720,7 @@
       "feat.tpms.body": "Instant warnings when a tire drops out of range. Stop before you're driving on a flat.",
       "feat.cfg.title": "Configurable, per-channel",
       "feat.cfg.body": "Toggle each alert type directly from Telegram commands. No app to install. No menu to dig through.",
-      "feat.sec.title": "Token-only access",
+      "feat.sec.title": "Sign in with Tesla",
       "feat.sec.body": "Sign-in happens on Tesla's own page. No password shared, no commands to the car — read-only data access you can revoke in your Tesla account at any time.",
       "stmt.title": "Watch your car. <em>From anywhere.</em>",
       "stmt.sub": "No new app. No new account. The chat you already use, doing one more useful thing.",
@@ -729,7 +730,7 @@
       "replay.link": "Open the replay demo",
       "replay.play": "▶ Play the demo",
       "how.eyebrow": "Setup",
-      "how.title": 'Up and running. <br/><span style="color:#86868b;">In about 5 minutes.</span>',
+      "how.title": 'Up and running. <br/><span style="color:#86868b;">In a few steps.</span>',
       "how.s1.title": "Open the bot",
       "how.s1.body": "Find @WattsonEVBot on Telegram and press Start.",
       "how.s2.title": "Create your account",
@@ -882,7 +883,7 @@
       "feat.tpms.body": "Мгновенные оповещения, если давление выходит из нормы. Остановитесь до того, как поедете на спущенной.",
       "feat.cfg.title": "Гибкая настройка",
       "feat.cfg.body": "Включайте и отключайте каждый тип уведомлений прямо в Telegram. Без приложения. Без меню.",
-      "feat.sec.title": "Только по токену",
+      "feat.sec.title": "Вход через Tesla",
       "feat.sec.body": "Вход — на официальной странице Tesla. Пароль не передаётся, команд машине нет — только чтение данных, доступ отзывается в аккаунте Tesla в любой момент.",
       "stmt.title": "Следите за машиной. <em>Откуда угодно.</em>",
       "stmt.sub": "Никаких новых приложений. Никаких новых аккаунтов. Знакомый чат — с ещё одной полезной функцией.",
@@ -892,7 +893,7 @@
       "replay.link": "Открыть демо",
       "replay.play": "▶ Запустить демо",
       "how.eyebrow": "Настройка",
-      "how.title": 'Готово к работе. <br/><span style="color:#86868b;">Примерно за 5 минут.</span>',
+      "how.title": 'Готово к работе. <br/><span style="color:#86868b;">За несколько шагов.</span>',
       "how.s1.title": "Откройте бота",
       "how.s1.body": "Найдите @WattsonEVBot в Telegram и нажмите Старт.",
       "how.s2.title": "Создайте аккаунт",
@@ -982,6 +983,7 @@
 </script>
 
 
+<a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-primary sticky-cta" data-i18n="hero.cta" data-cta="sticky" aria-hidden="true" tabindex="-1">Начать бесплатно в Telegram</a>
 <script>
   // Replay demo: the poster is static; the real map (OpenStreetMap tiles) loads only after a click.
   (function () {
@@ -990,11 +992,11 @@
     box.querySelector('.replay-open').addEventListener('click', function () {
       var f = document.createElement('iframe');
       f.src = box.getAttribute('data-src');
-      f.title = 'Trip route replay demo';
+      f.title = 'Демо: воспроизведение маршрута поездки';
       f.height = '640';
-      f.setAttribute('loading', 'lazy');
       box.replaceChildren(f);
       box.classList.add('live');
+      f.focus();
     });
   })();
 </script>

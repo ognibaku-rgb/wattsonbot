@@ -5,7 +5,7 @@
 WattsonBot connects to a Tesla through Tesla's official sign-in (Fleet API): you sign in on Tesla's own page and approve read-only access to vehicle data and location. The bot never asks for permission to control the car and never sees your password. Notifications arrive in a Telegram chat with @WattsonEVBot.
 
 ## Pricing
-$5/month, one plan, covers one Tesla. Start with a free trial (7 days, 14 with a referral). No auto-renewal: each month is a separate payment in Telegram (Stars or crypto); /billing shows your status.
+$5/month, one plan, covers one Tesla with unlimited alerts, stats, and history on demand. Start with a free trial (7 days, 14 with a referral), no card needed. No auto-renewal: each month is a separate payment in Telegram (Stars or crypto); /billing shows your status.
 
 ## Features
 - Charging alerts (start, stop, target reached)

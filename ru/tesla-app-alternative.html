@@ -9,7 +9,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Альтернатива приложению Tesla для уведомлений | WattsonBot</title>
-<meta name="description" content="Приложение Tesla показывает статус, только когда вы его открыли. WattsonBot присылает уведомления о зарядке, батарее, давлении в шинах, поездках и Sentry Mode прямо в Telegram — плюс отчёты по расходам, которых нет в приложении. Запуск за 5 минут, $5/мес.">
+<meta name="description" content="Приложение Tesla показывает статус, только когда вы его открыли. WattsonBot присылает уведомления о зарядке, батарее, давлении в шинах, поездках и Sentry Mode прямо в Telegram — плюс отчёты по расходам, которых нет в приложении. Бесплатный триал, затем $5/мес.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/tesla-app-alternative.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-app-alternative.html" />
@@ -70,7 +70,7 @@
       "name": "Может ли WattsonBot управлять машиной или открыть её?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Бот только читает данные и никогда не отправляет машине команд. Токен хранится в зашифрованном виде, а смена пароля Tesla в любой момент отзывает доступ."
+        "text": "Нет. Бот только читает данные и никогда не отправляет машине команд. Вход происходит на странице Tesla, а доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений."
       }
     },
     {
@@ -383,6 +383,7 @@
   }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.v1.css">
 
 </head>
@@ -481,15 +482,15 @@
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Выберите план</h4>
-          <p>Начните с бесплатного триала или сразу возьмите Solo ($5/мес). Оплата Telegram Stars или крипто.</p>
+          <h4>Привяжите Tesla</h4>
+          <p>Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на странице Tesla — бот только читает данные, пароль не покидает Tesla. <a href="docs.html#token-faq">Инструкция по подключению</a>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Привяжите Tesla</h4>
-          <p>Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на странице Tesla — бот только читает данные, пароль не покидает Tesla. <a href="docs.html#token-faq">Инструкция по подключению</a>.</p>
+          <h4>Бесплатный триал, затем $5/мес</h4>
+          <p>7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.</p>
         </div>
       </div>
       <div class="step-card">
@@ -517,7 +518,7 @@
       </div>
       <div class="faq-item">
         <h4>Может ли он управлять машиной или открыть её?</h4>
-        <p>Нет. WattsonBot только читает данные и никогда не отправляет машине команд. Отозвать токен можно в любой момент, сменив пароль Tesla.</p>
+        <p>Нет. WattsonBot только читает данные и никогда не отправляет машине команд. Доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений.</p>
       </div>
       <div class="faq-item">
         <h4>Передаётся ли пароль от Tesla боту?</h4>
@@ -539,7 +540,7 @@
 <!-- FINAL CTA -->
 <div class="final-cta">
   <h2>Оставьте приложение.<br/>Добавьте уведомления.</h2>
-  <p>Запуск за 5 минут. Бесплатный триал, затем $5/мес. Отмена в любой момент.</p>
+  <p>Бесплатный триал, затем $5/мес. Без автосписаний.</p>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=seo_tesla_app_alt_ru" class="btn btn-primary" data-cta="final_cta">Начать в Telegram</a>
   </div>
@@ -556,8 +557,8 @@
       <div>
         <h4>Продукт</h4>
         <div>
-          <a href="index.html#features">Возможности</a>
-          <a href="index.html#pricing">Тарифы</a>
+          <a href="/ru/#features">Возможности</a>
+          <a href="/ru/#pricing">Тарифы</a>
           <a href="docs.html">Документация</a>
           <a href="teslamate-alternative.html">Альтернатива TeslaMate</a>
           <a href="tesla-app-alternative.html">Альтернатива приложению Tesla</a>

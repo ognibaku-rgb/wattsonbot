@@ -9,7 +9,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Уведомления о зарядке Tesla в Telegram | WattsonBot</title>
-<meta name="description" content="Уведомление в Telegram в момент, когда Tesla начинает заряжаться, достигает цели или отключается раньше времени — плюс батарея, TPMS, Sentry Mode и поездки. Настройка за 5 минут. $5/мес.">
+<meta name="description" content="Уведомление в Telegram в момент, когда Tesla начинает заряжаться, достигает цели или отключается раньше времени — плюс батарея, TPMS, Sentry Mode и поездки. Бесплатный триал, затем $5/мес.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/tesla-charging-notifications.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-charging-notifications.html" />
@@ -371,6 +371,7 @@
   }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.v1.css">
 
 </head>
@@ -397,7 +398,8 @@
 <!-- HERO -->
 <div class="page-hero">
   <div class="eyebrow">Уведомления о зарядке</div>
-  <h1>Зарядка идёт.<br/>Без захода в приложение.</h1>
+  <h1>Уведомления о зарядке Tesla в Telegram</h1>
+  <p class="hero-kicker">Зарядка идёт. Без захода в приложение.</p>
   <p>Сообщение в Telegram в момент, когда Tesla начинает заряжаться, достигает цели или отключается раньше времени — прямо в чат, который у вас и так открыт.</p>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=seo_charge_alerts_ru" class="btn btn-primary" data-cta="hero">Начать в Telegram</a>
@@ -407,6 +409,19 @@
 
 <!-- CONTENT -->
 <div class="doc-body">
+
+  <!-- SHORT ANSWER -->
+  <div class="doc-section" id="answer">
+    <h2>Какие уведомления я получу?</h2>
+    <p class="doc-lead">Четыре сообщения о зарядке в Telegram: <strong>зарядка началась</strong> (уровень, лимит, мощность, время до конца), <strong>зарядка завершена</strong> (добавленная энергия, длительность, стоимость), <strong>зарядка прервана</strong>, если лимит не достигнут, и предупреждение о <strong>низком заряде</strong>. Их запускает состояние зарядки в самой машине, поэтому они приходят сами, примерно в пределах получаминуты после события. Пример (цифры условные):</p>
+    <div style="background:var(--surface,rgba(127,127,127,.08));border-radius:12px;padding:16px 18px;font-size:15px;line-height:1.6;white-space:pre-line;margin:16px 0 0;">🔌 Зарядка началась!
+Заряд: 42% → 80% · 11 кВт · ~1 ч 20 мин</div>
+    <div style="background:var(--surface,rgba(127,127,127,.08));border-radius:12px;padding:16px 18px;font-size:15px;line-height:1.6;white-space:pre-line;margin:16px 0 0;">✅ Зарядка завершена!
+Заряд: 80%
+⚡ Добавлено: 28.4 кВт·ч
+⏱ Длительность: 1 ч 18 мин
+💰 Стоимость: 4.30 EUR</div>
+  </div>
 
   <!-- THE PROBLEM -->
   <div class="doc-section" id="tradeoff">
@@ -498,7 +513,7 @@
   <!-- HOW IT WORKS -->
   <div class="doc-section" id="how">
     <div class="section-eyebrow">03 / Настройка</div>
-    <h2>Заработает примерно за 5 минут.</h2>
+    <h2>Четыре шага до первого уведомления.</h2>
     <p>WattsonBot подключается к вашей Tesla через официальный вход Tesla и начинает наблюдать, как только машина привязана — без камер, без дополнительного оборудования, без установки чего-либо на машину.</p>
     <div class="steps">
       <div class="step-card">
@@ -511,15 +526,15 @@
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Выберите план</h4>
-          <p>Начните с бесплатного триала или сразу возьмите Solo ($5/мес). Оплата Telegram Stars или крипто.</p>
+          <h4>Подключите Tesla</h4>
+          <p>Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на странице Tesla — бот только читает данные, пароль не покидает Tesla. <a href="docs.html#token-faq">Инструкция по подключению</a>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Подключите Tesla</h4>
-          <p>Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на странице Tesla — бот только читает данные, пароль не покидает Tesla. <a href="docs.html#token-faq">Инструкция по подключению</a>.</p>
+          <h4>Бесплатный триал, затем $5/мес</h4>
+          <p>7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.</p>
         </div>
       </div>
       <div class="step-card">
@@ -569,7 +584,7 @@
 <!-- FINAL CTA -->
 <div class="final-cta">
   <h2>Подключите. Уходите.<br/>Мы сообщим, когда готово.</h2>
-  <p>Заработает за 5 минут. Бесплатный триал, затем $5/месяц. Отмена в любой момент.</p>
+  <p>Бесплатный триал, затем $5/месяц. Без автосписаний.</p>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=seo_charge_alerts_ru" class="btn btn-primary" data-cta="final_cta">Начать в Telegram</a>
   </div>
@@ -586,8 +601,8 @@
       <div>
         <h4>Продукт</h4>
         <div>
-          <a href="index.html#features">Возможности</a>
-          <a href="index.html#pricing">Тарифы</a>
+          <a href="/ru/#features">Возможности</a>
+          <a href="/ru/#pricing">Тарифы</a>
           <a href="docs.html">Документация</a>
           <a href="teslamate-alternative.html">Альтернатива TeslaMate</a>
           <a href="tesla-app-alternative.html">Альтернатива приложению Tesla</a>
