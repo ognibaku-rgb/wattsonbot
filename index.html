@@ -163,938 +163,7 @@
   }
 }
 </script>
-<style>
-  :root {
-    --bg: #ffffff;
-    --bg-alt: #f5f5f7;
-    --bg-dark: #1a2240;
-    --ink: #1d1d1f;
-    --ink-mute: #6e6e73;
-    --ink-faint: #86868b;
-    --line: #d2d2d7;
-    --accent: #e9a431;
-    --accent-hover: #f0b13f;
-    --radius: 18px;
-    --radius-lg: 28px;
-    --maxw: 1240px;
-  }
-
-  * { box-sizing: border-box; }
-
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    font-feature-settings: "kern", "liga", "ss01";
-    letter-spacing: -0.01em;
-    line-height: 1.4;
-  }
-
-  ::selection { background: var(--ink); color: var(--bg); }
-
-  /* ───────── NAV ───────── */
-  .nav {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    background: rgba(255, 255, 255, 0.72);
-    backdrop-filter: saturate(180%) blur(20px);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-  }
-  .nav-inner {
-    max-width: var(--maxw);
-    margin: 0 auto;
-    padding: 0 22px;
-    height: 52px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 14px;
-  }
-  .nav-brand {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    text-decoration: none;
-    color: var(--ink);
-  }
-  .nav-logo {
-    width: 28px;
-    height: 28px;
-    border-radius: 7px;
-    overflow: hidden;
-    display: block;
-    box-shadow: 0 1px 2px rgba(0,0,0,0.12);
-  }
-  .nav-logo img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-  }
-  .nav-links {
-    display: flex;
-    gap: 36px;
-    color: var(--ink);
-  }
-  .nav-links a {
-    color: inherit;
-    text-decoration: none;
-    opacity: 0.85;
-    transition: opacity .2s;
-  }
-  .nav-links a:hover { opacity: 1; }
-  .nav-right { display: flex; align-items: center; gap: 18px; font-size: 13px; }
-  .lang { display: flex; gap: 4px; color: var(--ink-mute); }
-  .lang button {
-    background: none; border: none; cursor: pointer; font: inherit; color: inherit;
-    padding: 2px 6px; border-radius: 6px;
-  }
-  .lang button.on { color: var(--ink); font-weight: 600; }
-
-  /* ───────── HERO ───────── */
-  .hero {
-    padding: 110px 22px 0;
-    text-align: center;
-    background: var(--bg);
-  }
-  .eyebrow {
-    font-size: 19px;
-    color: var(--accent);
-    font-weight: 500;
-    letter-spacing: -0.01em;
-    margin-bottom: 6px;
-  }
-  h1.display {
-    font-size: clamp(48px, 7.6vw, 96px);
-    line-height: 1.05;
-    letter-spacing: -0.035em;
-    font-weight: 700;
-    margin: 0 auto 22px;
-    max-width: 12ch;
-  }
-  .lede {
-    font-size: clamp(19px, 1.6vw, 24px);
-    color: var(--ink-mute);
-    max-width: 640px;
-    margin: 0 auto 28px;
-    line-height: 1.35;
-    letter-spacing: -0.01em;
-    font-weight: 400;
-  }
-  .cta-row {
-    display: inline-flex;
-    align-items: center;
-    gap: 22px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .hero-note {
-    margin: 16px auto 0;
-    font-size: 14px;
-    color: var(--ink-mute);
-    letter-spacing: -0.005em;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font: inherit;
-    font-size: 17px;
-    font-weight: 400;
-    letter-spacing: -0.01em;
-    cursor: pointer;
-    border: none;
-    text-decoration: none;
-    transition: all .18s ease;
-  }
-  .btn-primary {
-    background: var(--accent);
-    color: white;
-    padding: 12px 24px;
-    border-radius: 999px;
-  }
-  .btn-primary:hover { background: var(--accent-hover); }
-  .btn-link {
-    color: var(--accent);
-    font-size: 17px;
-  }
-  .btn-link:hover { text-decoration: underline; }
-  .btn-link::after { content: " ›"; }
-
-  /* ───────── HERO STAGE ───────── */
-  .hero-stage {
-    margin: 80px auto 0;
-    max-width: 1380px;
-    padding: 0 22px;
-    position: relative;
-  }
-  .stage-bg {
-    aspect-ratio: 16 / 9;
-    border-radius: var(--radius-lg);
-    background:
-      radial-gradient(ellipse 80% 60% at 50% 100%, rgba(255,255,255,0.06), transparent 60%),
-      linear-gradient(180deg, #141a32 0%, #1a2240 100%);
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  /* faint grid */
-  .stage-bg::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
-    background-size: 64px 64px;
-    mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000 30%, transparent 80%);
-  }
-  .stage-tesla {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 460px;
-    max-width: 50%;
-    color: #fff;
-    z-index: 2;
-  }
-  .stage-tesla::before {
-    content: "";
-    position: absolute;
-    inset: -80px;
-    background: radial-gradient(circle at 50% 50%, rgba(233,164,49,0.28), transparent 60%);
-    pointer-events: none;
-    z-index: -1;
-  }
-  .car-card {
-    background: rgba(255,255,255,0.06);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 22px;
-    padding: 26px 28px 22px;
-    box-shadow: 0 30px 60px -20px rgba(0,0,0,0.5);
-  }
-  .car-card-head {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 22px;
-  }
-  .car-card-name {
-    font-size: 17px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-  }
-  .car-card-sub {
-    font-size: 12px;
-    color: #98989d;
-    letter-spacing: 0.02em;
-    margin-top: 2px;
-  }
-  .car-card-status {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: var(--accent);
-    background: rgba(233,164,49,0.12);
-    border: 1px solid rgba(233,164,49,0.25);
-    padding: 5px 9px;
-    border-radius: 999px;
-  }
-  .car-card-status::before {
-    content: "";
-    width: 6px; height: 6px;
-    border-radius: 50%;
-    background: var(--accent);
-    box-shadow: 0 0 8px var(--accent);
-  }
-  .car-card-big {
-    font-size: 64px;
-    font-weight: 700;
-    letter-spacing: -0.045em;
-    line-height: 1;
-    display: flex;
-    align-items: baseline;
-    gap: 6px;
-  }
-  .car-card-big sup {
-    font-size: 22px;
-    font-weight: 600;
-    top: -22px;
-    color: #98989d;
-    letter-spacing: -0.01em;
-  }
-  .car-card-big-sub {
-    font-size: 13px;
-    color: #98989d;
-    margin-top: 6px;
-    font-variant-numeric: tabular-nums;
-  }
-  .car-card-bar {
-    margin-top: 18px;
-    height: 6px;
-    background: rgba(255,255,255,0.08);
-    border-radius: 999px;
-    overflow: hidden;
-    position: relative;
-  }
-  .car-card-bar > span {
-    display: block;
-    height: 100%;
-    width: 78%;
-    background: linear-gradient(90deg, var(--accent), #f6bf63);
-    border-radius: 999px;
-  }
-  .car-card-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 14px;
-    margin-top: 22px;
-    padding-top: 18px;
-    border-top: 1px solid rgba(255,255,255,0.08);
-  }
-  .car-card-row > div {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-  .car-card-row .k {
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: #98989d;
-  }
-  .car-card-row .v {
-    font-size: 15px;
-    font-weight: 600;
-    letter-spacing: -0.01em;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .chip {
-    position: absolute;
-    background: rgba(255,255,255,0.06);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-    border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 14px;
-    padding: 10px 14px;
-    color: #fff;
-    font-size: 12px;
-    line-height: 1.3;
-    box-shadow: 0 20px 40px -20px rgba(0,0,0,0.6);
-    z-index: 3;
-  }
-  .chip .k {
-    font-size: 10px;
-    color: #98989d;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    margin-bottom: 3px;
-  }
-  .chip .v {
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: -0.01em;
-    font-variant-numeric: tabular-nums;
-  }
-  .chip.left  { top: 18%; left: 7%; }
-  .chip.right { bottom: 14%; right: 8%; }
-  .chip.bot   { bottom: 10%; left: 11%; }
-
-  .phone-card {
-    position: absolute;
-    top: 8%;
-    right: 6%;
-    width: 280px;
-    background: rgba(28,28,30,0.78);
-    backdrop-filter: blur(30px);
-    -webkit-backdrop-filter: blur(30px);
-    border: 1px solid rgba(255,255,255,0.08);
-    border-radius: 22px;
-    padding: 14px;
-    box-shadow: 0 30px 60px -20px rgba(0,0,0,0.6);
-    color: #fff;
-  }
-  .phone-head {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid rgba(255,255,255,0.08);
-  }
-  .phone-avatar {
-    width: 30px; height: 30px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #0a84ff, #5e5ce6);
-    display: grid; place-items: center;
-    font-size: 14px;
-  }
-  .phone-name { font-size: 13px; font-weight: 600; letter-spacing: -0.01em; }
-  .phone-sub { font-size: 11px; color: #98989d; }
-  .phone-msg {
-    margin-top: 10px;
-    padding: 9px 12px;
-    background: rgba(72,72,74,0.6);
-    border-radius: 14px 14px 14px 4px;
-    font-size: 13px;
-    line-height: 1.35;
-    letter-spacing: -0.01em;
-  }
-  .phone-msg + .phone-msg { margin-top: 6px; }
-  .msg-emoji { margin-right: 4px; }
-  .phone-time { font-size: 10px; color: #636366; margin-top: 6px; text-align: right; }
-
-  /* ───────── SECTIONS ───────── */
-  section {
-    padding: 130px 22px;
-  }
-  section.alt {
-    background: var(--bg-alt);
-  }
-  section.dark {
-    background: var(--bg-dark);
-    color: #f5f5f7;
-  }
-  section.dark .ink-mute { color: #a1a1a6; }
-  .wrap {
-    max-width: var(--maxw);
-    margin: 0 auto;
-  }
-  .section-eyebrow {
-    font-size: 15px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--ink-mute);
-    margin-bottom: 18px;
-    font-weight: 500;
-  }
-  h2.headline {
-    font-size: clamp(36px, 4.4vw, 64px);
-    line-height: 1.08;
-    letter-spacing: -0.028em;
-    font-weight: 700;
-    margin: 0 0 24px;
-    max-width: 16ch;
-  }
-  h2.headline.center { margin-left: auto; margin-right: auto; text-align: center; max-width: 22ch; }
-  .section-sub {
-    font-size: clamp(18px, 1.4vw, 22px);
-    color: var(--ink-mute);
-    max-width: 560px;
-    line-height: 1.4;
-    letter-spacing: -0.01em;
-  }
-  .section-sub.center { margin: 0 auto; text-align: center; }
-
-  /* ───────── FAQ ───────── */
-  .faq-list {
-    max-width: 760px;
-    margin: 48px auto 0;
-  }
-  .faq-item {
-    border-bottom: 1px solid var(--line);
-    padding: 22px 0;
-  }
-  .faq-item summary {
-    cursor: pointer;
-    list-style: none;
-    font-size: 18px;
-    font-weight: 600;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-  }
-  .faq-item summary::-webkit-details-marker { display: none; }
-  .faq-item summary::after {
-    content: '+';
-    font-weight: 400;
-    color: var(--ink-mute);
-    flex-shrink: 0;
-  }
-  .faq-item[open] summary::after { content: '−'; }
-  .faq-item p {
-    margin: 14px 0 0;
-    color: var(--ink-mute);
-    line-height: 1.5;
-    max-width: 68ch;
-  }
-
-  /* ───────── BIG PRODUCT TILE ───────── */
-  .tile-grid {
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    gap: 22px;
-    margin-top: 60px;
-  }
-  .tile {
-    background: var(--bg-alt);
-    border-radius: var(--radius-lg);
-    padding: 44px;
-    min-height: 480px;
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-  .tile.dark {
-    background: var(--bg-dark);
-    color: #f5f5f7;
-  }
-  .tile.dark .tile-meta { color: #a1a1a6; }
-  .tile-meta {
-    font-size: 13px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--ink-mute);
-    font-weight: 500;
-  }
-  .tile-title {
-    font-size: clamp(28px, 2.4vw, 40px);
-    letter-spacing: -0.022em;
-    line-height: 1.1;
-    font-weight: 600;
-    margin: 8px 0 12px;
-    max-width: 14ch;
-  }
-  .tile-body {
-    font-size: 17px;
-    color: var(--ink-mute);
-    line-height: 1.45;
-    letter-spacing: -0.005em;
-    max-width: 36ch;
-  }
-  .tile.dark .tile-body { color: #a1a1a6; }
-  .tile-top { position: relative; z-index: 2; }
-  .tile-art { position: relative; z-index: 1; flex: 1; display: flex; align-items: end; justify-content: center; min-height: 200px; margin-top: 30px;}
-
-  .col-7 { grid-column: span 7; }
-  .col-5 { grid-column: span 5; }
-  .col-6 { grid-column: span 6; }
-  .col-4 { grid-column: span 4; }
-  .col-12 { grid-column: span 12; }
-
-  /* features grid (small) */
-  .feat-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    margin-top: 60px;
-  }
-  .feat {
-    background: #fff;
-    border-radius: var(--radius);
-    padding: 36px 32px;
-    border: 1px solid var(--line);
-    min-height: 240px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-  section.alt .feat { background: #fff; border-color: transparent; }
-  .feat-num {
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 12px;
-    color: var(--ink-faint);
-    letter-spacing: 0.1em;
-  }
-  .feat-title {
-    font-size: 22px;
-    font-weight: 600;
-    letter-spacing: -0.015em;
-    margin: 6px 0 10px;
-  }
-  .feat-body {
-    font-size: 15px;
-    color: var(--ink-mute);
-    line-height: 1.45;
-  }
-
-  /* ───────── HOW IT WORKS ───────── */
-  .steps {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 22px;
-    margin-top: 80px;
-    counter-reset: step;
-  }
-  .step {
-    padding: 36px 0 0;
-    border-top: 1px solid var(--line);
-    position: relative;
-  }
-  section.dark .step { border-top-color: rgba(255,255,255,0.18); }
-  .step-num {
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 13px;
-    letter-spacing: 0.1em;
-    color: var(--ink-mute);
-    margin-bottom: 32px;
-  }
-  section.dark .step-num { color: #a1a1a6; }
-  .step-title {
-    font-size: 26px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    margin-bottom: 10px;
-    line-height: 1.15;
-  }
-  .step-body {
-    font-size: 15px;
-    color: var(--ink-mute);
-    line-height: 1.5;
-  }
-  section.dark .step-body { color: #a1a1a6; }
-
-  /* ───────── PRICING ───────── */
-  .price-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 460px);
-    justify-content: center;
-    gap: 22px;
-    margin-top: 60px;
-  }
-  .price {
-    background: #fff;
-    border-radius: var(--radius-lg);
-    padding: 48px 44px;
-    border: 1px solid var(--line);
-    position: relative;
-  }
-  .price.featured {
-    background: var(--bg-dark);
-    color: #f5f5f7;
-    border-color: transparent;
-  }
-  .price-tag {
-    position: absolute;
-    top: 24px;
-    right: 24px;
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: #e9a431;
-    font-weight: 600;
-  }
-  .price-name {
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--ink-mute);
-    margin-bottom: 18px;
-    font-weight: 500;
-  }
-  .price.featured .price-name { color: #a1a1a6; }
-  .price-amt {
-    font-size: 56px;
-    letter-spacing: -0.03em;
-    line-height: 1;
-    font-weight: 700;
-    margin-bottom: 8px;
-  }
-  .price-amt sup {
-    font-size: 22px;
-    font-weight: 600;
-    top: -22px;
-    margin-right: 2px;
-  }
-  .price-amt span {
-    font-size: 17px;
-    color: var(--ink-mute);
-    font-weight: 400;
-    letter-spacing: -0.01em;
-  }
-  .price.featured .price-amt span { color: #a1a1a6; }
-  .price-desc {
-    font-size: 17px;
-    color: var(--ink-mute);
-    margin-bottom: 28px;
-  }
-  .price.featured .price-desc { color: #a1a1a6; }
-  .price-list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 36px;
-    border-top: 1px solid var(--line);
-  }
-  .price.featured .price-list { border-top-color: rgba(255,255,255,0.14); }
-  .price-list li {
-    padding: 14px 0;
-    font-size: 15px;
-    border-bottom: 1px solid var(--line);
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .price.featured .price-list li { border-bottom-color: rgba(255,255,255,0.14); }
-  .price-list li::before {
-    content: "";
-    width: 16px;
-    height: 16px;
-    flex-shrink: 0;
-    background: var(--accent);
-    mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3 8.5l3.2 3L13 5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/contain no-repeat;
-    -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3 8.5l3.2 3L13 5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/contain no-repeat;
-  }
-  .price.featured .price-list li::before { background: #e9a431; }
-
-  /* ───────── BIG MARQUEE STATEMENT ───────── */
-  .statement {
-    padding: 160px 22px;
-    text-align: center;
-    background: #fff;
-  }
-  .statement h2 {
-    font-size: clamp(40px, 6vw, 88px);
-    line-height: 1.05;
-    letter-spacing: -0.035em;
-    font-weight: 700;
-    max-width: 18ch;
-    margin: 0 auto 30px;
-  }
-  .statement h2 em {
-    font-style: normal;
-    color: var(--ink-mute);
-  }
-  .ticker {
-    display: flex;
-    justify-content: center;
-    gap: 60px;
-    margin-top: 80px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    color: var(--ink-faint);
-    flex-wrap: wrap;
-  }
-  .ticker span { display: inline-flex; align-items: center; gap: 8px; }
-  .ticker span::before {
-    content: "";
-    width: 6px; height: 6px;
-    background: var(--accent);
-    border-radius: 50%;
-  }
-
-  /* ───────── FOOTER ───────── */
-  footer {
-    background: #f5f5f7;
-    padding: 70px 22px 30px;
-    border-top: 1px solid rgba(0,0,0,0.06);
-    font-size: 12px;
-    color: var(--ink-mute);
-    line-height: 1.6;
-  }
-  .foot-inner { max-width: var(--maxw); margin: 0 auto; }
-  .foot-top {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr 1fr;
-    gap: 40px;
-    padding-bottom: 40px;
-    border-bottom: 1px solid rgba(0,0,0,0.08);
-  }
-  .foot-top h4 {
-    font-size: 12px;
-    color: var(--ink);
-    margin: 0 0 14px;
-    font-weight: 600;
-  }
-  .foot-top a {
-    display: block;
-    color: var(--ink-mute);
-    text-decoration: none;
-    padding: 4px 0;
-  }
-  .foot-top a:hover { color: var(--ink); }
-  .foot-top p { margin: 8px 0 0; max-width: 36ch; }
-  .foot-bottom {
-    display: flex;
-    justify-content: space-between;
-    padding-top: 24px;
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-
-  /* ART placeholders */
-  .art-chart {
-    width: 100%;
-    height: 240px;
-    background:
-      linear-gradient(180deg, transparent 0%, rgba(10,132,255,0.06) 100%),
-      repeating-linear-gradient(0deg, rgba(0,0,0,0.04) 0px, rgba(0,0,0,0.04) 1px, transparent 1px, transparent 40px);
-    border-radius: 14px;
-    position: relative;
-    overflow: hidden;
-  }
-  .art-chart svg { width: 100%; height: 100%; display: block; }
-
-  .art-battery {
-    width: 220px;
-    height: 100px;
-    border-radius: 18px;
-    border: 4px solid var(--ink);
-    position: relative;
-    background:
-      linear-gradient(90deg, #30d158 0%, #30d158 78%, transparent 78%, transparent 100%);
-    background-clip: content-box;
-    padding: 4px;
-  }
-  .art-battery::after {
-    content: "";
-    position: absolute;
-    right: -14px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 10px; height: 36px;
-    background: var(--ink);
-    border-radius: 0 4px 4px 0;
-  }
-  .art-battery-label {
-    position: absolute;
-    bottom: -36px;
-    left: 0;
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 13px;
-    color: var(--ink-mute);
-    letter-spacing: 0.08em;
-  }
-
-  .art-bolt {
-    width: 100%;
-    max-width: 200px;
-    aspect-ratio: 1;
-    display: grid;
-    place-items: center;
-    color: #fff;
-  }
-  .art-bolt svg {
-    width: 60%;
-    height: 60%;
-    filter: drop-shadow(0 0 40px rgba(10,132,255,0.4));
-  }
-
-  /* responsive */
-  @media (max-width: 900px) {
-    .tile-grid, .feat-grid, .steps, .price-grid, .foot-top {
-      grid-template-columns: 1fr;
-    }
-    .col-7, .col-5, .col-6, .col-4 { grid-column: span 1; }
-    .nav-links { display: none; }
-    .nav-right .lang { display: none; }
-    section { padding: 80px 18px; }
-    .hero { padding: 64px 18px 0; }
-    h1.display { font-size: 44px; max-width: 100%; }
-    .lede { font-size: 18px; }
-    .hero-stage { margin-top: 50px; padding: 0 14px; }
-    .stage-bg { aspect-ratio: auto; min-height: 520px; padding: 24px 16px; }
-    .stage-tesla {
-      position: static;
-      transform: none;
-      width: 100%;
-      max-width: 100%;
-      margin: 0 auto;
-    }
-    .car-card { padding: 22px 22px 18px; border-radius: 18px; }
-    .car-card-big { font-size: 52px; }
-    .car-card-row { gap: 10px; }
-    .car-card-row .v { font-size: 14px; }
-    .chip { display: none; }
-    .phone-card {
-      position: static;
-      width: 100%;
-      max-width: 320px;
-      margin: 18px auto 0;
-      box-sizing: border-box;
-    }
-    h2.headline { font-size: 36px; max-width: 100%; }
-    h2.headline.center { max-width: 100%; }
-    .section-sub { font-size: 17px; }
-    .tile {
-      padding: 28px;
-      min-height: 0;
-      border-radius: 22px;
-    }
-    .tile-title { font-size: 26px; }
-    .tile-art { min-height: 140px; margin-top: 24px; }
-    .feat { padding: 28px 24px; min-height: 0; border-radius: 16px; }
-    .step { padding: 28px 0 0; }
-    .step-title { font-size: 22px; }
-    .price { padding: 32px 26px; border-radius: 22px; }
-    .price-amt { font-size: 44px; }
-    .price-amt sup { font-size: 18px; top: -16px; }
-    .statement { padding: 100px 18px; }
-    .statement h2 { font-size: 40px; }
-    .ticker { gap: 28px 22px; margin-top: 50px; font-size: 11px; }
-    footer { padding: 50px 18px 24px; }
-    .foot-bottom { flex-direction: column; gap: 6px; }
-    .art-chart { height: 180px; }
-    .art-battery { width: 180px; height: 80px; }
-  }
-  @media (max-width: 420px) {
-    h1.display { font-size: 38px; letter-spacing: -0.03em; }
-    h1.display br { display: none; }
-    h2.headline { font-size: 30px; }
-    h2.headline br { display: none; }
-    .statement h2 { font-size: 32px; }
-    .statement h2 br { display: none; }
-    .car-card-big { font-size: 44px; }
-    .car-card-name { font-size: 15px; }
-    .nav-brand { font-size: 14px; }
-    .stage-bg { padding: 20px 12px; min-height: 500px; }
-    .tile { padding: 24px; }
-    .feat { padding: 24px 20px; }
-    .price { padding: 26px 22px; }
-    .ticker { font-size: 10px; gap: 18px; }
-  }
-
-  /* Mini App showcase */
-  .mini-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:28px; margin-top:56px; }
-  .mini-item { display:flex; flex-direction:column; align-items:center; text-align:center; }
-  .mini-phone { width:100%; max-width:250px; height:395px; background:#0f1412; border:6px solid #26282b; border-radius:34px; padding:12px 11px; color:#ECEEF1; display:flex; flex-direction:column; gap:9px; box-shadow:0 24px 50px rgba(0,0,0,.18); overflow:hidden; text-align:left; font-size:11px; }
-  .mini-tabs { display:flex; gap:2px; background:#1a201d; border-radius:9px; padding:2px; }
-  .mini-tabs span { flex:1; text-align:center; padding:5px 0; border-radius:7px; color:#8a918c; font-size:10px; font-weight:600; }
-  .mini-tabs span.on { background:#2b3a33; color:#fff; }
-  .mini-seg { display:flex; gap:2px; align-self:flex-start; background:#1a201d; border-radius:8px; padding:2px; }
-  .mini-seg span { padding:3px 9px; border-radius:6px; color:#8a918c; font-size:10px; }
-  .mini-seg span.on { background:#5CC8FF; color:#06222e; font-weight:700; }
-  .mini-big { font-size:38px; font-weight:700; letter-spacing:-.02em; line-height:1; }
-  .mini-big small { font-size:13px; font-weight:500; color:#8a918c; margin-left:3px; }
-  .mini-sub { color:#8a918c; font-size:10.5px; }
-  .mini-bar { height:6px; border-radius:4px; background:#1f2723; overflow:hidden; }
-  .mini-bar i { display:block; height:100%; background:#4ADE9B; border-radius:4px; }
-  .mini-tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
-  .mini-tile { background:#161c19; border-radius:10px; padding:8px 6px; }
-  .mini-tile b { display:block; font-size:14px; }
-  .mini-tile em { font-style:normal; color:#8a918c; font-size:9px; }
-  .mini-row { background:#161c19; border-radius:10px; padding:8px 9px; display:flex; justify-content:space-between; gap:6px; align-items:center; }
-  .mini-row b { display:block; font-size:11.5px; }
-  .mini-row em { font-style:normal; color:#8a918c; font-size:9.5px; }
-  .mini-row .r { text-align:right; font-weight:700; font-size:11.5px; }
-  .mini-card { background:#161c19; border-radius:12px; padding:10px; }
-  .mini-chart { width:100%; height:70px; display:block; }
-  .mini-note { text-align:center; color:var(--ink-faint); font-size:12px; margin-top:34px; }
-  .mini-cap h3 { font-size:17px; margin:20px 0 6px; letter-spacing:-.01em; }
-  .mini-cap p { color:var(--ink-mute); font-size:14px; line-height:1.5; max-width:250px; }
-  @media (max-width:1000px) { .mini-grid { grid-template-columns:repeat(2,1fr); } }
-  @media (max-width:560px) { .mini-grid { grid-template-columns:1fr; } }
-</style>
+<link rel="stylesheet" href="/assets/site.v1.css">
 
 </head>
 <body>
@@ -1129,7 +198,7 @@
 <!-- HERO -->
 <header class="hero" data-screen-label="01 Hero">
   <div class="eyebrow" data-i18n="hero.eyebrow">WattsonBot · for Tesla owners</div>
-  <h1 class="display" data-i18n="hero.title">Your Tesla.<br/>Always in your pocket.</h1>
+  <h1 class="display" data-i18n="hero.title">Your Tesla. <br/>Always in your pocket.</h1>
   <p class="lede" data-i18n="hero.lede">Real-time alerts for charging, battery, tire pressure and drive events. Delivered to Telegram, the moment they happen.</p>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" data-i18n="hero.cta" data-cta="hero">Start free trial in Telegram</a>
@@ -1188,7 +257,7 @@
 <section id="features" data-screen-label="02 Features">
   <div class="wrap">
     <div class="section-eyebrow" data-i18n="feat.eyebrow">Features</div>
-    <h2 class="headline" data-i18n="feat.title">Everything you need.<br/><span style="color:var(--ink-mute)">Nothing you don't.</span></h2>
+    <h2 class="headline" data-i18n="feat.title">Everything you need. <br/><span style="color:var(--ink-mute)">Nothing you don't.</span></h2>
 
     <div class="tile-grid">
       <!-- Big charging tile -->
@@ -1420,7 +489,7 @@
 <section class="dark" id="how" data-screen-label="03 How it works">
   <div class="wrap">
     <div class="section-eyebrow" style="color:#a1a1a6;" data-i18n="how.eyebrow">Setup</div>
-    <h2 class="headline" data-i18n="how.title">Up and running.<br/><span style="color:#86868b;">In about 5 minutes.</span></h2>
+    <h2 class="headline" data-i18n="how.title">Up and running. <br/><span style="color:#86868b;">In about 5 minutes.</span></h2>
 
     <div class="steps">
       <div class="step">
@@ -1453,7 +522,7 @@
   <div class="wrap">
     <div style="text-align:center;">
       <div class="section-eyebrow" data-i18n="price.eyebrow">Pricing</div>
-      <h2 class="headline center" data-i18n="price.title">Simple. Honest.<br/>One plan.</h2>
+      <h2 class="headline center" data-i18n="price.title">Simple. Honest. <br/>One plan.</h2>
       <p class="section-sub center" data-i18n="price.sub">7-day free trial, no card needed. Everything included, no add-ons. You pay month by month — no auto-renewal.</p>
     </div>
 
@@ -1483,7 +552,7 @@
   <div class="wrap">
     <div style="text-align:center;">
       <div class="section-eyebrow" data-i18n="faq.eyebrow">FAQ</div>
-      <h2 class="headline center" data-i18n="faq.title">Questions,<br/>answered.</h2>
+      <h2 class="headline center" data-i18n="faq.title">Questions, <br/>answered.</h2>
     </div>
     <div class="faq-list">
       <details class="faq-item">
@@ -1524,7 +593,7 @@
 
 <!-- FINAL CTA -->
 <section data-screen-label="06 CTA" style="padding: 160px 22px; text-align:center;">
-  <h2 class="headline center" style="margin-bottom:30px;" data-i18n="cta.title">Plug in. Walk away.<br/>We'll keep an eye on it.</h2>
+  <h2 class="headline center" style="margin-bottom:30px;" data-i18n="cta.title">Plug in. Walk away. <br/>We'll keep an eye on it.</h2>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" data-i18n="cta.btn" data-cta="final_cta">Start in Telegram</a>
     <a href="docs.html" class="btn btn-link" data-i18n="cta.docs">Read the docs</a>
@@ -1635,13 +704,13 @@
       "new.alerts.title": "Messages from the car",
       "new.alerts.body": "Warnings and notices the car shows on its own screen arrive in Telegram too, so you see them without opening the Tesla app.",
       "hero.eyebrow": "WattsonBot · for Tesla owners",
-      "hero.title": "Your Tesla.<br/>Always in your pocket.",
+      "hero.title": "Your Tesla. <br/>Always in your pocket.",
       "hero.lede": "Real-time alerts for charging, battery, tire pressure and drive events. Delivered to Telegram, the moment they happen.",
       "hero.cta": "Start free trial in Telegram",
       "hero.learn": "Learn how it works",
       "hero.note": "7-day free trial · no card needed · then $5/month",
       "feat.eyebrow": "Features",
-      "feat.title": 'Everything you need.<br/><span style="color:var(--ink-mute)">Nothing you don\'t.</span>',
+      "feat.title": 'Everything you need. <br/><span style="color:var(--ink-mute)">Nothing you don\'t.</span>',
       "feat.charge.title": "Know the moment current flows.",
       "feat.charge.body": "Plug in, walk away. WattsonBot pings you when charging starts, stops, or hits your target — anywhere in the world.",
       "feat.batt.title": "Never get stranded.",
@@ -1663,7 +732,7 @@
       "replay.sub": "Every drive comes back as a speed-coloured map — battery, route, and where the car plugged in. Try the interactive demo.",
       "replay.link": "Open the replay demo",
       "how.eyebrow": "Setup",
-      "how.title": 'Up and running.<br/><span style="color:#86868b;">In about 5 minutes.</span>',
+      "how.title": 'Up and running. <br/><span style="color:#86868b;">In about 5 minutes.</span>',
       "how.s1.title": "Open the bot",
       "how.s1.body": "Find @WattsonEVBot on Telegram and press Start.",
       "how.s2.title": "Create your account",
@@ -1674,10 +743,10 @@
       "how.s4.body": "The 7-day trial starts when the car sends its first data. After that each month is a separate payment in Telegram (Stars or crypto) — no auto-renewal.",
       "how.s3.link": "Not sure how? See the connection guide",
       "price.eyebrow": "Pricing",
-      "price.title": "Simple. Honest.<br/>One plan.",
+      "price.title": "Simple. Honest. <br/>One plan.",
       "price.sub": "7-day free trial, no card needed. Everything included, no add-ons. You pay month by month — no auto-renewal.",
       "price.solo.desc": "One Tesla, fully monitored. Everything you'll ever need.",
-      "cta.title": "Plug in. Walk away.<br/>We'll keep an eye on it.",
+      "cta.title": "Plug in. Walk away. <br/>We'll keep an eye on it.",
       "nav.features": "Features",
       "nav.how": "How it works",
       "nav.pricing": "Pricing",
@@ -1698,7 +767,7 @@
       "price.li8": "Battery health",
       "price.cta": "Get started",
       "faq.eyebrow": "FAQ",
-      "faq.title": "Questions,<br/>answered.",
+      "faq.title": "Questions, <br/>answered.",
       "faq.q1": "What is the best Telegram bot for Tesla monitoring?",
       "faq.a1": "WattsonBot is a secure Telegram bot for Tesla owners that delivers real-time alerts for charging status, battery health, and tire pressure (TPMS) — no extra app to install, no dashboard to check.",
       "faq.q2": "Is it safe to connect my Tesla to WattsonBot?",
@@ -1794,13 +863,13 @@
       "new.alerts.title": "Сообщения от машины",
       "new.alerts.body": "Предупреждения, которые машина показывает на экране, приходят и в Telegram — не нужно открывать приложение Tesla.",
       "hero.eyebrow": "WattsonBot · для владельцев Tesla",
-      "hero.title": "Ваша Tesla.<br/>Всегда под рукой.",
+      "hero.title": "Ваша Tesla. <br/>Всегда под рукой.",
       "hero.lede": "Мгновенные уведомления о зарядке, батарее, давлении в шинах и поездках. Прямо в Telegram, в момент события.",
       "hero.cta": "Начать бесплатно в Telegram",
       "hero.learn": "Как это работает",
       "hero.note": "7 дней бесплатно · без карты · затем $5 в месяц",
       "feat.eyebrow": "Возможности",
-      "feat.title": 'Всё необходимое.<br/><span style="color:var(--ink-mute)">И ничего лишнего.</span>',
+      "feat.title": 'Всё необходимое. <br/><span style="color:var(--ink-mute)">И ничего лишнего.</span>',
       "feat.charge.title": "Знайте момент, когда пошёл ток.",
       "feat.charge.body": "Подключили — и забыли. WattsonBot сообщит, когда зарядка началась, остановилась или достигла цели. Из любой точки мира.",
       "feat.batt.title": "Никогда не застрянете.",
@@ -1822,7 +891,7 @@
       "replay.sub": "Каждая поездка возвращается картой в цветах скорости — заряд, маршрут и где машина встала на зарядку. Попробуй интерактивное демо.",
       "replay.link": "Открыть демо",
       "how.eyebrow": "Настройка",
-      "how.title": 'Готово к работе.<br/><span style="color:#86868b;">Примерно за 5 минут.</span>',
+      "how.title": 'Готово к работе. <br/><span style="color:#86868b;">Примерно за 5 минут.</span>',
       "how.s1.title": "Откройте бота",
       "how.s1.body": "Найдите @WattsonEVBot в Telegram и нажмите Старт.",
       "how.s2.title": "Создайте аккаунт",
@@ -1833,10 +902,10 @@
       "how.s4.body": "7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.",
       "how.s3.link": "Не знаете как? Смотрите инструкцию (2 минуты)",
       "price.eyebrow": "Тарифы",
-      "price.title": "Просто. Честно.<br/>Один план.",
+      "price.title": "Просто. Честно. <br/>Один план.",
       "price.sub": "7 дней бесплатно, без карты. Всё включено, без доплат. Оплата помесячно — без автосписаний.",
       "price.solo.desc": "Одна Tesla под полным контролем. Всё, что когда-либо понадобится.",
-      "cta.title": "Подключите. Уходите.<br/>А мы присмотрим.",
+      "cta.title": "Подключите. Уходите. <br/>А мы присмотрим.",
       "nav.features": "Возможности",
       "nav.how": "Как это работает",
       "nav.pricing": "Тарифы",
