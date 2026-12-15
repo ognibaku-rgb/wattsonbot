@@ -207,10 +207,18 @@
     .foot-top { grid-template-columns: 1fr; }
     .foot-bottom { flex-direction: column; gap: 6px; }
   }
+  /* ?embed=1: only the map card, for the iframe on the home page */
+  html.embed { --accent: #0284c7; --accent-hover: #0369a1; }
+  html.embed body > *:not(.replay-wrap):not(script) { display: none; }
+  html.embed .replay-wrap { max-width: none; padding: 0; }
+  html.embed .replay-card { border: 0; border-radius: 0; margin: 0; }
 </style>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.v1.css">
 
 </head>
 <body>
+<script>if (/[?&]embed=1/.test(location.search)) document.documentElement.classList.add('embed');</script>
 
 <nav class="nav">
   <div class="nav-inner">
