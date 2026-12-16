@@ -109,7 +109,7 @@
       "name": "Do I need to install an app to use WattsonBot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything runs inside Telegram — open the chat with @WattsonEVBot, tap Sign in with Tesla, approve read-only access on Tesla's page, and alerts start arriving in the same chat."
+        "text": "No. Everything runs inside Telegram — open the chat with @WattsonEVBot, tap Log in with Tesla, approve read-only access on Tesla's page, and alerts start arriving in the same chat."
       }
     },
     {
@@ -133,7 +133,7 @@
       "name": "How do I connect my Tesla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Open @WattsonEVBot, tap Sign in with Tesla, sign in on Tesla's official page and approve read-only access, then pick your car in the chat. If Tesla asks you to add the WattsonBot virtual key, the bot shows the link. Details: the connection guide in the docs."
+        "text": "Open @WattsonEVBot and tap Log in with Tesla. The login page shows a one-time code: type it into the bot, return to the same browser, approve access to vehicle data and location, then pick your car. If asked, add the Wattson virtual key in the Tesla app and turn on data sharing under Safety in the car. Wattson never asks for permission to send commands. Details: the connection guide in the docs."
       }
     },
     {
@@ -143,7 +143,8 @@
         "@type": "Answer",
         "text": "No. You sign in on Tesla's own page straight from the bot — no helper apps and no tokens to copy. Your password is never shared."
       }
-    }
+    },
+    {"@type": "Question", "name": "Who cannot use WattsonBot?", "acceptedAnswer": {"@type": "Answer", "text": "The service is for people aged 16 and over and is not offered to residents of the European Union, the European Economic Area, the United Kingdom or Switzerland. Tesla accounts in the China region are not supported. Some older Model S and X cannot send data because of their hardware, and a car may need a software update first."}}
   ]
 }
 </script>
@@ -165,7 +166,7 @@
 </script>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.v1.css">
-<link rel="stylesheet" href="/assets/site.v1.css">
+<link rel="stylesheet" href="/assets/site.v1.css?v=2">
 
 </head>
 <body>
@@ -212,6 +213,7 @@
     <li data-i18n="hero.t2">No password shared</li>
     <li data-i18n="hero.t3">Revoke any time</li>
   </ul>
+  <p class="limits-note" data-i18n="hero.limits">Ages 16+ · not for residents of the EU, EEA, UK or Switzerland · <a href="#limits">full list</a></p>
 
   <div class="hero-stage">
     <div class="stage-bg">
@@ -356,7 +358,7 @@ Battery: 78% · 320 km range</div>
       </li>
       <li class="fc">
         <span class="fc-tag">SECURE</span>
-        <h3 class="fc-title" data-i18n="feat.sec.title">Sign in with Tesla</h3>
+        <h3 class="fc-title" data-i18n="feat.sec.title">Log in with Tesla</h3>
         <p class="fc-body" data-i18n="feat.sec.body">Sign-in happens on Tesla's own page. No password shared, no commands to the car — read-only data access you can revoke in your Tesla account at any time.</p>
       </li>
       <li class="fc">
@@ -431,52 +433,23 @@ Battery: 78% · 320 km range</div>
     </div>
     <div class="mini-grid">
       <div class="mini-item">
-        <div class="mini-phone">
-        <div class="mini-tabs"><span data-i18n="mini.tabNow" class="on">Now</span><span data-i18n="mini.tabDrives">Drives</span><span data-i18n="mini.tabCharges">Charges</span><span data-i18n="mini.tabTrends">Trends</span></div>
-        <div class="mini-sub" data-i18n="mini.driving">Model 3 · Driving</div>
-        <div class="mini-big">64<small data-i18n="mini.kmh">mph</small></div>
-        <div class="mini-bar"><i style="width:71%"></i></div>
-        <div class="mini-sub">71%</div>
-        <div class="mini-tiles">
-          <div class="mini-tile"><b data-i18n="mini.rngv">198 mi</b><em data-i18n="mini.rng">Range</em></div>
-          <div class="mini-tile"><b>28 kW</b><em data-i18n="mini.pwr">Power</em></div>
-          <div class="mini-tile"><b>14°C</b><em data-i18n="mini.out">Outside</em></div>
-        </div>
-        <div class="mini-card"><svg class="mini-chart" viewBox="0 0 200 70" preserveAspectRatio="none"><polyline fill="none" stroke="#5CC8FF" stroke-width="2" points="0,50 20,44 40,48 60,30 80,36 100,18 120,26 140,12 160,24 180,16 200,22"/></svg></div>
-        </div>
-        <div class="mini-cap"><h3 data-i18n="mini.now.title">Now</h3><p data-i18n="mini.now.body">Speed, charge, range and temperatures update live while you drive or charge.</p></div>
+        <div class="mini-phone"><img data-shot="car" src="/assets/miniapp/en-car.webp" width="640" height="1030" loading="lazy" alt="Mini App: Car"></div>
+        <div class="mini-cap"><h3 data-i18n="mini.now.title">Car</h3><p data-i18n="mini.now.body">Charge level, real range and battery readings, live while you drive or charge.</p></div>
       </div>
       <div class="mini-item">
-        <div class="mini-phone">
-        <div class="mini-tabs"><span data-i18n="mini.tabNow">Now</span><span data-i18n="mini.tabDrives" class="on">Drives</span><span data-i18n="mini.tabCharges">Charges</span><span data-i18n="mini.tabTrends">Trends</span></div>
-        <div class="mini-seg"><span data-i18n="mini.today">Today</span><span data-i18n="mini.week" class="on">Week</span><span data-i18n="mini.month">Month</span></div>
-        <div class="mini-row"><div><b data-i18n="mini.d1">Home → Office</b><em data-i18n="mini.d1s">Mon · 08:12</em></div><div class="r" data-i18n="mini.d1r">11.4 mi</div></div><div class="mini-row"><div><b data-i18n="mini.d2">Office → Gym</b><em data-i18n="mini.d2s">Mon · 18:40</em></div><div class="r" data-i18n="mini.d2r">4.2 mi</div></div><div class="mini-row"><div><b data-i18n="mini.d3">Weekend trip</b><em data-i18n="mini.d3s">Sat · 10:05</em></div><div class="r" data-i18n="mini.d3r">86 mi</div></div>
-        <div class="mini-sub" data-i18n="mini.dtot">Week total: 142 mi · 24.6 kWh</div>
-        </div>
-        <div class="mini-cap"><h3 data-i18n="mini.dr.title">Drives</h3><p data-i18n="mini.dr.body">Every trip with distance and energy. Switch between Today, Week and Month.</p></div>
+        <div class="mini-phone"><img data-shot="trips" src="/assets/miniapp/en-trips.webp" width="640" height="1030" loading="lazy" alt="Mini App: Trips"></div>
+        <div class="mini-cap"><h3 data-i18n="mini.dr.title">Trips</h3><p data-i18n="mini.dr.body">Every trip with distance and energy. Switch between Today, Week and Month.</p></div>
       </div>
       <div class="mini-item">
-        <div class="mini-phone">
-        <div class="mini-tabs"><span data-i18n="mini.tabNow">Now</span><span data-i18n="mini.tabDrives">Drives</span><span data-i18n="mini.tabCharges" class="on">Charges</span><span data-i18n="mini.tabTrends">Trends</span></div>
-        <div class="mini-seg"><span data-i18n="mini.today">Today</span><span data-i18n="mini.week">Week</span><span data-i18n="mini.month" class="on">Month</span></div>
-        <div class="mini-row"><div><b data-i18n="mini.c1">Home</b><em data-i18n="mini.c1s">Tue · 22:10 · 11 kW</em></div><div class="r" data-i18n="mini.c1r">+31 kWh</div></div><div class="mini-row"><div><b data-i18n="mini.c2">Supercharger</b><em data-i18n="mini.c2s">Sat · 12:40 · 142 kW</em></div><div class="r" data-i18n="mini.c2r">+38 kWh</div></div><div class="mini-row"><div><b data-i18n="mini.c3">Home</b><em data-i18n="mini.c3s">Thu · 23:05 · 11 kW</em></div><div class="r" data-i18n="mini.c3r">+24 kWh</div></div>
-        <div class="mini-sub" data-i18n="mini.ctot">Month total: 412 kWh</div>
-        </div>
-        <div class="mini-cap"><h3 data-i18n="mini.ch.title">Charges</h3><p data-i18n="mini.ch.body">Home and Supercharger sessions with energy added and cost.</p></div>
+        <div class="mini-phone"><img data-shot="charging" src="/assets/miniapp/en-charging.webp" width="640" height="1030" loading="lazy" alt="Mini App: Charging"></div>
+        <div class="mini-cap"><h3 data-i18n="mini.ch.title">Charging</h3><p data-i18n="mini.ch.body">Charging sessions with energy added and power, by day, week or month.</p></div>
       </div>
       <div class="mini-item">
-        <div class="mini-phone">
-        <div class="mini-tabs"><span data-i18n="mini.tabNow">Now</span><span data-i18n="mini.tabDrives">Drives</span><span data-i18n="mini.tabCharges">Charges</span><span data-i18n="mini.tabTrends" class="on">Trends</span></div>
-        <div class="mini-card"><div class="mini-sub" data-i18n="mini.soh">Battery health</div>
-          <div class="mini-big" style="margin-top:6px">92.6<small>%</small></div>
-          <div class="mini-sub" data-i18n="mini.sohs">of factory capacity</div></div>
-        <div class="mini-card"><div class="mini-sub" data-i18n="mini.sohm">Monthly trend</div>
-          <svg class="mini-chart" viewBox="0 0 200 70" preserveAspectRatio="none"><polyline fill="none" stroke="#4ADE9B" stroke-width="2" points="0,10 33,14 66,16 100,22 133,26 166,30 200,34"/></svg></div>
-        </div>
-        <div class="mini-cap"><h3 data-i18n="mini.tr.title">Trends</h3><p data-i18n="mini.tr.body">Battery health over months, efficiency and charging habits at a glance.</p></div>
+        <div class="mini-phone"><img data-shot="battery" src="/assets/miniapp/en-battery.webp" width="640" height="1030" loading="lazy" alt="Mini App: Battery"></div>
+        <div class="mini-cap"><h3 data-i18n="mini.tr.title">Battery</h3><p data-i18n="mini.tr.body">Distance, consumption, charging and battery trends over 7 days, 30 days or all time.</p></div>
       </div>
     </div>
-    <p class="mini-note" data-i18n="mini.note">Illustrative screens with sample data.</p>
+    <p class="mini-note" data-i18n="mini.note">Real app screens with sample data.</p>
   </div>
 </section>
 
@@ -513,7 +486,7 @@ Battery: 78% · 320 km range</div>
       <div class="step">
         <div class="step-num">STEP 03</div>
         <div class="step-title" data-i18n="how.s3.title">Connect your Tesla</div>
-        <p class="step-body" data-i18n="how.s3.body">Tap Sign in with Tesla in the bot and approve read-only access on Tesla's own page. The bot only reads data; you can revoke access in your Tesla account at any time.</p>
+        <div class="step-body" data-i18n="how.s3.body"><ol class="step-list"><li>Tap Log in with Tesla and open the link.</li><li>The page shows a one-time code: type it into the bot, then return to the same browser.</li><li>Allow access to vehicle data and location, then pick your car.</li><li>If asked: add the Wattson key in the Tesla app, and turn on data sharing under Safety in the car.</li></ol>Wattson never asks for permission to send commands, with or without the key.</div>
         <a class="btn-link" style="font-size:14px;display:inline-block;margin-top:4px;" href="docs.html#token-faq" data-i18n="how.s3.link">Not sure how? See the connection guide</a>
       </div>
       <div class="step">
@@ -549,6 +522,7 @@ Battery: 78% · 320 km range</div>
           <li data-i18n="price.li7">Live Mini App dashboard &amp; trip reports</li>
           <li data-i18n="price.li8">Battery health</li>
         </ul>
+        <p class="price-limits" data-i18n="price.limits">Before you start: ages 16+; not for residents of the EU, EEA, UK or Switzerland; China-region Tesla accounts are not supported; some older Model S and X cannot send data.</p>
         <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" style="background:#fff; color:#000; width:100%; justify-content:center;" data-i18n="price.cta" data-cta="pricing">Get started</a>
       </div>
     </div>
@@ -577,7 +551,7 @@ Battery: 78% · 320 km range</div>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q4">Do I need to install an app to use WattsonBot?</summary>
-        <p data-i18n="faq.a4">No. Everything runs inside Telegram — open the chat with @WattsonEVBot, tap Sign in with Tesla, approve read-only access on Tesla's page, and alerts start arriving in the same chat.</p>
+        <p data-i18n="faq.a4">No. Everything runs inside Telegram — open the chat with @WattsonEVBot, tap Log in with Tesla, approve read-only access on Tesla's page, and alerts start arriving in the same chat.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q5">How much does WattsonBot cost?</summary>
@@ -589,11 +563,15 @@ Battery: 78% · 320 km range</div>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q7">How do I connect my Tesla?</summary>
-        <p data-i18n="faq.a7">Open @WattsonEVBot, tap Sign in with Tesla, sign in on Tesla's official page and approve read-only access, then pick your car in the chat. If Tesla asks you to add the WattsonBot virtual key, the bot shows the link. Details: the connection guide in the docs.</p>
+        <p data-i18n="faq.a7">Open @WattsonEVBot and tap Log in with Tesla. The login page shows a one-time code: type it into the bot, return to the same browser, approve access to vehicle data and location, then pick your car. If asked, add the Wattson virtual key in the Tesla app and turn on data sharing under Safety in the car. Wattson never asks for permission to send commands. Details: the connection guide in the docs.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q8">Do I need a third-party app to connect my Tesla?</summary>
         <p data-i18n="faq.a8">No. You sign in on Tesla's own page straight from the bot — no helper apps and no tokens to copy. Your password is never shared.</p>
+      </details>
+      <details class="faq-item" id="limits">
+        <summary data-i18n="faq.q9">Who cannot use WattsonBot?</summary>
+        <p data-i18n="faq.a9">The service is for people aged 16 and over and is not offered to residents of the European Union, the European Economic Area, the United Kingdom or Switzerland. Tesla accounts in the China region are not supported. Some older Model S and X cannot send data because of their hardware, and a car may need a software update first.</p>
       </details>
     </div>
   </div>
@@ -654,51 +632,15 @@ Battery: 78% · 320 km range</div>
       "mini.eyebrow": "Mini App",
       "mini.title": "Your car, as a live dashboard.",
       "mini.sub": "Open it from the bot with one tap. Four tabs, no extra app, no extra login.",
-      "mini.tabNow": "Now",
-      "mini.tabDrives": "Drives",
-      "mini.tabCharges": "Charges",
-      "mini.tabTrends": "Trends",
-      "mini.now.title": "Now",
-      "mini.now.body": "Speed, charge, range and temperatures update live while you drive or charge.",
-      "mini.dr.title": "Drives",
+      "mini.now.title": "Car",
+      "mini.now.body": "Charge level, real range and battery readings, live while you drive or charge.",
+      "mini.dr.title": "Trips",
       "mini.dr.body": "Every trip with distance and energy. Switch between Today, Week and Month.",
-      "mini.ch.title": "Charges",
-      "mini.ch.body": "Home and Supercharger sessions with energy added and cost.",
-      "mini.tr.title": "Trends",
-      "mini.tr.body": "Battery health over months, efficiency and charging habits at a glance.",
-      "mini.driving": "Model 3 · Driving",
-      "mini.kmh": "mph",
-      "mini.rng": "Range",
-      "mini.pwr": "Power",
-      "mini.out": "Outside",
-      "mini.rngv": "198 mi",
-      "mini.today": "Today",
-      "mini.week": "Week",
-      "mini.month": "Month",
-      "mini.d1": "Home → Office",
-      "mini.d1s": "Mon · 08:12",
-      "mini.d1r": "11.4 mi",
-      "mini.d2": "Office → Gym",
-      "mini.d2s": "Mon · 18:40",
-      "mini.d2r": "4.2 mi",
-      "mini.d3": "Weekend trip",
-      "mini.d3s": "Sat · 10:05",
-      "mini.d3r": "86 mi",
-      "mini.dtot": "Week total: 142 mi · 24.6 kWh",
-      "mini.c1": "Home",
-      "mini.c1s": "Tue · 22:10 · 11 kW",
-      "mini.c1r": "+31 kWh",
-      "mini.c2": "Supercharger",
-      "mini.c2s": "Sat · 12:40 · 142 kW",
-      "mini.c2r": "+38 kWh",
-      "mini.c3": "Home",
-      "mini.c3s": "Thu · 23:05 · 11 kW",
-      "mini.c3r": "+24 kWh",
-      "mini.ctot": "Month total: 412 kWh",
-      "mini.soh": "Battery health",
-      "mini.sohs": "of factory capacity",
-      "mini.sohm": "Monthly trend",
-      "mini.note": "Illustrative screens with sample data.",
+      "mini.ch.title": "Charging",
+      "mini.ch.body": "Charging sessions with energy added and power, by day, week or month.",
+      "mini.tr.title": "Battery",
+      "mini.tr.body": "Distance, consumption, charging and battery trends over 7 days, 30 days or all time.",
+      "mini.note": "Real app screens with sample data.",
       "new.eyebrow": "New",
       "new.title": "More than alerts.",
       "new.sub": "Mini App, battery health and reports — all inside the same chat.",
@@ -721,6 +663,10 @@ Battery: 78% · 320 km range</div>
       "hero.t1": "Sign-in on Tesla's own page",
       "hero.t2": "No password shared",
       "hero.t3": "Revoke any time",
+      "hero.limits": "Ages 16+ · not for residents of the EU, EEA, UK or Switzerland · <a href=\"#limits\">full list</a>",
+      "price.limits": "Before you start: ages 16+; not for residents of the EU, EEA, UK or Switzerland; China-region Tesla accounts are not supported; some older Model S and X cannot send data.",
+      "faq.q9": "Who cannot use WattsonBot?",
+      "faq.a9": "The service is for people aged 16 and over and is not offered to residents of the European Union, the European Economic Area, the United Kingdom or Switzerland. Tesla accounts in the China region are not supported. Some older Model S and X cannot send data because of their hardware, and a car may need a software update first.",
       "feat.eyebrow": "Features",
       "feat.title": 'Everything you need. <br/><span style="color:var(--ink-mute)">Nothing you don\'t.</span>',
       "feat.charge.title": "Know the moment current flows.",
@@ -735,7 +681,7 @@ Battery: 78% · 320 km range</div>
       "feat.tpms.body": "Instant warnings when a tire drops out of range. Stop before you're driving on a flat.",
       "feat.cfg.title": "Configurable, per-channel",
       "feat.cfg.body": "Toggle each alert type directly from Telegram commands. No app to install. No menu to dig through.",
-      "feat.sec.title": "Sign in with Tesla",
+      "feat.sec.title": "Log in with Tesla",
       "feat.sec.body": "Sign-in happens on Tesla's own page. No password shared, no commands to the car — read-only data access you can revoke in your Tesla account at any time.",
       "stmt.title": "Watch your car. <em>From anywhere.</em>",
       "stmt.sub": "No new app. No new account. The chat you already use, doing one more useful thing.",
@@ -751,7 +697,7 @@ Battery: 78% · 320 km range</div>
       "how.s2.title": "Create your account",
       "how.s2.body": "Pick your language and accept the Terms and Privacy Policy.",
       "how.s3.title": "Connect your Tesla",
-      "how.s3.body": "Tap Sign in with Tesla in the bot and approve read-only access on Tesla's own page. The bot only reads data; you can revoke access in your Tesla account at any time.",
+      "how.s3.body": "<ol class=\"step-list\"><li>Tap Log in with Tesla and open the link.</li><li>The page shows a one-time code: type it into the bot, then return to the same browser.</li><li>Allow access to vehicle data and location, then pick your car.</li><li>If asked: add the Wattson key in the Tesla app, and turn on data sharing under Safety in the car.</li></ol>Wattson never asks for permission to send commands, with or without the key.",
       "how.s4.title": "Free trial, then $5/month",
       "how.s4.body": "The 7-day trial starts when the car sends its first data. After that each month is a separate payment in Telegram (Stars or crypto) — no auto-renewal.",
       "how.s3.link": "Not sure how? See the connection guide",
@@ -788,13 +734,13 @@ Battery: 78% · 320 km range</div>
       "faq.q3": "What alerts does WattsonBot send?",
       "faq.a3": "Real-time notifications for charging start/stop/target reached, low-battery and range warnings, tire pressure (TPMS) alerts, drive start/end summaries with location and energy used, and warnings the car itself shows on its screen. Beyond alerts: a live Mini App dashboard, battery health tracking, a /calc charge-time calculator.",
       "faq.q4": "Do I need to install an app to use WattsonBot?",
-      "faq.a4": "No. Everything runs inside Telegram — open the chat with @WattsonEVBot, tap Sign in with Tesla, approve read-only access on Tesla's page, and alerts start arriving in the same chat.",
+      "faq.a4": "No. Everything runs inside Telegram — open the chat with @WattsonEVBot, tap Log in with Tesla, approve read-only access on Tesla's page, and alerts start arriving in the same chat.",
       "faq.q5": "How much does WattsonBot cost?",
       "faq.a5": "WattsonBot is $5/month, covering one Tesla with unlimited alerts, stats, and history on demand. Start with a 7-day free trial — no card needed. There is no auto-renewal: each month is a separate payment in Telegram (Stars or crypto), and /billing shows your status.",
       "faq.q6": "Is my Tesla password stored by WattsonBot?",
       "faq.a6": "No. WattsonBot never sees or stores your Tesla password — You sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else.",
       "faq.q7": "How do I connect my Tesla?",
-      "faq.a7": "Open @WattsonEVBot, tap Sign in with Tesla, sign in on Tesla's official page and approve read-only access, then pick your car in the chat. If Tesla asks you to add the WattsonBot virtual key, the bot shows the link. Details: the connection guide in the docs.",
+      "faq.a7": "Open @WattsonEVBot and tap Log in with Tesla. The login page shows a one-time code: type it into the bot, return to the same browser, approve access to vehicle data and location, then pick your car. If asked, add the Wattson virtual key in the Tesla app and turn on data sharing under Safety in the car. Wattson never asks for permission to send commands. Details: the connection guide in the docs.",
       "faq.q8": "Do I need a third-party app to connect my Tesla?",
       "faq.a8": "No. You sign in on Tesla's own page straight from the bot — no helper apps and no tokens to copy. Your password is never shared.",
       "cta.btn": "Start in Telegram",
@@ -817,51 +763,15 @@ Battery: 78% · 320 km range</div>
       "mini.eyebrow": "Mini App",
       "mini.title": "Ваша машина — как живой дашборд.",
       "mini.sub": "Откройте из бота одним касанием. Четыре вкладки, без отдельного приложения и без нового входа.",
-      "mini.tabNow": "Сейчас",
-      "mini.tabDrives": "Поездки",
-      "mini.tabCharges": "Зарядки",
-      "mini.tabTrends": "Тренды",
-      "mini.now.title": "Сейчас",
-      "mini.now.body": "Скорость, заряд, запас хода и температуры обновляются в реальном времени в поездке и на зарядке.",
+      "mini.now.title": "Авто",
+      "mini.now.body": "Заряд, реальный запас хода и показания батареи — в реальном времени в поездке и на зарядке.",
       "mini.dr.title": "Поездки",
       "mini.dr.body": "Все поездки с расстоянием и расходом. Переключайтесь: сегодня, неделя, месяц.",
-      "mini.ch.title": "Зарядки",
-      "mini.ch.body": "Домашние зарядки и Supercharger: сколько добавлено и во сколько обошлось.",
-      "mini.tr.title": "Тренды",
-      "mini.tr.body": "Здоровье батареи по месяцам, эффективность и привычки зарядки с одного взгляда.",
-      "mini.driving": "Model 3 · В пути",
-      "mini.kmh": "км/ч",
-      "mini.rng": "Запас",
-      "mini.pwr": "Мощность",
-      "mini.out": "Снаружи",
-      "mini.rngv": "318 км",
-      "mini.today": "Сегодня",
-      "mini.week": "Неделя",
-      "mini.month": "Месяц",
-      "mini.d1": "Дом → Офис",
-      "mini.d1s": "Пн · 08:12",
-      "mini.d1r": "18,4 км",
-      "mini.d2": "Офис → Зал",
-      "mini.d2s": "Пн · 18:40",
-      "mini.d2r": "6,8 км",
-      "mini.d3": "Поездка на выходные",
-      "mini.d3s": "Сб · 10:05",
-      "mini.d3r": "138 км",
-      "mini.dtot": "За неделю: 228 км · 39,4 кВт·ч",
-      "mini.c1": "Дом",
-      "mini.c1s": "Вт · 22:10 · 11 кВт",
-      "mini.c1r": "+31 кВт·ч",
-      "mini.c2": "Supercharger",
-      "mini.c2s": "Сб · 12:40 · 142 кВт",
-      "mini.c2r": "+38 кВт·ч",
-      "mini.c3": "Дом",
-      "mini.c3s": "Чт · 23:05 · 11 кВт",
-      "mini.c3r": "+24 кВт·ч",
-      "mini.ctot": "За месяц: 412 кВт·ч",
-      "mini.soh": "Здоровье батареи",
-      "mini.sohs": "от заводской ёмкости",
-      "mini.sohm": "Динамика по месяцам",
-      "mini.note": "Иллюстрации с примерами данных.",
+      "mini.ch.title": "Зарядка",
+      "mini.ch.body": "Зарядки: сколько добавлено и на какой мощности — за день, неделю или месяц.",
+      "mini.tr.title": "Батарея",
+      "mini.tr.body": "Пробег, расход, зарядки и тренды батареи за 7 дней, 30 дней или всё время.",
+      "mini.note": "Настоящие экраны приложения с примерами данных.",
       "new.eyebrow": "Новое",
       "new.title": "Больше, чем уведомления.",
       "new.sub": "Mini App, здоровье батареи и отчёты — всё в том же чате.",
@@ -884,6 +794,10 @@ Battery: 78% · 320 km range</div>
       "hero.t1": "Вход на странице Tesla",
       "hero.t2": "Пароль не передаётся",
       "hero.t3": "Отзыв доступа в любой момент",
+      "hero.limits": "16+ · не для жителей ЕС, ЕЭЗ, Великобритании и Швейцарии · <a href=\"#limits\">все ограничения</a>",
+      "price.limits": "Перед началом: 16+; не для жителей ЕС, ЕЭЗ, Великобритании и Швейцарии; аккаунты Tesla китайского региона не поддерживаются; часть старых Model S и X не может передавать данные.",
+      "faq.q9": "Кому WattsonBot не подойдёт?",
+      "faq.a9": "Сервис с 16 лет и не предназначен для жителей Европейского союза, Европейской экономической зоны, Великобритании и Швейцарии. Аккаунты Tesla китайского региона не поддерживаются. Часть старых Model S и X не может передавать данные из-за железа, а некоторым машинам сначала нужно обновление ПО.",
       "feat.eyebrow": "Возможности",
       "feat.title": 'Всё необходимое. <br/><span style="color:var(--ink-mute)">И ничего лишнего.</span>',
       "feat.charge.title": "Знайте момент, когда пошёл ток.",
@@ -914,7 +828,7 @@ Battery: 78% · 320 km range</div>
       "how.s2.title": "Создайте аккаунт",
       "how.s2.body": "Выберите язык и примите Условия и Политику конфиденциальности.",
       "how.s3.title": "Подключите Tesla",
-      "how.s3.body": "Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на официальной странице Tesla. Бот только читает данные; доступ можно отозвать в аккаунте Tesla в любой момент.",
+      "how.s3.body": "<ol class=\"step-list\"><li>Нажмите «Войти через Tesla» и откройте ссылку.</li><li>Страница покажет одноразовый код: введите его в боте и вернитесь в тот же браузер.</li><li>Разрешите доступ к данным и местоположению машины, затем выберите её.</li><li>Если бот попросит: добавьте ключ Wattson в приложении Tesla и включите в машине, в разделе «Безопасность», передачу данных.</li></ol>Разрешения на управление машиной Wattson не просит — ни с ключом, ни без него.",
       "how.s4.title": "Бесплатный пробный период, затем $5/месяц",
       "how.s4.body": "7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.",
       "how.s3.link": "Не знаете как? Смотрите инструкцию (2 минуты)",
@@ -957,7 +871,7 @@ Battery: 78% · 320 km range</div>
       "faq.q6": "Хранит ли WattsonBot мой пароль от Tesla?",
       "faq.a6": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — Вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля.",
       "faq.q7": "Как подключить Tesla?",
-      "faq.a7": "Откройте @WattsonEVBot, нажмите «Войти через Tesla», войдите на официальной странице Tesla и подтвердите доступ на чтение, затем выберите машину в чате. Если Tesla попросит добавить виртуальный ключ WattsonBot, бот пришлёт ссылку. Подробнее — инструкция по подключению в документации.",
+      "faq.a7": "Откройте @WattsonEVBot и нажмите «Войти через Tesla». Страница входа покажет одноразовый код: введите его в боте, вернитесь в тот же браузер, разрешите доступ к данным и местоположению машины и выберите её. Если бот попросит, добавьте виртуальный ключ Wattson в приложении Tesla и включите в машине, в разделе «Безопасность», передачу данных. Разрешения на управление машиной Wattson не просит. Подробнее — инструкция по подключению в документации.",
       "faq.q8": "Нужно ли стороннее приложение для подключения Tesla?",
       "faq.a8": "Нет. Вы входите на официальной странице Tesla прямо из бота — никаких утилит и токенов копировать не нужно. Пароль никому не передаётся.",
       "cta.btn": "Открыть в Telegram",
@@ -983,6 +897,7 @@ Battery: 78% · 320 km range</div>
       const key = el.getAttribute('data-i18n');
       if (I18N[lang] && I18N[lang][key]) el.innerHTML = I18N[lang][key];
     });
+    document.querySelectorAll('img[data-shot]').forEach(img => { img.src = '/assets/miniapp/' + lang + '-' + img.dataset.shot + '.webp'; });
     document.getElementById('lang-en').classList.toggle('on', lang === 'en');
     document.getElementById('lang-ru').classList.toggle('on', lang === 'ru');
     document.documentElement.lang = lang;
@@ -1039,6 +954,10 @@ Battery: 78% · 320 km range</div>
     new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; sync(); }).observe(heroCta);
     if (endCta) new IntersectionObserver(function (e) { endIn = e[0].isIntersecting; sync(); }).observe(endCta);
   })();
+</script>
+<script>
+  // the limits answer sits in a closed <details>: open it when linked to
+  document.addEventListener('click', e => { if (e.target.closest('a[href="#limits"]')) document.getElementById('limits').open = true; });
 </script>
 </body>
 </html>

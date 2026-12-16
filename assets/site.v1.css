@@ -851,28 +851,8 @@
   /* Mini App showcase */
   .mini-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:28px; margin-top:56px; }
   .mini-item { display:flex; flex-direction:column; align-items:center; text-align:center; }
-  .mini-phone { width:100%; max-width:250px; height:395px; background:#0f1412; border:6px solid #26282b; border-radius:34px; padding:12px 11px; color:#ECEEF1; display:flex; flex-direction:column; gap:9px; box-shadow:0 24px 50px rgba(0,0,0,.18); overflow:hidden; text-align:left; font-size:11px; }
-  .mini-tabs { display:flex; gap:2px; background:#1a201d; border-radius:9px; padding:2px; }
-  .mini-tabs span { flex:1; text-align:center; padding:5px 0; border-radius:7px; color:#8a918c; font-size:10px; font-weight:600; }
-  .mini-tabs span.on { background:#2b3a33; color:#fff; }
-  .mini-seg { display:flex; gap:2px; align-self:flex-start; background:#1a201d; border-radius:8px; padding:2px; }
-  .mini-seg span { padding:3px 9px; border-radius:6px; color:#8a918c; font-size:10px; }
-  .mini-seg span.on { background:#5CC8FF; color:#06222e; font-weight:700; }
-  .mini-big { font-size:38px; font-weight:700; letter-spacing:-.02em; line-height:1; }
-  .mini-big small { font-size:13px; font-weight:500; color:#8a918c; margin-left:3px; }
-  .mini-sub { color:#8a918c; font-size:10.5px; }
-  .mini-bar { height:6px; border-radius:4px; background:#1f2723; overflow:hidden; }
-  .mini-bar i { display:block; height:100%; background:#4ADE9B; border-radius:4px; }
-  .mini-tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
-  .mini-tile { background:#161c19; border-radius:10px; padding:8px 6px; }
-  .mini-tile b { display:block; font-size:14px; }
-  .mini-tile em { font-style:normal; color:#8a918c; font-size:9px; }
-  .mini-row { background:#161c19; border-radius:10px; padding:8px 9px; display:flex; justify-content:space-between; gap:6px; align-items:center; }
-  .mini-row b { display:block; font-size:11.5px; }
-  .mini-row em { font-style:normal; color:#8a918c; font-size:9.5px; }
-  .mini-row .r { text-align:right; font-weight:700; font-size:11.5px; }
-  .mini-card { background:#161c19; border-radius:12px; padding:10px; }
-  .mini-chart { width:100%; height:70px; display:block; }
+  .mini-phone { width:100%; max-width:250px; aspect-ratio:250/395; background:#0a0f1e; border:6px solid #26282b; border-radius:34px; box-shadow:0 24px 50px rgba(0,0,0,.18); overflow:hidden; }
+  .mini-phone img { display:block; width:100%; height:100%; object-fit:cover; object-position:top; }
   .mini-note { text-align:center; color:var(--ink-faint); font-size:12px; margin-top:34px; }
   .mini-cap h3 { font-size:17px; margin:20px 0 6px; letter-spacing:-.01em; }
   .mini-cap p { color:var(--ink-mute); font-size:14px; line-height:1.5; max-width:250px; }
@@ -905,6 +885,11 @@
   }
 
   /* ───────── HERO TRUST ROW + MOBILE STICKY CTA ───────── */
+  .limits-note { margin: 10px auto 0; max-width: 560px; font-size: 12px; line-height: 1.5; color: var(--ink-faint); text-align: center; }
+  .limits-note a { color: inherit; text-decoration: underline; }
+  .price-limits { margin: 0 0 18px; font-size: 13px; line-height: 1.5; color: #a1a1a6; }
+  .step-list { margin: 0 0 10px; padding-left: 18px; }
+  .step-list li + li { margin-top: 6px; }
   .hero-trust {
     list-style: none;
     margin: 14px auto 0;
