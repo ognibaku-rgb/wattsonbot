@@ -830,7 +830,7 @@
     footer { padding: 50px 18px 24px; }
     .foot-bottom { flex-direction: column; gap: 6px; }
     .art-chart { height: 180px; }
-    .art-battery { width: 180px; height: 80px; }
+    .art-battery { width: 180px; height: 80px; margin-bottom: 20px; }
   }
   @media (max-width: 420px) {
     h1.display { font-size: 38px; letter-spacing: -0.03em; }
