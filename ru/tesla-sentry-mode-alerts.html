@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f8fa">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -94,7 +95,7 @@
       "name": "Сколько это стоит?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "$5/мес за план Solo, есть бесплатный триал — включает уведомления Sentry Mode плюс все остальные типы уведомлений и 16 команд в чате."
+        "text": "$5/мес за план Solo, есть бесплатный триал — включает уведомления Sentry Mode плюс все остальные типы уведомлений и 20 команд в чате."
       }
     }
   ]
@@ -172,7 +173,7 @@
     display: inline-flex; align-items: center; gap: 6px;
     font: inherit; font-size: 17px; font-weight: 400;
     letter-spacing: -0.01em; cursor: pointer; border: none;
-    text-decoration: none; transition: all .18s ease;
+    text-decoration: none; transition: background-color .18s ease, color .18s ease;
   }
   .btn-primary {
     background: var(--accent); color: white;
@@ -256,7 +257,7 @@
     padding: 18px 0; border-bottom: 1px solid var(--line);
   }
   .alert-icon { font-size: 20px; flex-shrink: 0; }
-  .alert-card h4 { font-size: 15px; font-weight: 600; margin: 0 0 4px; color: var(--ink); }
+  .alert-card h3 { font-size: 15px; font-weight: 600; margin: 0 0 4px; color: var(--ink); }
   .alert-card p { font-size: 13px; color: var(--ink-mute); margin: 0; line-height: 1.45; }
 
   code {
@@ -282,7 +283,7 @@
     font-size: 13px; font-weight: 700;
     margin-top: 2px;
   }
-  .step-body h4 {
+  .step-body h3 {
     font-size: 16px; font-weight: 600; letter-spacing: -0.01em;
     margin: 0 0 5px; color: var(--ink);
   }
@@ -309,7 +310,7 @@
     border-bottom: 1px solid var(--line);
   }
   .faq-item:last-child { border-bottom: none; }
-  .faq-item h4 {
+  .faq-item h3 {
     font-size: 17px; font-weight: 600; letter-spacing: -0.015em;
     margin: 0 0 8px; color: var(--ink); line-height: 1.3;
   }
@@ -346,7 +347,7 @@
     gap: 40px; padding-bottom: 40px;
     border-bottom: 1px solid rgba(0,0,0,.08);
   }
-  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top h3, .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
   .foot-top a {
     display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0;
   }
@@ -372,29 +373,31 @@
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css">
+<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
 
 </head>
 <body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
 
 <!-- NAV -->
-<nav class="nav">
+<nav class="nav" aria-label="Основная навигация">
   <div class="nav-inner">
     <a href="/ru/" class="nav-brand">
-      <div class="nav-logo"><img src="../logo.jpg" alt="WattsonBot" /></div>
-      WattsonBot
+      <div class="nav-logo"><img src="../logo.jpg" width="28" height="28" alt="WattsonBot" /></div>
+      <span translate="no">WattsonBot</span>
     </a>
     <div class="nav-right">
       <a href="/ru/" class="nav-home">← На главную</a>
-      <div class="lang">
-        <button id="lang-en">EN</button>
-        <span>·</span>
-        <button class="on" id="lang-ru">RU</button>
+      <div class="lang" aria-label="Язык">
+        <a id="lang-en" href="../tesla-sentry-mode-alerts.html" hreflang="en">EN</a>
+        <span aria-hidden="true">·</span>
+        <a class="on" id="lang-ru" href="tesla-sentry-mode-alerts.html" hreflang="ru" aria-current="page">RU</a>
       </div>
     </div>
   </div>
 </nav>
 
+<main id="main">
 <!-- HERO -->
 <div class="page-hero">
   <div class="eyebrow">Уведомления Sentry Mode</div>
@@ -415,9 +418,9 @@
     <h2>Паркуетесь, включаете Sentry — и надеетесь.</h2>
     <p>Sentry Mode — одна из лучших функций безопасности Tesla, но подтвердить, что он реально активен, значит открыть приложение и проверить переключатель — каждый раз, когда паркуетесь там, где это важно. Маленькая привычка, которую легко пропустить в спешке и легко забыть перепроверить.</p>
     <ul class="chores">
-      <li><span class="tick">🅿️</span><span><strong>Припарковались в незнакомом месте.</strong> Хочется подтверждения, что Sentry реально включился — а не просто что вы нажали переключатель.</span></li>
-      <li><span class="tick">🔄</span><span><strong>Sentry неожиданно отключился.</strong> Низкий заряд, изменение настройки или обновление ПО может выключить его незаметно для вас.</span></li>
-      <li><span class="tick">📱</span><span><strong>Проверка означает открыть приложение.</strong> Ещё одно приложение, ещё один запрос входа, ещё одна вещь, которую нужно вспомнить по дороге.</span></li>
+      <li><span class="tick" aria-hidden="true">🅿️</span><span><strong>Припарковались в незнакомом месте.</strong> Хочется подтверждения, что Sentry реально включился — а не просто что вы нажали переключатель.</span></li>
+      <li><span class="tick" aria-hidden="true">🔄</span><span><strong>Sentry неожиданно отключился.</strong> Низкий заряд, изменение настройки или обновление ПО может выключить его незаметно для вас.</span></li>
+      <li><span class="tick" aria-hidden="true">📱</span><span><strong>Проверка означает открыть приложение.</strong> Ещё одно приложение, ещё один запрос входа, ещё одна вещь, которую нужно вспомнить по дороге.</span></li>
     </ul>
     <p style="margin-top:28px;">WattsonBot убирает часть с «надеждой» — вы получаете сообщение в момент реального изменения статуса, в том же чате, где вы уже есть.</p>
   </div>
@@ -429,58 +432,58 @@
     <p>Уведомления Sentry Mode — один из девяти автоматических типов уведомлений в каждом плане, приходят в Telegram, настройка не нужна кроме переключателя в /alerts.</p>
     <div class="alert-grid">
       <div class="alert-card">
-        <div class="alert-icon">🛡️</div>
+        <div class="alert-icon" aria-hidden="true">🛡️</div>
         <div>
-          <h4>Переключение Sentry Mode</h4>
+          <h3>Переключение Sentry Mode</h3>
           <p>Приходит при включении или выключении Sentry Mode.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🔓</div>
+        <div class="alert-icon" aria-hidden="true">🔓</div>
         <div>
-          <h4>Машина осталась незапертой</h4>
+          <h3>Машина осталась незапертой</h3>
           <p>Приходит, когда машина припаркована и не заперта.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">⚡</div>
+        <div class="alert-icon" aria-hidden="true">⚡</div>
         <div>
-          <h4>Зарядка началась</h4>
+          <h3>Зарядка началась</h3>
           <p>Приходит после подключения и начала зарядки.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">⚠️</div>
+        <div class="alert-icon" aria-hidden="true">⚠️</div>
         <div>
-          <h4>Зарядка прервана</h4>
+          <h3>Зарядка прервана</h3>
           <p>Приходит, когда зарядка останавливается до заданного лимита.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🔋</div>
+        <div class="alert-icon" aria-hidden="true">🔋</div>
         <div>
-          <h4>Низкий заряд</h4>
+          <h3>Низкий заряд</h3>
           <p>Приходит, когда батарея падает ниже заданного порога.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🛞</div>
+        <div class="alert-icon" aria-hidden="true">🛞</div>
         <div>
-          <h4>Низкое давление в шине</h4>
+          <h3>Низкое давление в шине</h3>
           <p>Уведомление по каждой шине при падении ниже порога.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🚗</div>
+        <div class="alert-icon" aria-hidden="true">🚗</div>
         <div>
-          <h4>Начало / конец поездки</h4>
+          <h3>Начало / конец поездки</h3>
           <p>Итог поездки: расстояние, эффективность, стоимость.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">📅</div>
+        <div class="alert-icon" aria-hidden="true">📅</div>
         <div>
-          <h4>Месячный отчёт</h4>
+          <h3>Месячный отчёт</h3>
           <p>км, кВт·ч, сессии зарядки и общая стоимость по тарифу.</p>
         </div>
       </div>
@@ -505,28 +508,28 @@
       <div class="step-card">
         <div class="step-num">1</div>
         <div class="step-body">
-          <h4>Откройте бота</h4>
+          <h3>Откройте бота</h3>
           <p>Откройте <a href="https://t.me/WattsonEVBot?start=seo_sentry_alerts_ru" data-cta="how_step">t.me/WattsonEVBot</a> и нажмите <strong>Start</strong>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Привяжите Tesla</h4>
+          <h3>Привяжите Tesla</h3>
           <p>Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на странице Tesla — бот только читает данные, пароль не покидает Tesla. <a href="docs.html#token-faq">Инструкция по подключению</a>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Бесплатный триал, затем $5/мес</h4>
+          <h3>Бесплатный триал, затем $5/мес</h3>
           <p>7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">4</div>
         <div class="step-body">
-          <h4>Уведомления начинают приходить</h4>
+          <h3>Уведомления начинают приходить</h3>
           <p>Sentry Mode, зарядка, батарея, давление в шинах, итоги поездок — всё автоматически. Любое из них можно отключить через /alerts.</p>
         </div>
       </div>
@@ -539,28 +542,28 @@
     <h2>Честные вопросы.</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <h4>Уведомляет ли он о включении Sentry Mode?</h4>
+        <h3>Уведомляет ли он о включении Sentry Mode?</h3>
         <p>Да — сообщение в Telegram приходит при каждом включении или выключении Sentry Mode, чтобы вы могли подтвердить активацию без открытия приложения.</p>
       </div>
       <div class="faq-item">
-        <h4>Может ли он включить или выключить Sentry Mode за меня?</h4>
+        <h3>Может ли он включить или выключить Sentry Mode за меня?</h3>
         <p>Нет. WattsonBot только читает данные: может наблюдать и сообщать о статусе, но не отправлять команды.</p>
       </div>
       <div class="faq-item">
-        <h4>Пересылает ли он записи с камер Sentry?</h4>
+        <h3>Пересылает ли он записи с камер Sentry?</h3>
         <p>Нет. Он уведомляет только о статусе включения/выключения. Записи остаются на USB-накопителе машины и в приложении Tesla.</p>
       </div>
       <div class="faq-item">
-        <h4>Какие ещё уведомления идут вместе с этим?</h4>
+        <h3>Какие ещё уведомления идут вместе с этим?</h3>
         <p>Зарядка, низкий заряд батареи, давление в шинах, незапертая машина и итоги поездок со стоимостью — всё в рамках одного плана за $5/мес.</p>
       </div>
       <div class="faq-item">
-        <h4>Передаётся ли пароль от Tesla боту?</h4>
+        <h3>Передаётся ли пароль от Tesla боту?</h3>
         <p>Нет. Вход происходит на официальной странице Tesla; WattsonBot получает только отзываемый доступ на чтение данных.</p>
       </div>
       <div class="faq-item">
-        <h4>Сколько это стоит?</h4>
-        <p>$5/мес за план Solo — одна машина, все 9 типов уведомлений, 16 команд, статистика и история. Есть бесплатный триал.</p>
+        <h3>Сколько это стоит?</h3>
+        <p>$5/мес за план Solo — одна машина, все 9 типов уведомлений, 20 команд, статистика и история. Есть бесплатный триал.</p>
       </div>
     </div>
   </div>
@@ -576,16 +579,18 @@
   </div>
 </div>
 
+</main>
+
 <!-- FOOTER -->
 <footer>
   <div class="foot-inner">
     <div class="foot-top">
       <div>
-        <h4>WattsonBot</h4>
+        <h3>WattsonBot</h3>
         <p>Мониторинг Tesla через Telegram. Независимый проект. Не аффилирован с Tesla, Inc.</p>
       </div>
       <div>
-        <h4>Продукт</h4>
+        <h3>Продукт</h3>
         <div>
           <a href="/ru/#features">Возможности</a>
           <a href="/ru/#pricing">Тарифы</a>
@@ -597,7 +602,7 @@
         </div>
       </div>
       <div>
-        <h4>Документы</h4>
+        <h3>Документы</h3>
         <div>
           <a href="terms.html">Условия использования</a>
           <a href="privacy.html">Политика конфиденциальности</a>
@@ -605,7 +610,7 @@
         </div>
       </div>
       <div>
-        <h4>Контакты</h4>
+        <h3>Контакты</h3>
         <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
         <a href="https://t.me/WattsonEVBot">@WattsonEVBot</a>
       </div>
@@ -616,11 +621,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-  document.getElementById('lang-en').addEventListener('click', () => { location.href = '../tesla-sentry-mode-alerts.html'; });
-
-</script>
 
 </body>
 </html>

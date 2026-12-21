@@ -71,14 +71,14 @@ def render(body):
 def chrome(lang):
     page = (ROOT / 'scripts' / f'legal-template.{lang}.html').read_text(encoding='utf-8')
     head_end = page.index('<div class="doc-body">')
-    foot_start = page.index('<footer>')
+    foot_start = page.index('</main>') if '</main>' in page else page.index('<footer>')
     head, foot = page[:head_end], page[foot_start:]
     head = head.replace('</style>', EXTRA_CSS + '</style>', 1)
     base = '/' if lang == 'en' else '/ru/'
     # Pages live one directory deeper: make relative links and images absolute.
     fix = lambda s: re.sub(r'(href|src)="(?!https?:|mailto:|/|#)([^"]+)"', lambda m: f'{m.group(1)}="{base}{m.group(2)}"', s)
     head, foot = fix(head), fix(foot)
-    head = head.replace('src="/ru/logo.jpg"', 'src="/logo.jpg"')
+    head = head.replace('src="/ru/logo.jpg"', 'src="/logo.jpg"').replace('src="/ru/../logo.jpg"', 'src="/logo.jpg"')
     foot = re.sub(r'<script>.*?</script>\n?', '', foot, flags=re.S)
     return head, foot
 
@@ -113,12 +113,10 @@ def build(src, version, date, lang, doc):
     head = re.sub(r'<div class="updated">.*?</div>', f'<div class="updated">{html.escape(effective)}</div>', head)
     head = re.sub(r'<div class="eyebrow">.*?</div>', f'<div class="eyebrow">{meta["eyebrow"]}</div>', head)
 
-    other = 'ru' if lang == 'en' else 'en'
-    target = ru_url if lang == 'en' else en_url
-    script = (f"<script>\n  document.getElementById('lang-{other}').addEventListener('click', () => "
-              f"{{ location.href = '{target.replace(SITE, '')}'; }});\n</script>\n")
+    head = re.sub(r'(<a[^>]*id="lang-en"[^>]*href=")[^"]*', lambda m: m.group(1) + en_url.replace(SITE, ''), head)
+    head = re.sub(r'(<a[^>]*id="lang-ru"[^>]*href=")[^"]*', lambda m: m.group(1) + ru_url.replace(SITE, ''), head)
     page = (head + '<div class="doc-body">\n\n  <div class="doc-lang">\n' + body_html +
-            '\n  </div>\n\n</div>\n\n' + foot.replace('</body>', script + '</body>', 1))
+            '\n  </div>\n\n</div>\n\n' + foot)
     out = ROOT / rel
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding='utf-8')

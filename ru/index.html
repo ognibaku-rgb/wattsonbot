@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f8fa">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -125,7 +126,7 @@
       "name": "Хранит ли WattsonBot мой пароль от Tesla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — Вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля."
+        "text": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля."
       }
     },
     {
@@ -150,20 +151,21 @@
 </script>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css">
-<link rel="stylesheet" href="/assets/site.v1.css?v=3">
+<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
+<link rel="stylesheet" href="/assets/site.v1.css?v=4">
 
 </head>
 <body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
 
 <!-- NAV -->
-<nav class="nav">
+<nav class="nav" aria-label="Основная навигация">
   <div class="nav-inner">
     <a href="/ru/" class="nav-brand">
-      <div class="nav-logo" aria-label="WattsonBot">
-        <img src="../logo.jpg" alt="WattsonBot" />
+      <div class="nav-logo">
+        <img src="../logo.jpg" width="28" height="28" alt="WattsonBot" />
       </div>
-      WattsonBot
+      <span translate="no">WattsonBot</span>
     </a>
     <div class="nav-links">
       <a href="#features" data-i18n="nav.features">Возможности</a>
@@ -173,16 +175,17 @@
       <a href="../ru/docs.html" data-i18n="nav.docs">Документация</a>
     </div>
     <div class="nav-right">
-      <div class="lang">
-        <button id="lang-en">EN</button>
-        <span>·</span>
-        <button class="on" id="lang-ru">RU</button>
+      <div class="lang" aria-label="Язык">
+        <a id="lang-en" href="../?lang=en" hreflang="en">EN</a>
+        <span aria-hidden="true">·</span>
+        <a class="on" id="lang-ru" href="/ru/" hreflang="ru" aria-current="page">RU</a>
       </div>
       <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-link" style="font-size:13px;" data-i18n="nav.cta" data-cta="nav">Открыть в Telegram</a>
     </div>
   </div>
 </nav>
 
+<main id="main">
 <!-- HERO -->
 <header class="hero" data-screen-label="01 Hero">
   <div class="eyebrow" data-i18n="hero.eyebrow">WattsonBot · для владельцев Tesla</div>
@@ -224,7 +227,7 @@
 
       <div class="phone-card">
         <div class="phone-head">
-          <div class="phone-avatar">⚡</div>
+          <div class="phone-avatar" aria-hidden="true">⚡</div>
           <div>
             <div class="phone-name">WattsonBot</div>
             <div class="phone-sub">Пример уведомлений</div>
@@ -261,7 +264,7 @@
         </div>
         <div class="tile-art">
           <div class="art-bolt">
-            <svg viewBox="0 0 24 24" fill="none">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M13 2L4.5 14h6L9 22l9.5-12h-6L13 2z" fill="#38bdf8"/>
             </svg>
           </div>
@@ -291,7 +294,7 @@
         </div>
         <div class="tile-art">
           <div class="art-chart">
-            <svg viewBox="0 0 400 240" preserveAspectRatio="none">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
               <defs>
                 <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0%" stop-color="#0284c7" stop-opacity="0.3"/>
@@ -313,12 +316,12 @@
           <p class="tile-body" style="color:#a1a1a6;" data-i18n="feat.drive.body">Старт и финиш с локацией, расстоянием и расходом энергии — тихий журнал ваших маршрутов.</p>
         </div>
         <div class="tile-art">
-          <svg viewBox="0 0 600 200" style="width:100%; height: 180px;">
+          <svg viewBox="0 0 600 200" style="width:100%; height: 180px;" aria-hidden="true">
             <path d="M40,160 Q200,40 300,100 T560,80" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
             <circle cx="40" cy="160" r="6" fill="#38bdf8"/>
             <circle cx="560" cy="80" r="6" fill="#38bdf8"/>
-            <text x="56" y="180" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">HOME</text>
-            <text x="500" y="68" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">SUPERCHARGER</text>
+            <text x="56" y="180" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">ДОМ</text>
+            <text x="500" y="68" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">ЗАРЯДКА</text>
           </svg>
         </div>
       </div>
@@ -495,7 +498,7 @@
     <div class="price-grid">
       <div class="price featured">
         <div class="price-name">WattsonBot</div>
-        <div class="price-amt"><sup>$</sup>5<span style="color:#a1a1a6;"> / month</span></div>
+        <div class="price-amt"><sup>$</sup>5<span style="color:#a1a1a6;"> / месяц</span></div>
         <p class="price-desc" data-i18n="price.solo.desc">Одна Tesla под полным контролем. Всё, что когда-либо понадобится.</p>
         <ul class="price-list">
           <li data-i18n="price.li1">Уведомления о зарядке в реальном времени</li>
@@ -508,7 +511,7 @@
           <li data-i18n="price.li8">Здоровье батареи</li>
         </ul>
         <p class="price-limits" data-i18n="price.limits">Перед началом: 16+; не для жителей ЕС, ЕЭЗ, Великобритании и Швейцарии; аккаунты Tesla китайского региона не поддерживаются; часть старых Model S и X не может передавать данные.</p>
-        <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-primary" style="background:#fff; color:#000; width:100%; justify-content:center;" data-i18n="price.cta" data-cta="pricing">Начать</a>
+        <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-light" data-i18n="price.cta" data-cta="pricing">Начать бесплатно</a>
       </div>
     </div>
   </div>
@@ -544,7 +547,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q6">Хранит ли WattsonBot мой пароль от Tesla?</summary>
-        <p data-i18n="faq.a6">Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — Вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля.</p>
+        <p data-i18n="faq.a6">Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q7">Как подключить Tesla?</summary>
@@ -570,17 +573,18 @@
     <a href="../ru/docs.html" class="btn btn-link" data-i18n="cta.docs">Читать документацию</a>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer>
   <div class="foot-inner">
     <div class="foot-top">
       <div>
-        <h4>WattsonBot</h4>
+        <h3 translate="no">WattsonBot</h3>
         <p data-i18n="foot.about">Мониторинг Tesla через Telegram. Независимый проект, создан владельцем. Не аффилирован с Tesla, Inc.</p>
       </div>
       <div>
-        <h4 data-i18n="foot.product">Продукт</h4>
+        <h3 data-i18n="foot.product">Продукт</h3>
         <a href="#features" data-i18n="foot.features">Возможности</a>
         <a href="#pricing" data-i18n="foot.pricing">Тарифы</a>
         <a href="#faq" data-i18n="foot.faq">Вопросы</a>
@@ -592,19 +596,20 @@
         <a href="tesla-sentry-mode-alerts.html">Уведомления Sentry Mode</a>
       </div>
       <div>
-        <h4 data-i18n="foot.legal">Юридическая информация</h4>
+        <h3 data-i18n="foot.legal">Юридическая информация</h3>
         <a href="../ru/terms.html" data-i18n="foot.terms">Условия использования</a>
         <a href="../ru/privacy.html" data-i18n="foot.privacy">Политика конфиденциальности</a>
         <a href="../ru/refund.html" data-i18n="foot.refund">Политика возврата</a>
       </div>
       <div>
-        <h4 data-i18n="foot.contact">Контакты</h4>
+        <h3 data-i18n="foot.contact">Контакты</h3>
         <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
-        <a href="https://t.me/WattsonEVBot?start=lp_home_ru" data-cta="footer">@WattsonEVBot</a>
+        <a href="https://t.me/WattsonEVBot?start=lp_home_ru" data-cta="footer" translate="no">@WattsonEVBot</a>
       </div>
     </div>
     <div class="foot-bottom">
       <div data-i18n="foot.copy">© 2026 WattsonBot. Все права защищены.</div>
+      <div class="foot-lang" aria-label="Язык"><a href="../?lang=en" hreflang="en">English</a><span aria-hidden="true">·</span><a class="on" href="/ru/" hreflang="ru" aria-current="page">Русский</a></div>
       <div data-i18n="foot.tagline">Для владельцев Tesla, от владельца Tesla.</div>
     </div>
   </div>
@@ -616,7 +621,7 @@
     en: {
       "mini.eyebrow": "Mini App",
       "mini.title": "Your car, as a live dashboard.",
-      "mini.sub": "Open it from the bot with one tap. Four tabs, no extra app, no extra login.",
+      "mini.sub": "Open it from the bot with one tap. 4 tabs, no extra app, no extra login.",
       "mini.now.title": "Car",
       "mini.now.body": "Charge level, real range and battery readings, live while you drive or charge.",
       "mini.dr.title": "Trips",
@@ -709,7 +714,7 @@
       "price.li6": "Configurable Telegram commands",
       "price.li7": "Live Mini App dashboard &amp; trip reports",
       "price.li8": "Battery health",
-      "price.cta": "Get started",
+      "price.cta": "Start free trial",
       "faq.eyebrow": "FAQ",
       "faq.title": "Questions, <br/>answered.",
       "faq.q1": "What is the best Telegram bot for Tesla monitoring?",
@@ -723,7 +728,7 @@
       "faq.q5": "How much does WattsonBot cost?",
       "faq.a5": "WattsonBot is $5/month, covering one Tesla with unlimited alerts, stats, and history on demand. Start with a 7-day free trial — no card needed. There is no auto-renewal: each month is a separate payment in Telegram (Stars or crypto), and /billing shows your status.",
       "faq.q6": "Is my Tesla password stored by WattsonBot?",
-      "faq.a6": "No. WattsonBot never sees or stores your Tesla password — You sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else.",
+      "faq.a6": "No. WattsonBot never sees or stores your Tesla password — you sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else.",
       "faq.q7": "How do I connect my Tesla?",
       "faq.a7": "Open @WattsonEVBot and tap Log in with Tesla. The login page shows a one-time code: type it into the bot, return to the same browser, approve access to vehicle data and location, then pick your car. If asked, add the Wattson virtual key in the Tesla app and turn on data sharing under Safety in the car. Wattson never asks for permission to send commands. Details: the connection guide in the docs.",
       "faq.q8": "Do I need a third-party app to connect my Tesla?",
@@ -840,7 +845,7 @@
       "price.li6": "Команды Telegram с гибкой настройкой",
       "price.li7": "Дашборд Mini App и отчёты о поездках",
       "price.li8": "Здоровье батареи",
-      "price.cta": "Начать",
+      "price.cta": "Начать бесплатно",
       "faq.eyebrow": "Вопросы и ответы",
       "faq.title": "Отвечаем<br/>на вопросы.",
       "faq.q1": "Какой телеграм-бот лучше всего подходит для мониторинга Tesla?",
@@ -854,7 +859,7 @@
       "faq.q5": "Сколько стоит WattsonBot?",
       "faq.a5": "WattsonBot стоит $5/месяц за один автомобиль с неограниченными уведомлениями, статистикой и историей по запросу. Начать можно с бесплатного 7-дневного пробного периода — без карты. Автосписаний нет: каждый месяц — отдельная оплата в Telegram (Stars или крипта), статус — командой /billing.",
       "faq.q6": "Хранит ли WattsonBot мой пароль от Tesla?",
-      "faq.a6": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — Вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля.",
+      "faq.a6": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля.",
       "faq.q7": "Как подключить Tesla?",
       "faq.a7": "Откройте @WattsonEVBot и нажмите «Войти через Tesla». Страница входа покажет одноразовый код: введите его в боте, вернитесь в тот же браузер, разрешите доступ к данным и местоположению машины и выберите её. Если бот попросит, добавьте виртуальный ключ Wattson в приложении Tesla и включите в машине, в разделе «Безопасность», передачу данных. Разрешения на управление машиной Wattson не просит. Подробнее — инструкция по подключению в документации.",
       "faq.q8": "Нужно ли стороннее приложение для подключения Tesla?",
@@ -883,13 +888,14 @@
       if (I18N[lang] && I18N[lang][key]) el.innerHTML = I18N[lang][key];
     });
     document.querySelectorAll('img[data-shot]').forEach(img => { img.src = '/assets/miniapp/' + lang + '-' + img.dataset.shot + '.webp'; });
-    document.getElementById('lang-en').classList.toggle('on', lang === 'en');
-    document.getElementById('lang-ru').classList.toggle('on', lang === 'ru');
+    var enEl = document.getElementById('lang-en'), ruEl = document.getElementById('lang-ru');
+    enEl.classList.toggle('on', lang === 'en');
+    ruEl.classList.toggle('on', lang === 'ru');
+    if (lang === 'en') { enEl.setAttribute('aria-current', 'page'); ruEl.removeAttribute('aria-current'); }
+    else { ruEl.setAttribute('aria-current', 'page'); enEl.removeAttribute('aria-current'); }
     document.documentElement.lang = lang;
     try { sessionStorage.setItem('wattson-lang', lang); } catch {}
   }
-  document.getElementById('lang-en').addEventListener('click', () => { location.href = '../?lang=en'; });
-  document.getElementById('lang-ru').addEventListener('click', () => setLang('ru'));
   try {
     var urlLang = new URLSearchParams(location.search).get('lang');
     if (urlLang === 'en') { setLang('en'); }
@@ -909,9 +915,9 @@
       f.src = box.getAttribute('data-src');
       f.title = 'Демо: воспроизведение маршрута поездки';
       f.height = '640';
+      f.addEventListener('load', function () { f.focus(); }, { once: true });
       box.replaceChildren(f);
       box.classList.add('live');
-      f.focus();
     });
   })();
 </script>
@@ -934,7 +940,10 @@
   })();
 </script>
 <script>
-  // the limits answer sits in a closed <details>: open it when linked to
+  // the limits answer sits in a closed <details>: open it when linked to or landed on via #limits
+  function openLimitsIfHash() { if (location.hash === '#limits') { var el = document.getElementById('limits'); if (el) el.open = true; } }
+  openLimitsIfHash();
+  window.addEventListener('hashchange', openLimitsIfHash);
   document.addEventListener('click', e => { if (e.target.closest('a[href="#limits"]')) document.getElementById('limits').open = true; });
 </script>
 </body>

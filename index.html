@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f8fa">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -125,7 +126,7 @@
       "name": "Is my Tesla password stored by WattsonBot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. WattsonBot never sees or stores your Tesla password — You sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else."
+        "text": "No. WattsonBot never sees or stores your Tesla password — you sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else."
       }
     },
     {
@@ -165,20 +166,21 @@
 }
 </script>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css">
-<link rel="stylesheet" href="/assets/site.v1.css?v=3">
+<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
+<link rel="stylesheet" href="/assets/site.v1.css?v=4">
 
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAV -->
-<nav class="nav">
+<nav class="nav" aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="nav-brand">
-      <div class="nav-logo" aria-label="WattsonBot">
-        <img src="logo.jpg" alt="WattsonBot" />
+      <div class="nav-logo">
+        <img src="logo.jpg" width="28" height="28" alt="WattsonBot" />
       </div>
-      WattsonBot
+      <span translate="no">WattsonBot</span>
     </a>
     <div class="nav-links">
       <a href="#features" data-i18n="nav.features">Features</a>
@@ -188,16 +190,17 @@
       <a href="docs.html" data-i18n="nav.docs">Docs</a>
     </div>
     <div class="nav-right">
-      <div class="lang">
-        <button class="on" id="lang-en">EN</button>
-        <span>·</span>
-        <button id="lang-ru">RU</button>
+      <div class="lang" aria-label="Language">
+        <a class="on" id="lang-en" href="/" hreflang="en" aria-current="page">EN</a>
+        <span aria-hidden="true">·</span>
+        <a id="lang-ru" href="ru/" hreflang="ru">RU</a>
       </div>
       <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-link" style="font-size:13px;" data-i18n="nav.cta" data-cta="nav">Open in Telegram</a>
     </div>
   </div>
 </nav>
 
+<main id="main">
 <!-- HERO -->
 <header class="hero" data-screen-label="01 Hero">
   <div class="eyebrow" data-i18n="hero.eyebrow">WattsonBot · for Tesla owners</div>
@@ -239,7 +242,7 @@
 
       <div class="phone-card">
         <div class="phone-head">
-          <div class="phone-avatar">⚡</div>
+          <div class="phone-avatar" aria-hidden="true">⚡</div>
           <div>
             <div class="phone-name">WattsonBot</div>
             <div class="phone-sub">Sample alerts</div>
@@ -276,7 +279,7 @@ Battery: 78% · 320 km range</div>
         </div>
         <div class="tile-art">
           <div class="art-bolt">
-            <svg viewBox="0 0 24 24" fill="none">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M13 2L4.5 14h6L9 22l9.5-12h-6L13 2z" fill="#38bdf8"/>
             </svg>
           </div>
@@ -306,7 +309,7 @@ Battery: 78% · 320 km range</div>
         </div>
         <div class="tile-art">
           <div class="art-chart">
-            <svg viewBox="0 0 400 240" preserveAspectRatio="none">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
               <defs>
                 <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0%" stop-color="#0284c7" stop-opacity="0.3"/>
@@ -328,7 +331,7 @@ Battery: 78% · 320 km range</div>
           <p class="tile-body" style="color:#a1a1a6;" data-i18n="feat.drive.body">Start and end notifications with location, distance and energy used — a quiet ledger of your travel.</p>
         </div>
         <div class="tile-art">
-          <svg viewBox="0 0 600 200" style="width:100%; height: 180px;">
+          <svg viewBox="0 0 600 200" style="width:100%; height: 180px;" aria-hidden="true">
             <path d="M40,160 Q200,40 300,100 T560,80" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
             <circle cx="40" cy="160" r="6" fill="#38bdf8"/>
             <circle cx="560" cy="80" r="6" fill="#38bdf8"/>
@@ -429,7 +432,7 @@ Battery: 78% · 320 km range</div>
     <div style="text-align:center;">
       <div class="section-eyebrow" data-i18n="mini.eyebrow">Mini App</div>
       <h2 class="headline center" data-i18n="mini.title">Your car, as a live dashboard.</h2>
-      <p class="section-sub center" data-i18n="mini.sub">Open it from the bot with one tap. Four tabs, no extra app, no extra login.</p>
+      <p class="section-sub center" data-i18n="mini.sub">Open it from the bot with one tap. 4 tabs, no extra app, no extra login.</p>
     </div>
     <div class="mini-grid">
       <div class="mini-item">
@@ -523,7 +526,7 @@ Battery: 78% · 320 km range</div>
           <li data-i18n="price.li8">Battery health</li>
         </ul>
         <p class="price-limits" data-i18n="price.limits">Before you start: ages 16+; not for residents of the EU, EEA, UK or Switzerland; China-region Tesla accounts are not supported; some older Model S and X cannot send data.</p>
-        <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" style="background:#fff; color:#000; width:100%; justify-content:center;" data-i18n="price.cta" data-cta="pricing">Get started</a>
+        <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-light" data-i18n="price.cta" data-cta="pricing">Start free trial</a>
       </div>
     </div>
   </div>
@@ -559,7 +562,7 @@ Battery: 78% · 320 km range</div>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q6">Is my Tesla password stored by WattsonBot?</summary>
-        <p data-i18n="faq.a6">No. WattsonBot never sees or stores your Tesla password — You sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else.</p>
+        <p data-i18n="faq.a6">No. WattsonBot never sees or stores your Tesla password — you sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="faq.q7">How do I connect my Tesla?</summary>
@@ -585,17 +588,18 @@ Battery: 78% · 320 km range</div>
     <a href="docs.html" class="btn btn-link" data-i18n="cta.docs">Read the docs</a>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer>
   <div class="foot-inner">
     <div class="foot-top">
       <div>
-        <h4>WattsonBot</h4>
+        <h3 translate="no">WattsonBot</h3>
         <p data-i18n="foot.about">Tesla monitoring delivered through Telegram. Independent, owner-built. Not affiliated with Tesla, Inc.</p>
       </div>
       <div>
-        <h4 data-i18n="foot.product">Product</h4>
+        <h3 data-i18n="foot.product">Product</h3>
         <a href="#features" data-i18n="foot.features">Features</a>
         <a href="#pricing" data-i18n="foot.pricing">Pricing</a>
         <a href="#faq" data-i18n="foot.faq">FAQ</a>
@@ -607,19 +611,20 @@ Battery: 78% · 320 km range</div>
         <a href="tesla-sentry-mode-alerts.html">Sentry Mode Alerts</a>
       </div>
       <div>
-        <h4 data-i18n="foot.legal">Legal</h4>
+        <h3 data-i18n="foot.legal">Legal</h3>
         <a href="terms.html" data-i18n="foot.terms">Terms of Use</a>
         <a href="privacy.html" data-i18n="foot.privacy">Privacy Policy</a>
         <a href="refund.html" data-i18n="foot.refund">Refund Policy</a>
       </div>
       <div>
-        <h4 data-i18n="foot.contact">Contact</h4>
+        <h3 data-i18n="foot.contact">Contact</h3>
         <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
-        <a href="https://t.me/WattsonEVBot?start=lp_home" data-cta="footer">@WattsonEVBot</a>
+        <a href="https://t.me/WattsonEVBot?start=lp_home" data-cta="footer" translate="no">@WattsonEVBot</a>
       </div>
     </div>
     <div class="foot-bottom">
       <div data-i18n="foot.copy">© 2026 WattsonBot. All rights reserved.</div>
+      <div class="foot-lang" aria-label="Language"><a class="on" href="/" hreflang="en" aria-current="page">English</a><span aria-hidden="true">·</span><a href="ru/" hreflang="ru">Русский</a></div>
       <div data-i18n="foot.tagline">Made for Tesla owners, by a Tesla owner.</div>
     </div>
   </div>
@@ -631,7 +636,7 @@ Battery: 78% · 320 km range</div>
     en: {
       "mini.eyebrow": "Mini App",
       "mini.title": "Your car, as a live dashboard.",
-      "mini.sub": "Open it from the bot with one tap. Four tabs, no extra app, no extra login.",
+      "mini.sub": "Open it from the bot with one tap. 4 tabs, no extra app, no extra login.",
       "mini.now.title": "Car",
       "mini.now.body": "Charge level, real range and battery readings, live while you drive or charge.",
       "mini.dr.title": "Trips",
@@ -724,7 +729,7 @@ Battery: 78% · 320 km range</div>
       "price.li6": "Configurable Telegram commands",
       "price.li7": "Live Mini App dashboard &amp; trip reports",
       "price.li8": "Battery health",
-      "price.cta": "Get started",
+      "price.cta": "Start free trial",
       "faq.eyebrow": "FAQ",
       "faq.title": "Questions, <br/>answered.",
       "faq.q1": "What is the best Telegram bot for Tesla monitoring?",
@@ -738,7 +743,7 @@ Battery: 78% · 320 km range</div>
       "faq.q5": "How much does WattsonBot cost?",
       "faq.a5": "WattsonBot is $5/month, covering one Tesla with unlimited alerts, stats, and history on demand. Start with a 7-day free trial — no card needed. There is no auto-renewal: each month is a separate payment in Telegram (Stars or crypto), and /billing shows your status.",
       "faq.q6": "Is my Tesla password stored by WattsonBot?",
-      "faq.a6": "No. WattsonBot never sees or stores your Tesla password — You sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else.",
+      "faq.a6": "No. WattsonBot never sees or stores your Tesla password — you sign in on Tesla's own page and the bot receives only revocable read access to vehicle data, nothing else.",
       "faq.q7": "How do I connect my Tesla?",
       "faq.a7": "Open @WattsonEVBot and tap Log in with Tesla. The login page shows a one-time code: type it into the bot, return to the same browser, approve access to vehicle data and location, then pick your car. If asked, add the Wattson virtual key in the Tesla app and turn on data sharing under Safety in the car. Wattson never asks for permission to send commands. Details: the connection guide in the docs.",
       "faq.q8": "Do I need a third-party app to connect my Tesla?",
@@ -855,7 +860,7 @@ Battery: 78% · 320 km range</div>
       "price.li6": "Команды Telegram с гибкой настройкой",
       "price.li7": "Дашборд Mini App и отчёты о поездках",
       "price.li8": "Здоровье батареи",
-      "price.cta": "Начать",
+      "price.cta": "Начать бесплатно",
       "faq.eyebrow": "Вопросы и ответы",
       "faq.title": "Отвечаем<br/>на вопросы.",
       "faq.q1": "Какой телеграм-бот лучше всего подходит для мониторинга Tesla?",
@@ -869,7 +874,7 @@ Battery: 78% · 320 km range</div>
       "faq.q5": "Сколько стоит WattsonBot?",
       "faq.a5": "WattsonBot стоит $5/месяц за один автомобиль с неограниченными уведомлениями, статистикой и историей по запросу. Начать можно с бесплатного 7-дневного пробного периода — без карты. Автосписаний нет: каждый месяц — отдельная оплата в Telegram (Stars или крипта), статус — командой /billing.",
       "faq.q6": "Хранит ли WattsonBot мой пароль от Tesla?",
-      "faq.a6": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — Вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля.",
+      "faq.a6": "Нет. WattsonBot никогда не видит и не хранит пароль от Tesla — вы входите на официальной странице Tesla, а бот получает только отзываемый доступ на чтение данных автомобиля.",
       "faq.q7": "Как подключить Tesla?",
       "faq.a7": "Откройте @WattsonEVBot и нажмите «Войти через Tesla». Страница входа покажет одноразовый код: введите его в боте, вернитесь в тот же браузер, разрешите доступ к данным и местоположению машины и выберите её. Если бот попросит, добавьте виртуальный ключ Wattson в приложении Tesla и включите в машине, в разделе «Безопасность», передачу данных. Разрешения на управление машиной Wattson не просит. Подробнее — инструкция по подключению в документации.",
       "faq.q8": "Нужно ли стороннее приложение для подключения Tesla?",
@@ -898,8 +903,11 @@ Battery: 78% · 320 km range</div>
       if (I18N[lang] && I18N[lang][key]) el.innerHTML = I18N[lang][key];
     });
     document.querySelectorAll('img[data-shot]').forEach(img => { img.src = '/assets/miniapp/' + lang + '-' + img.dataset.shot + '.webp'; });
-    document.getElementById('lang-en').classList.toggle('on', lang === 'en');
-    document.getElementById('lang-ru').classList.toggle('on', lang === 'ru');
+    var enEl = document.getElementById('lang-en'), ruEl = document.getElementById('lang-ru');
+    enEl.classList.toggle('on', lang === 'en');
+    ruEl.classList.toggle('on', lang === 'ru');
+    if (lang === 'en') { enEl.setAttribute('aria-current', 'page'); ruEl.removeAttribute('aria-current'); }
+    else { ruEl.setAttribute('aria-current', 'page'); enEl.removeAttribute('aria-current'); }
     document.documentElement.lang = lang;
     try { sessionStorage.setItem('wattson-lang', lang); } catch {}
     document.querySelectorAll('a[href]').forEach(function(a) {
@@ -910,8 +918,6 @@ Battery: 78% · 320 km range</div>
       }
     });
   }
-  document.getElementById('lang-en').addEventListener('click', () => setLang('en'));
-  document.getElementById('lang-ru').addEventListener('click', () => { location.href = 'ru/'; });
   try {
     var urlLang = new URLSearchParams(location.search).get('lang');
     if (urlLang === 'ru' || urlLang === 'en') { setLang(urlLang); }
@@ -931,9 +937,9 @@ Battery: 78% · 320 km range</div>
       f.src = box.getAttribute('data-src');
       f.title = 'Trip route replay demo';
       f.height = '640';
+      f.addEventListener('load', function () { f.focus(); }, { once: true });
       box.replaceChildren(f);
       box.classList.add('live');
-      f.focus();
     });
   })();
 </script>
@@ -956,7 +962,10 @@ Battery: 78% · 320 km range</div>
   })();
 </script>
 <script>
-  // the limits answer sits in a closed <details>: open it when linked to
+  // the limits answer sits in a closed <details>: open it when linked to or landed on via #limits
+  function openLimitsIfHash() { if (location.hash === '#limits') { var el = document.getElementById('limits'); if (el) el.open = true; } }
+  openLimitsIfHash();
+  window.addEventListener('hashchange', openLimitsIfHash);
   document.addEventListener('click', e => { if (e.target.closest('a[href="#limits"]')) document.getElementById('limits').open = true; });
 </script>
 </body>

@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f8fa">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -172,7 +173,7 @@
     display: inline-flex; align-items: center; gap: 6px;
     font: inherit; font-size: 17px; font-weight: 400;
     letter-spacing: -0.01em; cursor: pointer; border: none;
-    text-decoration: none; transition: all .18s ease;
+    text-decoration: none; transition: background-color .18s ease, color .18s ease;
   }
   .btn-primary {
     background: var(--accent); color: white;
@@ -293,7 +294,7 @@
     font-size: 13px; font-weight: 700;
     margin-top: 2px;
   }
-  .step-body h4 {
+  .step-body h3 {
     font-size: 16px; font-weight: 600; letter-spacing: -0.01em;
     margin: 0 0 5px; color: var(--ink);
   }
@@ -320,7 +321,7 @@
     border-bottom: 1px solid var(--line);
   }
   .faq-item:last-child { border-bottom: none; }
-  .faq-item h4 {
+  .faq-item h3 {
     font-size: 17px; font-weight: 600; letter-spacing: -0.015em;
     margin: 0 0 8px; color: var(--ink); line-height: 1.3;
   }
@@ -357,7 +358,7 @@
     gap: 40px; padding-bottom: 40px;
     border-bottom: 1px solid rgba(0,0,0,.08);
   }
-  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top h3, .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
   .foot-top a {
     display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0;
   }
@@ -383,29 +384,31 @@
   }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css">
+<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
 
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAV -->
-<nav class="nav">
+<nav class="nav" aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="nav-brand">
-      <div class="nav-logo"><img src="logo.jpg" alt="WattsonBot" /></div>
-      WattsonBot
+      <div class="nav-logo"><img src="logo.jpg" width="28" height="28" alt="WattsonBot" /></div>
+      <span translate="no">WattsonBot</span>
     </a>
     <div class="nav-right">
       <a href="/" class="nav-home">← Home</a>
-      <div class="lang">
-        <button class="on" id="lang-en">EN</button>
-        <span>·</span>
-        <button id="lang-ru">RU</button>
+      <div class="lang" aria-label="Language">
+        <a class="on" id="lang-en" href="teslafi-alternative.html" hreflang="en" aria-current="page">EN</a>
+        <span aria-hidden="true">·</span>
+        <a id="lang-ru" href="ru/teslafi-alternative.html" hreflang="ru">RU</a>
       </div>
     </div>
   </div>
 </nav>
 
+<main id="main">
 <!-- HERO -->
 <div class="page-hero">
   <div class="eyebrow">TeslaFi Alternative</div>
@@ -426,9 +429,9 @@
     <h2>Dashboard-first vs. chat-first.</h2>
     <p>TeslaFi is a solid, established Tesla logging service built around a web dashboard: charts, logs, configurable alerts. It does the job well if you like living in a browser tab. But that also means:</p>
     <ul class="chores">
-      <li><span class="tick">🖥️</span><span><strong>Another site to check.</strong> A bookmark, a login, a separate habit from the messaging apps you actually check all day.</span></li>
-      <li><span class="tick">📧</span><span><strong>Alerts arrive as email or push from yet another app.</strong> Easy to miss among everything else competing for a notification badge.</span></li>
-      <li><span class="tick">🔍</span><span><strong>Digging for a quick answer.</strong> Want last month's cost? That means opening the dashboard and finding the right report.</span></li>
+      <li><span class="tick" aria-hidden="true">🖥️</span><span><strong>Another site to check.</strong> A bookmark, a login, a separate habit from the messaging apps you actually check all day.</span></li>
+      <li><span class="tick" aria-hidden="true">📧</span><span><strong>Alerts arrive as email or push from yet another app.</strong> Easy to miss among everything else competing for a notification badge.</span></li>
+      <li><span class="tick" aria-hidden="true">🔍</span><span><strong>Digging for a quick answer.</strong> Want last month's cost? That means opening the dashboard and finding the right report.</span></li>
     </ul>
     <p style="margin-top:28px;">WattsonBot flips the default: alerts land where your attention already is — Telegram — and quick answers are a single command away, not a dashboard click-through.</p>
   </div>
@@ -439,7 +442,7 @@
     <h2>TeslaFi vs WattsonBot</h2>
     <div class="cmp-wrap">
       <table class="cmp-table">
-        <thead><tr><th></th><th>TeslaFi</th><th>WattsonBot</th></tr></thead>
+        <thead><tr><th scope="col"></th><th scope="col">TeslaFi</th><th scope="col">WattsonBot</th></tr></thead>
         <tbody>
           <tr><td>Primary interface</td><td>Web dashboard</td><td>Telegram chat</td></tr>
           <tr><td>Alert channels</td><td>Email, SMS, Pushover, Telegram, Discord (per TeslaFi's site, checked 24 Nov 2026)</td><td>Telegram only, on by default</td></tr>
@@ -473,29 +476,29 @@
       <div class="step-card">
         <div class="step-num">1</div>
         <div class="step-body">
-          <h4>Open the bot</h4>
+          <h3>Open the bot</h3>
           <p>Open <a href="https://t.me/WattsonEVBot?start=seo_teslafi_alt" data-cta="how_step">t.me/WattsonEVBot</a> and tap <strong>Start</strong>. No account page, no dashboard login.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Link your Tesla</h4>
+          <h3>Link your Tesla</h3>
           <p>Tap Sign in with Tesla in the bot and approve read-only access on Tesla's own page — the bot only reads data, your password never leaves Tesla. <a href="docs.html#token-faq">Connection guide</a>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Free trial, then $5/month</h4>
+          <h3>Free trial, then $5/month</h3>
           <p>The 7-day free trial starts when the car sends its first data. After that each month is a separate payment in Telegram (Stars or crypto), with no auto-renewal.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">4</div>
         <div class="step-body">
-          <h4>Alerts start arriving</h4>
-          <p>Charging, battery, TPMS, drive summaries with cost — all in chat, plus 16 commands for stats and history whenever you want them.</p>
+          <h3>Alerts start arriving</h3>
+          <p>Charging, battery, TPMS, drive summaries with cost — all in chat, plus 20 commands for stats and history whenever you want them.</p>
         </div>
       </div>
     </div>
@@ -507,27 +510,27 @@
     <h2>Fair questions.</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <h4>How is WattsonBot different from TeslaFi?</h4>
+        <h3>How is WattsonBot different from TeslaFi?</h3>
         <p>TeslaFi centers on a web dashboard with configurable email/push alerts. WattsonBot centers on Telegram: alerts land as chat messages by default, and stats come from simple commands — no separate site to check.</p>
       </div>
       <div class="faq-item">
-        <h4>Does it log the same kind of data?</h4>
+        <h3>Does it log the same kind of data?</h3>
         <p>WattsonBot runs on the open-source TeslaMate engine, logging drives, charges and vehicle state continuously, with 16 chat commands for stats, history and charts — built around alerts and quick lookups rather than a full dashboard.</p>
       </div>
       <div class="faq-item">
-        <h4>Can it control or unlock my car?</h4>
+        <h3>Can it control or unlock my car?</h3>
         <p>No. WattsonBot only reads vehicle data and never sends commands to the car. You can revoke access at any time in your Tesla account under third-party apps.</p>
       </div>
       <div class="faq-item">
-        <h4>What does it cost compared to TeslaFi?</h4>
+        <h3>What does it cost compared to TeslaFi?</h3>
         <p>WattsonBot is $5/month flat with a free trial. Check TeslaFi's current pricing on their own site, as plans change.</p>
       </div>
       <div class="faq-item">
-        <h4>Do I need to install anything?</h4>
+        <h3>Do I need to install anything?</h3>
         <p>No. If you use Telegram already, there's nothing new to install.</p>
       </div>
       <div class="faq-item">
-        <h4>Is my Tesla password shared with WattsonBot?</h4>
+        <h3>Is my Tesla password shared with WattsonBot?</h3>
         <p>No. You log in on Tesla's own page; WattsonBot only ever receives revocable read access to vehicle data.</p>
       </div>
     </div>
@@ -544,16 +547,18 @@
   </div>
 </div>
 
+</main>
+
 <!-- FOOTER -->
 <footer>
   <div class="foot-inner">
     <div class="foot-top">
       <div>
-        <h4>WattsonBot</h4>
+        <h3>WattsonBot</h3>
         <p>Tesla monitoring delivered through Telegram. Independent, owner-built. Not affiliated with Tesla, Inc. or TeslaFi.</p>
       </div>
       <div>
-        <h4>Product</h4>
+        <h3>Product</h3>
         <div>
           <a href="/#features">Features</a>
           <a href="/#pricing">Pricing</a>
@@ -565,7 +570,7 @@
         </div>
       </div>
       <div>
-        <h4>Legal</h4>
+        <h3>Legal</h3>
         <div>
           <a href="terms.html">Terms of Use</a>
           <a href="privacy.html">Privacy Policy</a>
@@ -573,7 +578,7 @@
         </div>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h3>Contact</h3>
         <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
         <a href="https://t.me/WattsonEVBot">@WattsonEVBot</a>
       </div>
@@ -584,11 +589,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-  document.getElementById('lang-ru').addEventListener('click', () => { location.href = 'ru/teslafi-alternative.html'; });
-
-</script>
 
 </body>
 </html>
