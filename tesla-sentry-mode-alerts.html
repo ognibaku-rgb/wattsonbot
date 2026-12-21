@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f8fa">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -172,7 +173,7 @@
     display: inline-flex; align-items: center; gap: 6px;
     font: inherit; font-size: 17px; font-weight: 400;
     letter-spacing: -0.01em; cursor: pointer; border: none;
-    text-decoration: none; transition: all .18s ease;
+    text-decoration: none; transition: background-color .18s ease, color .18s ease;
   }
   .btn-primary {
     background: var(--accent); color: white;
@@ -256,7 +257,7 @@
     padding: 18px 0; border-bottom: 1px solid var(--line);
   }
   .alert-icon { font-size: 20px; flex-shrink: 0; }
-  .alert-card h4 { font-size: 15px; font-weight: 600; margin: 0 0 4px; color: var(--ink); }
+  .alert-card h3 { font-size: 15px; font-weight: 600; margin: 0 0 4px; color: var(--ink); }
   .alert-card p { font-size: 13px; color: var(--ink-mute); margin: 0; line-height: 1.45; }
 
   code {
@@ -282,7 +283,7 @@
     font-size: 13px; font-weight: 700;
     margin-top: 2px;
   }
-  .step-body h4 {
+  .step-body h3 {
     font-size: 16px; font-weight: 600; letter-spacing: -0.01em;
     margin: 0 0 5px; color: var(--ink);
   }
@@ -309,7 +310,7 @@
     border-bottom: 1px solid var(--line);
   }
   .faq-item:last-child { border-bottom: none; }
-  .faq-item h4 {
+  .faq-item h3 {
     font-size: 17px; font-weight: 600; letter-spacing: -0.015em;
     margin: 0 0 8px; color: var(--ink); line-height: 1.3;
   }
@@ -346,7 +347,7 @@
     gap: 40px; padding-bottom: 40px;
     border-bottom: 1px solid rgba(0,0,0,.08);
   }
-  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top h3, .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
   .foot-top a {
     display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0;
   }
@@ -371,29 +372,31 @@
   }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css">
+<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
 
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAV -->
-<nav class="nav">
+<nav class="nav" aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="nav-brand">
-      <div class="nav-logo"><img src="logo.jpg" alt="WattsonBot" /></div>
-      WattsonBot
+      <div class="nav-logo"><img src="logo.jpg" width="28" height="28" alt="WattsonBot" /></div>
+      <span translate="no">WattsonBot</span>
     </a>
     <div class="nav-right">
       <a href="/" class="nav-home">← Home</a>
-      <div class="lang">
-        <button class="on" id="lang-en">EN</button>
-        <span>·</span>
-        <button id="lang-ru">RU</button>
+      <div class="lang" aria-label="Language">
+        <a class="on" id="lang-en" href="tesla-sentry-mode-alerts.html" hreflang="en" aria-current="page">EN</a>
+        <span aria-hidden="true">·</span>
+        <a id="lang-ru" href="ru/tesla-sentry-mode-alerts.html" hreflang="ru">RU</a>
       </div>
     </div>
   </div>
 </nav>
 
+<main id="main">
 <!-- HERO -->
 <div class="page-hero">
   <div class="eyebrow">Sentry Mode Alerts</div>
@@ -411,14 +414,14 @@
   <!-- THE PROBLEM -->
   <div class="doc-section" id="tradeoff">
     <div class="section-eyebrow">01 / The habit</div>
-    <h2>You park, turn on Sentry, and... hope.</h2>
+    <h2>You park, turn on Sentry, and… hope.</h2>
     <p>Sentry Mode is one of Tesla's best security features, but confirming it's actually active means opening the app and checking the toggle — every single time you park somewhere you care about. It's a small habit that's easy to skip when you're in a hurry, and easy to forget to double-check.</p>
     <ul class="chores">
-      <li><span class="tick">🅿️</span><span><strong>Parked in an unfamiliar area.</strong> You want confirmation Sentry actually engaged — not just that you tapped the toggle.</span></li>
-      <li><span class="tick">🔄</span><span><strong>Sentry got disabled unexpectedly.</strong> Low battery, a setting change, or a software update can turn it off without you noticing.</span></li>
-      <li><span class="tick">📱</span><span><strong>Checking means opening the app.</strong> One more app, one more login prompt, one more thing to remember mid-errand.</span></li>
+      <li><span class="tick" aria-hidden="true">🅿️</span><span><strong>Parked in an unfamiliar area.</strong> You want confirmation Sentry actually engaged — not just that you tapped the toggle.</span></li>
+      <li><span class="tick" aria-hidden="true">🔄</span><span><strong>Sentry got disabled unexpectedly.</strong> Low battery, a setting change, or a software update can turn it off without you noticing.</span></li>
+      <li><span class="tick" aria-hidden="true">📱</span><span><strong>Checking means opening the app.</strong> One more app, one more login prompt, one more thing to remember mid-errand.</span></li>
     </ul>
-    <p style="margin-top:28px;">WattsonBot removes the "hope" part — you get a message the moment the state actually changes, in the same chat you're already in.</p>
+    <p style="margin-top:28px;">WattsonBot removes the “hope” part — you get a message the moment the state actually changes, in the same chat you're already in.</p>
   </div>
 
   <!-- ALL ALERTS -->
@@ -428,58 +431,58 @@
     <p>Sentry Mode alerts are one of nine automatic notification types included in every plan — sent to Telegram, no configuration needed beyond the toggle in /alerts.</p>
     <div class="alert-grid">
       <div class="alert-card">
-        <div class="alert-icon">🛡️</div>
+        <div class="alert-icon" aria-hidden="true">🛡️</div>
         <div>
-          <h4>Sentry Mode toggled</h4>
+          <h3>Sentry Mode toggled</h3>
           <p>Sent when Sentry Mode is enabled or disabled on the car.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🔓</div>
+        <div class="alert-icon" aria-hidden="true">🔓</div>
         <div>
-          <h4>Car left unlocked</h4>
+          <h3>Car left unlocked</h3>
           <p>Sent when the car is parked and unlocked.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">⚡</div>
+        <div class="alert-icon" aria-hidden="true">⚡</div>
         <div>
-          <h4>Charging started</h4>
+          <h3>Charging started</h3>
           <p>Sent after plug-in, when charging begins.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">⚠️</div>
+        <div class="alert-icon" aria-hidden="true">⚠️</div>
         <div>
-          <h4>Charge interrupted</h4>
+          <h3>Charge interrupted</h3>
           <p>Sent when charging stops before your set limit.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🔋</div>
+        <div class="alert-icon" aria-hidden="true">🔋</div>
         <div>
-          <h4>Low battery</h4>
+          <h3>Low battery</h3>
           <p>Sent when battery drops below your configured threshold.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🛞</div>
+        <div class="alert-icon" aria-hidden="true">🛞</div>
         <div>
-          <h4>Low tyre pressure</h4>
+          <h3>Low tyre pressure</h3>
           <p>Per-wheel alert when pressure drops below threshold.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🚗</div>
+        <div class="alert-icon" aria-hidden="true">🚗</div>
         <div>
-          <h4>Drive started / ended</h4>
+          <h3>Drive started / ended</h3>
           <p>Trip summary with distance, efficiency, and cost.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">📅</div>
+        <div class="alert-icon" aria-hidden="true">📅</div>
         <div>
-          <h4>Monthly report</h4>
+          <h3>Monthly report</h3>
           <p>km, kWh, charging sessions, and total cost by tariff.</p>
         </div>
       </div>
@@ -504,28 +507,28 @@
       <div class="step-card">
         <div class="step-num">1</div>
         <div class="step-body">
-          <h4>Open the bot</h4>
+          <h3>Open the bot</h3>
           <p>Open <a href="https://t.me/WattsonEVBot?start=seo_sentry_alerts" data-cta="how_step">t.me/WattsonEVBot</a> and tap <strong>Start</strong>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Link your Tesla</h4>
+          <h3>Link your Tesla</h3>
           <p>Tap Sign in with Tesla in the bot and approve read-only access on Tesla's own page — the bot only reads data, your password never leaves Tesla. <a href="docs.html#token-faq">Connection guide</a>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Free trial, then $5/month</h4>
+          <h3>Free trial, then $5/month</h3>
           <p>The 7-day free trial starts when the car sends its first data. After that each month is a separate payment in Telegram (Stars or crypto), with no auto-renewal.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">4</div>
         <div class="step-body">
-          <h4>Alerts start arriving</h4>
+          <h3>Alerts start arriving</h3>
           <p>Sentry Mode, charging, battery, TPMS, drive summaries — all pushed automatically. Toggle any of them off anytime via /alerts.</p>
         </div>
       </div>
@@ -538,28 +541,28 @@
     <h2>Fair questions.</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <h4>Does it alert when Sentry Mode turns on?</h4>
+        <h3>Does it alert when Sentry Mode turns on?</h3>
         <p>Yes — a Telegram message is sent whenever Sentry Mode is enabled or disabled, so you can confirm it activated without opening the app.</p>
       </div>
       <div class="faq-item">
-        <h4>Can it turn Sentry Mode on or off for me?</h4>
+        <h3>Can it turn Sentry Mode on or off for me?</h3>
         <p>No. WattsonBot only reads data: it can observe and report state, not send commands.</p>
       </div>
       <div class="faq-item">
-        <h4>Does it forward Sentry's camera recordings?</h4>
+        <h3>Does it forward Sentry's camera recordings?</h3>
         <p>No. It alerts on the on/off state only. Recordings stay on the car's USB drive and in the Tesla app.</p>
       </div>
       <div class="faq-item">
-        <h4>What other alerts come with it?</h4>
+        <h3>What other alerts come with it?</h3>
         <p>Charging, low battery, TPMS/tyre pressure, car left unlocked, and drive-ended summaries with cost — all in the same $5/month plan.</p>
       </div>
       <div class="faq-item">
-        <h4>Is my Tesla password shared with WattsonBot?</h4>
+        <h3>Is my Tesla password shared with WattsonBot?</h3>
         <p>No. You log in on Tesla's own page; WattsonBot only ever receives revocable read access to vehicle data.</p>
       </div>
       <div class="faq-item">
-        <h4>What does it cost?</h4>
-        <p>$5/month for the Solo plan — one car, all 9 alert types, 16 commands, stats and history. Free trial included.</p>
+        <h3>What does it cost?</h3>
+        <p>$5/month for the Solo plan — one car, all 9 alert types, 20+ commands, stats and history. Free trial included.</p>
       </div>
     </div>
   </div>
@@ -575,16 +578,18 @@
   </div>
 </div>
 
+</main>
+
 <!-- FOOTER -->
 <footer>
   <div class="foot-inner">
     <div class="foot-top">
       <div>
-        <h4>WattsonBot</h4>
+        <h3>WattsonBot</h3>
         <p>Tesla monitoring delivered through Telegram. Independent, owner-built. Not affiliated with Tesla, Inc.</p>
       </div>
       <div>
-        <h4>Product</h4>
+        <h3>Product</h3>
         <div>
           <a href="/#features">Features</a>
           <a href="/#pricing">Pricing</a>
@@ -596,7 +601,7 @@
         </div>
       </div>
       <div>
-        <h4>Legal</h4>
+        <h3>Legal</h3>
         <div>
           <a href="terms.html">Terms of Use</a>
           <a href="privacy.html">Privacy Policy</a>
@@ -604,7 +609,7 @@
         </div>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h3>Contact</h3>
         <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
         <a href="https://t.me/WattsonEVBot">@WattsonEVBot</a>
       </div>
@@ -615,11 +620,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-  document.getElementById('lang-ru').addEventListener('click', () => { location.href = 'ru/tesla-sentry-mode-alerts.html'; });
-
-</script>
 
 </body>
 </html>

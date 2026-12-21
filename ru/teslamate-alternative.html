@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f8fa">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -174,7 +175,7 @@
     display: inline-flex; align-items: center; gap: 6px;
     font: inherit; font-size: 17px; font-weight: 400;
     letter-spacing: -0.01em; cursor: pointer; border: none;
-    text-decoration: none; transition: all .18s ease;
+    text-decoration: none; transition: background-color .18s ease, color .18s ease;
   }
   .btn-primary {
     background: var(--accent); color: white;
@@ -300,7 +301,7 @@
     font-size: 13px; font-weight: 700;
     margin-top: 2px;
   }
-  .step-body h4 {
+  .step-body h3 {
     font-size: 16px; font-weight: 600; letter-spacing: -0.01em;
     margin: 0 0 5px; color: var(--ink);
   }
@@ -329,7 +330,7 @@
     border-bottom: 1px solid var(--line);
   }
   .faq-item:last-child { border-bottom: none; }
-  .faq-item h4 {
+  .faq-item h3 {
     font-size: 17px; font-weight: 600; letter-spacing: -0.015em;
     margin: 0 0 8px; color: var(--ink); line-height: 1.3;
   }
@@ -368,7 +369,7 @@
     gap: 40px; padding-bottom: 40px;
     border-bottom: 1px solid rgba(0,0,0,.08);
   }
-  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top h3, .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
   .foot-top a {
     display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0;
   }
@@ -396,29 +397,31 @@
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css">
+<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
 
 </head>
 <body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
 
 <!-- NAV -->
-<nav class="nav">
+<nav class="nav" aria-label="Основная навигация">
   <div class="nav-inner">
     <a href="/ru/" class="nav-brand">
-      <div class="nav-logo"><img src="../logo.jpg" alt="WattsonBot" /></div>
-      WattsonBot
+      <div class="nav-logo"><img src="../logo.jpg" width="28" height="28" alt="WattsonBot" /></div>
+      <span translate="no">WattsonBot</span>
     </a>
     <div class="nav-right">
       <a href="/ru/" class="nav-home">← Главная</a>
-      <div class="lang">
-        <button id="lang-en">EN</button>
-        <span>·</span>
-        <button class="on" id="lang-ru">RU</button>
+      <div class="lang" aria-label="Язык">
+        <a id="lang-en" href="../teslamate-alternative.html" hreflang="en">EN</a>
+        <span aria-hidden="true">·</span>
+        <a class="on" id="lang-ru" href="teslamate-alternative.html" hreflang="ru" aria-current="page">RU</a>
       </div>
     </div>
   </div>
 </nav>
 
+<main id="main">
 <!-- HERO -->
 <div class="page-hero">
   <div class="eyebrow">Альтернатива TeslaMate</div>
@@ -445,11 +448,11 @@
     <h2>TeslaMate прекрасен. Хостить его — работа.</h2>
     <p><a href="https://docs.teslamate.org/" style="color:var(--accent); text-decoration:none;">TeslaMate</a> — лучший open-source регистратор данных Tesla: бесплатный, с красивыми Grafana-дашбордами и живым комьюнити. Но «бесплатный» подразумевает, что вы запускаете его сами, а это постоянная работа:</p>
     <ul class="chores">
-      <li><span class="tick">🖥️</span><span><strong>Сервер.</strong> VPS или машина дома, работающая 24/7 — обычно $5–10/мес ещё до первого уведомления.</span></li>
-      <li><span class="tick">🐳</span><span><strong>Docker Compose, PostgreSQL, MQTT.</strong> Установка — вечер, если всё пойдёт гладко. И первая сессия отладки, если нет.</span></li>
-      <li><span class="tick">🔄</span><span><strong>Обновления.</strong> TeslaMate следит за изменениями API Tesla; пропустите обновление — данные перестанут приходить. Кто-то должен читать release notes и мигрировать.</span></li>
-      <li><span class="tick">💾</span><span><strong>Бэкапы.</strong> Вся история поездок живёт в этой базе. Нет бэкапов — нет истории в день, когда умрёт диск.</span></li>
-      <li><span class="tick">🔔</span><span><strong>Уведомления — сделай сам.</strong> Из коробки TeslaMate даёт дашборды, а не push-уведомления. Алерты — это MQTT плюс Node-RED или скрипты. Ещё одна система на поддержке.</span></li>
+      <li><span class="tick" aria-hidden="true">🖥️</span><span><strong>Сервер.</strong> VPS или машина дома, работающая 24/7 — обычно $5–10/мес ещё до первого уведомления.</span></li>
+      <li><span class="tick" aria-hidden="true">🐳</span><span><strong>Docker Compose, PostgreSQL, MQTT.</strong> Установка — вечер, если всё пойдёт гладко. И первая сессия отладки, если нет.</span></li>
+      <li><span class="tick" aria-hidden="true">🔄</span><span><strong>Обновления.</strong> TeslaMate следит за изменениями API Tesla; пропустите обновление — данные перестанут приходить. Кто-то должен читать release notes и мигрировать.</span></li>
+      <li><span class="tick" aria-hidden="true">💾</span><span><strong>Бэкапы.</strong> Вся история поездок живёт в этой базе. Нет бэкапов — нет истории в день, когда умрёт диск.</span></li>
+      <li><span class="tick" aria-hidden="true">🔔</span><span><strong>Уведомления — сделай сам.</strong> Из коробки TeslaMate даёт дашборды, а не push-уведомления. Алерты — это MQTT плюс Node-RED или скрипты. Ещё одна система на поддержке.</span></li>
     </ul>
     <p style="margin-top:28px;">Если вам нравится такой тюнинг — честно, ставьте self-hosted. Если нужны просто уведомления — именно эту часть мы и превратили в продукт.</p>
   </div>
@@ -460,14 +463,14 @@
     <h2>Self-hosted TeslaMate против WattsonBot</h2>
     <div class="cmp-wrap">
       <table class="cmp-table">
-        <thead><tr><th></th><th>Self-hosted TeslaMate</th><th>WattsonBot</th></tr></thead>
+        <thead><tr><th scope="col"></th><th scope="col">Self-hosted TeslaMate</th><th scope="col">WattsonBot</th></tr></thead>
         <tbody>
           <tr><td>До первого алерта</td><td>Вечер на установку + MQTT/Node-RED для уведомлений</td><td>Сразу после привязки машины</td></tr>
           <tr><td>Цена в месяц</td><td>Бесплатный софт + VPS $5–10 + ваше время</td><td>$5, сначала бесплатный триал</td></tr>
           <tr><td>Обслуживание</td><td>Обновления, миграции, бэкапы, аптайм — всё на вас</td><td>Всё на нас</td></tr>
           <tr><td>Push-уведомления</td><td>Сделай сам: MQTT + Node-RED/скрипты</td><td>9 типов из коробки: зарядка, батарея, шины, поездки, Sentry, незапертая машина</td></tr>
           <tr><td>Куда смотреть</td><td>Grafana-дашборды в браузере</td><td>Telegram-чат, который и так открыт</td></tr>
-          <tr><td>Статистика</td><td>Полный набор Grafana, raw SQL</td><td>16 команд в чате: поездки, графики, месячные отчёты, стоимость</td></tr>
+          <tr><td>Статистика</td><td>Полный набор Grafana, raw SQL</td><td>20+ команд в чате: поездки, графики, месячные отчёты, стоимость</td></tr>
           <tr><td>Данные и контроль</td><td>Всё на вашем железе</td><td>Изолированный приватный инстанс; бот только читает, доступ отзывается в аккаунте Tesla</td></tr>
           <tr><td>Кому подходит</td><td>Энтузиастам, которым нужны дашборды и полный контроль</td><td>Владельцам, которым нужны уведомления, а не DevOps</td></tr>
         </tbody>
@@ -493,29 +496,29 @@
       <div class="step-card">
         <div class="step-num">1</div>
         <div class="step-body">
-          <h4>Откройте бота</h4>
+          <h3>Откройте бота</h3>
           <p>Откройте <a href="https://t.me/WattsonEVBot?start=seo_tm_alt_ru" data-cta="how_step">t.me/WattsonEVBot</a> и нажмите <strong>Start</strong>. Без приложений и форм регистрации.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Привяжите Tesla</h4>
+          <h3>Привяжите Tesla</h3>
           <p>Нажмите «Войти через Tesla» в боте и подтвердите доступ только на чтение на странице Tesla — бот только читает данные, пароль не покидает Tesla. <a href="docs.html#token-faq">Инструкция по подключению</a>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Бесплатный триал, затем $5/мес</h4>
+          <h3>Бесплатный триал, затем $5/мес</h3>
           <p>7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">4</div>
         <div class="step-body">
-          <h4>Уведомления пошли</h4>
-          <p>Зарядка, батарея, шины, итоги поездок со стоимостью — в том же чате, плюс 16 команд для статистики и истории.</p>
+          <h3>Уведомления пошли</h3>
+          <p>Зарядка, батарея, шины, итоги поездок со стоимостью — в том же чате, плюс 20+ команд для статистики и истории.</p>
         </div>
       </div>
     </div>
@@ -527,28 +530,28 @@
     <h2>Честные вопросы.</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <h4>WattsonBot основан на TeslaMate?</h4>
+        <h3>WattsonBot основан на TeslaMate?</h3>
         <p>Да — под капотом работает тот же open-source движок TeslaMate (немодифицированный официальный релиз) в приватном инстансе, выделенном лично вам. Серверы, обновления и бэкапы — на нас. Отдаём должное: без проекта TeslaMate этих данных бы не было.</p>
       </div>
       <div class="faq-item">
-        <h4>Нужен VPS или Docker?</h4>
+        <h3>Нужен VPS или Docker?</h3>
         <p>Нет. Ничего не нужно устанавливать и хостить. Умеете открыть чат в Telegram — умеете пользоваться WattsonBot.</p>
       </div>
       <div class="faq-item">
-        <h4>Бот может управлять машиной или открыть её?</h4>
+        <h3>Бот может управлять машиной или открыть её?</h3>
         <p>Нет. Бот только читает данные и никогда не отправляет машине команд. Доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений.</p>
       </div>
       <div class="faq-item">
-        <h4>Можно потом вернуться на self-hosting?</h4>
+        <h3>Можно потом вернуться на self-hosting?</h3>
         <p>В любой момент. Никакого lock-in: автосписаний нет, доступ отзывается в аккаунте Tesla — и разворачивайте собственный TeslaMate когда угодно.</p>
       </div>
       <div class="faq-item">
-        <h4>Чем это отличается от приложения Tesla?</h4>
+        <h3>Чем это отличается от приложения Tesla?</h3>
         <p>Приложение Tesla показывает состояние, когда вы его открыли. WattsonBot сам присылает то, о чём приложение молчит: прерванная зарядка, низкое давление в шинах, незапертая машина, Sentry Mode, итоги поездок со стоимостью энергии — без необходимости проверять.</p>
       </div>
       <div class="faq-item">
-        <h4>Сколько стоит?</h4>
-        <p>$5/мес за план Solo — одна машина, все уведомления, все 16 команд, статистика и история. Есть бесплатный триал, автосписаний нет: каждый месяц — отдельная оплата в Telegram.</p>
+        <h3>Сколько стоит?</h3>
+        <p>$5/мес за план Solo — одна машина, все уведомления, все команды, статистика и история. Есть бесплатный триал, автосписаний нет: каждый месяц — отдельная оплата в Telegram.</p>
       </div>
     </div>
   </div>
@@ -564,16 +567,18 @@
   </div>
 </div>
 
+</main>
+
 <!-- FOOTER -->
 <footer>
   <div class="foot-inner">
     <div class="foot-top">
       <div>
-        <h4>WattsonBot</h4>
+        <h3>WattsonBot</h3>
         <p>Мониторинг Tesla в Telegram. Независимый проект. Не аффилирован с Tesla, Inc. и проектом TeslaMate.</p>
       </div>
       <div>
-        <h4>Продукт</h4>
+        <h3>Продукт</h3>
         <div>
           <a href="/ru/#features">Возможности</a>
           <a href="/ru/#pricing">Тарифы</a>
@@ -585,7 +590,7 @@
         </div>
       </div>
       <div>
-        <h4>Правовое</h4>
+        <h3>Правовое</h3>
         <div>
           <a href="terms.html">Условия использования</a>
           <a href="privacy.html">Политика конфиденциальности</a>
@@ -593,7 +598,7 @@
         </div>
       </div>
       <div>
-        <h4>Контакты</h4>
+        <h3>Контакты</h3>
         <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
         <a href="https://t.me/WattsonEVBot">@WattsonEVBot</a>
       </div>
@@ -604,12 +609,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-  document.getElementById('lang-en').addEventListener('click', () => { location.href = '../teslamate-alternative.html'; });
-
-  // Named CTA click tracking (distinct from the generic GA4 "click" auto-event)
-</script>
 
 </body>
 </html>

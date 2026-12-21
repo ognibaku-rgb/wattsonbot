@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f8fa">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -114,7 +115,7 @@
     gap: 40px; padding-bottom: 40px;
     border-bottom: 1px solid rgba(0,0,0,.08);
   }
-  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top h3, .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
   .foot-top a { display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0; }
   .foot-top a:hover { color: var(--ink); }
   .foot-top p { margin: 8px 0 0; max-width: 36ch; }
@@ -133,28 +134,30 @@
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css">
+<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
 
 </head>
 <body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
 
-<nav class="nav">
+<nav class="nav" aria-label="Основная навигация">
   <div class="nav-inner">
     <a href="/ru/" class="nav-brand">
-      <div class="nav-logo"><img src="../logo.jpg" alt="WattsonBot" /></div>
-      WattsonBot
+      <div class="nav-logo"><img src="../logo.jpg" width="28" height="28" alt="WattsonBot" /></div>
+      <span translate="no">WattsonBot</span>
     </a>
     <div class="nav-right">
       <a href="/ru/" class="nav-home">← Главная</a>
-      <div class="lang">
-        <button id="lang-en">EN</button>
-        <span>·</span>
-        <button class="on" id="lang-ru">RU</button>
+      <div class="lang" aria-label="Язык">
+        <a id="lang-en" href="../refund.html" hreflang="en">EN</a>
+        <span aria-hidden="true">·</span>
+        <a class="on" id="lang-ru" href="refund.html" hreflang="ru" aria-current="page">RU</a>
       </div>
     </div>
   </div>
 </nav>
 
+<main id="main">
 <div class="page-hero">
   <div class="eyebrow">Юридическая информация</div>
   <h1>Политика возврата средств</h1>
@@ -185,15 +188,17 @@
 
 </div>
 
+</main>
+
 <footer>
   <div class="foot-inner">
     <div class="foot-top">
       <div>
-        <h4>WattsonBot</h4>
+        <h3>WattsonBot</h3>
         <p>Мониторинг Tesla через Telegram. Независимый проект, создан владельцем. Не аффилирован с Tesla, Inc.</p>
       </div>
       <div>
-        <h4>Продукт</h4>
+        <h3>Продукт</h3>
         <div>
           <a href="/ru/#features">Возможности</a>
           <a href="/ru/#pricing">Тарифы</a>
@@ -201,7 +206,7 @@
         </div>
       </div>
       <div>
-        <h4>Юридическая информация</h4>
+        <h3>Юридическая информация</h3>
         <div>
           <a href="terms.html">Условия использования</a>
           <a href="privacy.html">Политика конфиденциальности</a>
@@ -209,7 +214,7 @@
         </div>
       </div>
       <div>
-        <h4>Контакты</h4>
+        <h3>Контакты</h3>
         <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
         <a href="https://t.me/WattsonEVBot">@WattsonEVBot</a>
       </div>
@@ -221,8 +226,5 @@
   </div>
 </footer>
 
-<script>
-  document.getElementById('lang-en').addEventListener('click', () => { location.href = '../refund.html'; });
-</script>
 </body>
 </html>

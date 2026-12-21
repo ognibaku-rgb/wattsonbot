@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f8fa">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -178,7 +179,7 @@
     font-size: 18px; font-weight: 600; letter-spacing: -0.015em;
     margin: 40px 0 10px; color: var(--ink);
   }
-  .doc-section h3:first-of-type { margin-top: 32px; }
+  .doc-section > h3:first-of-type { margin-top: 32px; }
 
   /* ── STEPS ── */
   .steps { display: flex; flex-direction: column; gap: 2px; margin-top: 8px; }
@@ -197,7 +198,7 @@
     font-size: 13px; font-weight: 700;
     margin-top: 2px;
   }
-  .step-body h4 {
+  .step-body h3 {
     font-size: 16px; font-weight: 600; letter-spacing: -0.01em;
     margin: 0 0 5px; color: var(--ink);
   }
@@ -208,9 +209,9 @@
   .step-body a:hover { text-decoration: underline; }
 
   /* ── COMMANDS TABLE ── */
+  .table-wrap { overflow-x: auto; margin-top: 8px; }
   .cmd-table {
     width: 100%; border-collapse: collapse;
-    margin-top: 8px;
     font-size: 15px;
   }
   .cmd-table th {
@@ -247,7 +248,7 @@
     padding: 20px 22px;
   }
   .alert-icon { font-size: 22px; flex-shrink: 0; width: 32px; text-align: center; margin-top: 1px; }
-  .alert-body h4 {
+  .alert-body h3 {
     font-size: 15px; font-weight: 600; letter-spacing: -0.01em;
     margin: 0 0 4px; color: var(--ink);
   }
@@ -260,7 +261,7 @@
     border-bottom: 1px solid var(--line);
   }
   .setting-item:last-child { border-bottom: none; }
-  .setting-item h4 {
+  .setting-item h3 {
     font-size: 15px; font-weight: 600; letter-spacing: -0.01em;
     margin: 0 0 5px; color: var(--ink);
   }
@@ -315,7 +316,7 @@
     border-bottom: 1px solid var(--line);
   }
   .faq-item:last-child { border-bottom: none; }
-  .faq-item h4 {
+  .faq-item h3 {
     font-size: 17px; font-weight: 600; letter-spacing: -0.015em;
     margin: 0 0 8px; color: var(--ink); line-height: 1.3;
   }
@@ -339,7 +340,7 @@
     gap: 40px; padding-bottom: 40px;
     border-bottom: 1px solid rgba(0,0,0,.08);
   }
-  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top h3, .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
   .foot-top a {
     display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0;
   }
@@ -365,38 +366,42 @@
     .nav-home { display: none; }
     .foot-top { grid-template-columns: 1fr; }
     .foot-bottom { flex-direction: column; gap: 6px; }
-    .cmd-table { font-size: 12px; }
+    .table-wrap { overflow-x: auto; }
+  .cmd-table { font-size: 12px; }
     .cmd-table td:first-child { width: 130px; }
   }
 
+  /* two sticky bars here; "html" outranks the 72px default in tokens.v1.css, which loads later */
+  html .doc-section[id], html h3[id], html .faq-item[id] { scroll-margin-top: 120px; }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css">
+<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
 
 </head>
 <body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
 
 <!-- NAV -->
-<nav class="nav">
+<nav class="nav" aria-label="Основная навигация">
   <div class="nav-inner">
     <a href="/ru/" class="nav-brand">
-      <div class="nav-logo"><img src="../logo.jpg" alt="WattsonBot" /></div>
-      WattsonBot
+      <div class="nav-logo"><img src="../logo.jpg" width="28" height="28" alt="WattsonBot" /></div>
+      <span translate="no">WattsonBot</span>
     </a>
     <div class="nav-right">
       <a href="/ru/" class="nav-home">← Главная</a>
-      <div class="lang">
-        <button id="lang-en">EN</button>
-        <span>·</span>
-        <button class="on" id="lang-ru">RU</button>
+      <div class="lang" aria-label="Язык">
+        <a id="lang-en" href="../docs.html" hreflang="en">EN</a>
+        <span aria-hidden="true">·</span>
+        <a class="on" id="lang-ru" href="docs.html" hreflang="ru" aria-current="page">RU</a>
       </div>
     </div>
   </div>
 </nav>
 
 <!-- ANCHOR NAV -->
-<nav class="anchor-nav">
+<nav class="anchor-nav" aria-label="Разделы документации">
   <div class="anchor-nav-inner">
     <a href="#start">Начало работы</a>
     <a href="#commands">Команды</a>
@@ -408,6 +413,7 @@
   </div>
 </nav>
 
+<main id="main">
 <!-- HERO -->
 <div class="page-hero">
   <div class="eyebrow">Руководство пользователя</div>
@@ -427,35 +433,35 @@
       <div class="step-card">
         <div class="step-num">1</div>
         <div class="step-body">
-          <h4>Откройте бота</h4>
+          <h3>Откройте бота</h3>
           <p>Найдите <strong>@WattsonEVBot</strong> в Telegram или откройте <a href="https://t.me/WattsonEVBot?start=lp_docs_ru">t.me/WattsonEVBot</a>. Нажмите <strong>Старт</strong>.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Создайте аккаунт</h4>
+          <h3>Создайте аккаунт</h3>
           <p>Выберите язык и примите Условия и Политику конфиденциальности. Это создаёт аккаунт WattsonBot до любого подключения к Tesla.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Войдите через Tesla</h4>
+          <h3>Войдите через Tesla</h3>
           <p>Нажмите <strong>«Войти через Tesla»</strong>, войдите на официальной странице Tesla и подтвердите доступ только на чтение. Затем выберите машину в чате и подтвердите, что вы её владелец или у вас есть разрешение владельца.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">4</div>
         <div class="step-body">
-          <h4>Дождитесь первых данных</h4>
+          <h3>Дождитесь первых данных</h3>
           <p>Машине может понадобиться проснуться и выйти на связь. Если Tesla попросит добавить виртуальный ключ WattsonBot, бот пришлёт ссылку. Подробнее: <a href="#token">как подключить Tesla</a> ниже.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">5</div>
         <div class="step-body">
-          <h4>Бесплатный пробный период, затем $5/месяц</h4>
+          <h3>Бесплатный пробный период, затем $5/месяц</h3>
           <p>Бот подтвердит, когда машина пришлёт первые данные, и с этого момента идёт 7-дневный пробный период. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний. Управляйте машиной запросами с клавиатуры или командами в любой момент.</p>
         </div>
       </div>
@@ -470,8 +476,9 @@
     <div class="section-eyebrow">02 / Справочник</div>
     <h2>Команды</h2>
     <p>Все команды доступны через клавиатуру или вводом с префиксом <code>/</code>.</p>
-    <table class="cmd-table">
-      <thead><tr><th>Команда</th><th>Что показывает</th></tr></thead>
+    <div class="table-wrap"><table class="cmd-table">
+      <caption class="sr-only">Справочник команд бота</caption>
+      <thead><tr><th scope="col">Команда</th><th scope="col">Что показывает</th></tr></thead>
       <tbody>
         <tr><td>🔋 /battery</td><td>Заряд %, запас хода, состояние зарядки, температуры</td></tr>
         <tr><td>🛞 /tpms</td><td>Давление в каждой шине с индикатором тревоги</td></tr>
@@ -491,10 +498,11 @@
         <tr><td>🟢 /live</td><td>Открыть дашборд Mini App (Сейчас, Поездки, Зарядки, Тренды)</td></tr>
         <tr><td>🧮 /calc</td><td>Калькулятор зарядки, например <code>/calc 32 80</code> — с 32% до 80%, по вашей собственной истории зарядок</td></tr>
         <tr><td>📄 /report</td><td>HTML-отчёт по поездке или за последние 30 дней</td></tr>
+        <tr><td>📤 /export</td><td>Поездки и зарядки в файлах CSV для Excel за выбранный период</td></tr>
         <tr><td>🔬 /profiler</td><td>Снимок всех сигналов, которые отправляет машина, по разделам</td></tr>
         <tr><td>💳 /billing</td><td>Текущий план, срок, ссылка на управление подпиской</td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 
   <!-- MINI APP -->
@@ -502,15 +510,16 @@
     <div class="section-eyebrow">Дашборд</div>
     <h2>Mini App</h2>
     <p>Живой дашборд, который открывается прямо в Telegram — без отдельного приложения и без нового входа. Откройте его кнопкой <strong>Live</strong> рядом с полем ввода или командой <code>/live</code>. У карточек поездок и зарядок в чате есть кнопка, которая открывает нужную страницу.</p>
-    <table class="cmd-table">
-      <thead><tr><th>Вкладка</th><th>Что показывает</th></tr></thead>
+    <div class="table-wrap"><table class="cmd-table">
+      <caption class="sr-only">Вкладки Mini App</caption>
+      <thead><tr><th scope="col">Вкладка</th><th scope="col">Что показывает</th></tr></thead>
       <tbody>
         <tr><td>Сейчас</td><td>Скорость, заряд, запас хода, мощность и температуры в реальном времени в поездке и на зарядке</td></tr>
         <tr><td>Поездки</td><td>Поездки с расстоянием и расходом энергии, карта маршрута и подробности по каждой поездке</td></tr>
         <tr><td>Зарядки</td><td>Домашние зарядки и Supercharger: сколько добавлено, кривая мощности и стоимость</td></tr>
         <tr><td>Тренды</td><td>Здоровье батареи (реальная ёмкость и износ относительно заводской, по месяцам), эффективность и привычки зарядки</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <p><strong>Периоды.</strong> На вкладках «Поездки» и «Зарядки» есть переключатель <em>Сегодня / Неделя / Месяц</em>. Месяц — календарный, с 1-го числа.</p>
     <p><strong>Графики.</strong> Удерживайте палец на графике (около полсекунды), чтобы закрепить подсказку, проведите вбок, чтобы двигать её, и удерживайте снова, чтобы убрать. Пока открыта вкладка «Сейчас», она старается не давать экрану гаснуть.</p>
     <p><strong>Здоровье батареи.</strong> Оценивается по истории ваших зарядок. Показывается в <code>/stats</code> и на вкладке «Тренды», когда накоплено достаточно сессий.</p>
@@ -523,65 +532,65 @@
     <p>Отправляются автоматически. Каждое можно отключить в 🔔 /alerts.</p>
     <div class="alert-grid">
       <div class="alert-card">
-        <div class="alert-icon">🚗</div>
+        <div class="alert-icon" aria-hidden="true">🚗</div>
         <div class="alert-body">
-          <h4>Поездка началась</h4>
+          <h3>Поездка началась</h3>
           <p>Когда машина начинает движение (смещение &gt;300 м или скорость &gt;30 км/ч).</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🏁</div>
+        <div class="alert-icon" aria-hidden="true">🏁</div>
         <div class="alert-body">
-          <h4>Поездка завершена</h4>
+          <h3>Поездка завершена</h3>
           <p>После парковки и блокировки. Включает км, время, расход и стоимость.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">⚡</div>
+        <div class="alert-icon" aria-hidden="true">⚡</div>
         <div class="alert-body">
-          <h4>Зарядка началась</h4>
+          <h3>Зарядка началась</h3>
           <p>Через ~35 сек после подключения кабеля. Задержка исключает ложные срабатывания.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">✅</div>
+        <div class="alert-icon" aria-hidden="true">✅</div>
         <div class="alert-body">
-          <h4>Зарядка завершена</h4>
+          <h3>Зарядка завершена</h3>
           <p>При достижении лимита или полного заряда. Включает кВт·ч и стоимость.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">⚠️</div>
+        <div class="alert-icon" aria-hidden="true">⚠️</div>
         <div class="alert-body">
-          <h4>Зарядка прервана</h4>
+          <h3>Зарядка прервана</h3>
           <p>Зарядка остановлена до лимита без ручного отключения кабеля.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🔋</div>
+        <div class="alert-icon" aria-hidden="true">🔋</div>
         <div class="alert-body">
-          <h4>Низкий заряд</h4>
+          <h3>Низкий заряд</h3>
           <p>Ниже настроенного порога (по умолчанию 20%). Кулдаун: 1 час.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🛞</div>
+        <div class="alert-icon" aria-hidden="true">🛞</div>
         <div class="alert-body">
-          <h4>TPMS тревога</h4>
+          <h3>TPMS тревога</h3>
           <p>Давление в шине ниже минимума. Кулдаун: 30 минут.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🛡️</div>
+        <div class="alert-icon" aria-hidden="true">🛡️</div>
         <div class="alert-body">
-          <h4>Sentry Mode</h4>
+          <h3>Sentry Mode</h3>
           <p>При включении или отключении режима охраны. Удобно для подтверждения активации на парковке.</p>
         </div>
       </div>
       <div class="alert-card">
-        <div class="alert-icon">🔓</div>
+        <div class="alert-icon" aria-hidden="true">🔓</div>
         <div class="alert-body">
-          <h4>Машина не заперта</h4>
+          <h3>Машина не заперта</h3>
           <p>Отправляется через 5 минут после разблокировки, если машина не едет. Повторяется каждые 15 минут до блокировки.</p>
         </div>
       </div>
@@ -595,36 +604,36 @@
     <p>Откройте ⚙️ /settings с клавиатуры для изменения параметров.</p>
     <div class="setting-list">
       <div class="setting-item">
-        <h4>🌐 Язык</h4>
+        <h3>🌐 Язык</h3>
         <p>Переключение между Русским 🇷🇺 и Английским 🇬🇧. Все сообщения бота обновляются сразу.</p>
       </div>
       <div class="setting-item">
-        <h4>💱 Валюта</h4>
+        <h3>💱 Валюта</h3>
         <p>Расчёты стоимости зарядки используют выбранную валюту: AZN, USD, EUR, RUB, GEL, GBP, TRY, KZT.</p>
       </div>
       <div class="setting-item">
-        <h4>⚡ Тариф на электричество</h4>
+        <h3>⚡ Тариф на электричество</h3>
         <p><strong>Единый</strong> — одна цена за кВт·ч. Нажмите кнопку с ценой для изменения.<br/>
         <strong>День/Ночь (TOU)</strong> — разные цены для дневного и ночного времени. Задайте дневную/ночную цену и часы начала периодов.</p>
       </div>
       <div class="setting-item">
-        <h4>🔌 AC / DC цены зарядки</h4>
+        <h3>🔌 AC / DC цены зарядки</h3>
         <p>Отдельные цены для домашней (AC) и быстрой (DC) зарядки. Когда заданы, используются вместо основного тарифа для этих типов сессий.</p>
       </div>
       <div class="setting-item">
-        <h4>🔋 Порог низкого заряда</h4>
+        <h3>🔋 Порог низкого заряда</h3>
         <p>Уровень заряда (5–50%), при достижении которого приходит уведомление. По умолчанию: 20%.</p>
       </div>
       <div class="setting-item">
-        <h4>🛞 Минимальное давление шин</h4>
+        <h3>🛞 Минимальное давление шин</h3>
         <p>TPMS-уведомление при давлении ниже этого значения (1.5–4.0 бар). По умолчанию: 2.55 бар.</p>
       </div>
       <div class="setting-item">
-        <h4>🌍 Часовой пояс</h4>
+        <h3>🌍 Часовой пояс</h3>
         <p>Часовой пояс для суточной/недельной/месячной статистики и часов тарифа День/Ночь. Откройте ⚙️ /settings и нажмите кнопку часового пояса для выбора из списка.</p>
       </div>
       <div class="setting-item">
-        <h4>Ввод значений текстом</h4>
+        <h3>Ввод значений текстом</h3>
         <p>Кнопки ▲/▼ в меню настроек, или команды текстом:</p>
         <p>
           <code>price 0.13</code> — единый тариф<br/>
@@ -652,7 +661,7 @@
         <div class="plan-price"><sup>$</sup>5<span>/мес</span></div>
         <ul class="plan-features">
           <li>✅ Все уведомления</li>
-          <li>✅ Все 16 команд</li>
+          <li>✅ Все команды</li>
           <li>✅ Статистика, графики, история</li>
           <li>✅ Один автомобиль</li>
         </ul>
@@ -669,11 +678,11 @@
     <h3>Управление подпиской</h3>
     <div class="setting-list">
       <div class="setting-item">
-        <h4>Просмотр плана и срока</h4>
+        <h3>Просмотр плана и срока</h3>
         <p>Используйте 💳 /billing для просмотра текущего плана и даты окончания.</p>
       </div>
       <div class="setting-item">
-        <h4>Отмена</h4>
+        <h3>Отмена</h3>
         <p>Автосписаний нет, отменять нечего: если не оплатить следующий месяц, доступ закончится по окончании текущего периода. Статус — командой /billing.</p>
       </div>
     </div>
@@ -685,11 +694,11 @@
     <h2>FAQ</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <h4>Почему бот не отвечает на команды?</h4>
+        <h3>Почему бот не отвечает на команды?</h3>
         <p>Проверьте ℹ️ /status — подключён ли MQTT. Если нет, нажмите 🔄 /reconnect. Если не помогает — напишите в <a href="mailto:wattsonevbot@gmail.com">поддержку</a>.</p>
       </div>
       <div class="faq-item" id="token-faq">
-        <h4>Как подключить Tesla?</h4>
+        <h3>Как подключить Tesla?</h3>
         <p>WattsonBot использует официальный вход Tesla (Fleet API). Вы входите на странице Tesla, поэтому пароль нам не передаётся, и подтверждаете доступ только на чтение данных автомобиля и местоположения. Бот никогда не просит разрешений на управление машиной.</p>
         <ol>
           <li>Откройте @WattsonEVBot и нажмите <strong>«Войти через Tesla»</strong></li>
@@ -702,36 +711,37 @@
         <p>Доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений. Не получается? Напишите /support в чате с ботом.</p>
       </div>
       <div class="faq-item">
-        <h4>Как изменить план?</h4>
+        <h3>Как изменить план?</h3>
         <p>Используйте 💳 /billing — статус подписки и продление; автосписаний нет.</p>
       </div>
       <div class="faq-item">
-        <h4>Почему пришло ложное уведомление о поездке?</h4>
+        <h3>Почему пришло ложное уведомление о поездке?</h3>
         <p>Перемещения менее 300 м отфильтровываются. Если ложные уведомления продолжаются — <a href="mailto:wattsonevbot@gmail.com">напишите нам</a>.</p>
       </div>
       <div class="faq-item">
-        <h4>Данные не обновляются.</h4>
+        <h3>Данные не обновляются.</h3>
         <p>Нажмите 🔄 /reconnect. Если машина спит, данные обновятся только при пробуждении — попробуйте открыть приложение Tesla.</p>
       </div>
       <div class="faq-item">
-        <h4>Хранится ли мой пароль Tesla?</h4>
+        <h3>Хранится ли мой пароль Tesla?</h3>
         <p>Нет. Вы входите на официальной странице Tesla, поэтому пароль нам никогда не передаётся. Доступ WattsonBot можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений.</p>
       </div>
     </div>
   </div>
 
 </div><!-- /doc-body -->
+</main>
 
 <!-- FOOTER -->
 <footer>
   <div class="foot-inner">
     <div class="foot-top">
       <div>
-        <h4>WattsonBot</h4>
+        <h3 translate="no">WattsonBot</h3>
         <p>Мониторинг Tesla через Telegram. Независимый проект, создан владельцем. Не аффилирован с Tesla, Inc.</p>
       </div>
       <div>
-        <h4>Продукт</h4>
+        <h3>Продукт</h3>
         <div>
           <a href="/ru/#features">Возможности</a>
           <a href="/ru/#pricing">Тарифы</a>
@@ -744,7 +754,7 @@
         </div>
       </div>
       <div>
-        <h4>Юридическая информация</h4>
+        <h3>Юридическая информация</h3>
         <div>
           <a href="terms.html">Условия использования</a>
           <a href="privacy.html">Политика конфиденциальности</a>
@@ -752,7 +762,7 @@
         </div>
       </div>
       <div>
-        <h4>Контакты</h4>
+        <h3>Контакты</h3>
         <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
         <a href="https://t.me/WattsonEVBot?start=lp_docs_ru">@WattsonEVBot</a>
       </div>
@@ -765,8 +775,6 @@
 </footer>
 
 <script>
-  document.getElementById('lang-en').addEventListener('click', () => { location.href = '../docs.html'; });
-
   // highlight active anchor-nav link on scroll
   const sections = document.querySelectorAll('.doc-section[id]');
   const links = document.querySelectorAll('.anchor-nav-inner a');

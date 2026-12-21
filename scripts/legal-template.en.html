@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f8fa">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -111,7 +112,7 @@
     gap: 40px; padding-bottom: 40px;
     border-bottom: 1px solid rgba(0,0,0,.08);
   }
-  .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
+  .foot-top h3, .foot-top h4 { font-size: 12px; color: var(--ink); margin: 0 0 14px; font-weight: 600; }
   .foot-top a { display: block; color: var(--ink-mute); text-decoration: none; padding: 4px 0; }
   .foot-top a:hover { color: var(--ink); }
   .foot-top p { margin: 8px 0 0; max-width: 36ch; }
@@ -128,27 +129,31 @@
     .foot-bottom { flex-direction: column; gap: 6px; }
   }
 </style>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
 
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<nav class="nav">
+<nav class="nav" aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="nav-brand">
-      <div class="nav-logo"><img src="logo.jpg" alt="WattsonBot" /></div>
-      WattsonBot
+      <div class="nav-logo"><img src="logo.jpg" width="28" height="28" alt="WattsonBot" /></div>
+      <span translate="no">WattsonBot</span>
     </a>
     <div class="nav-right">
       <a href="/" class="nav-home">← Home</a>
-      <div class="lang">
-        <button class="on" id="lang-en">EN</button>
-        <span>·</span>
-        <button id="lang-ru">RU</button>
+      <div class="lang" aria-label="Language">
+        <a class="on" id="lang-en" href="privacy.html" hreflang="en" aria-current="page">EN</a>
+        <span aria-hidden="true">·</span>
+        <a id="lang-ru" href="ru/privacy.html" hreflang="ru">RU</a>
       </div>
     </div>
   </div>
 </nav>
 
+<main id="main">
 <div class="page-hero">
   <div class="eyebrow">Legal</div>
   <h1>Privacy Policy</h1>
@@ -157,15 +162,17 @@
 
 <div class="doc-body"></div>
 
+</main>
+
 <footer>
   <div class="foot-inner">
     <div class="foot-top">
       <div>
-        <h4>WattsonBot</h4>
+        <h3>WattsonBot</h3>
         <p>Tesla monitoring delivered through Telegram. Independent, owner-built. Not affiliated with Tesla, Inc.</p>
       </div>
       <div>
-        <h4>Product</h4>
+        <h3>Product</h3>
         <div>
           <a href="index.html#features">Features</a>
           <a href="index.html#pricing">Pricing</a>
@@ -173,7 +180,7 @@
         </div>
       </div>
       <div>
-        <h4>Legal</h4>
+        <h3>Legal</h3>
         <div>
           <a href="terms.html">Terms of Use</a>
           <a href="privacy.html">Privacy Policy</a>
@@ -181,7 +188,7 @@
         </div>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h3>Contact</h3>
         <a href="mailto:wattsonevbot@gmail.com">wattsonevbot@gmail.com</a>
         <a href="https://t.me/WattsonEVBot">@WattsonEVBot</a>
       </div>
