@@ -903,11 +903,11 @@ Battery: 78% · 320 km range</div>
       if (I18N[lang] && I18N[lang][key]) el.innerHTML = I18N[lang][key];
     });
     document.querySelectorAll('img[data-shot]').forEach(img => { img.src = '/assets/miniapp/' + lang + '-' + img.dataset.shot + '.webp'; });
-    var enEl = document.getElementById('lang-en'), ruEl = document.getElementById('lang-ru');
-    enEl.classList.toggle('on', lang === 'en');
-    ruEl.classList.toggle('on', lang === 'ru');
-    if (lang === 'en') { enEl.setAttribute('aria-current', 'page'); ruEl.removeAttribute('aria-current'); }
-    else { ruEl.setAttribute('aria-current', 'page'); enEl.removeAttribute('aria-current'); }
+    document.querySelectorAll('.lang a, .foot-lang a').forEach(function (a) {
+      var on = a.hreflang === lang;
+      a.classList.toggle('on', on);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
     document.documentElement.lang = lang;
     try { sessionStorage.setItem('wattson-lang', lang); } catch {}
     document.querySelectorAll('a[href]').forEach(function(a) {
@@ -918,6 +918,10 @@ Battery: 78% · 320 km range</div>
       }
     });
   }
+  // "/" follows the language remembered for this tab, so the EN links must reset it before they navigate
+  document.querySelectorAll('.lang a[hreflang="en"], .foot-lang a[hreflang="en"]').forEach(function (a) {
+    a.addEventListener('click', function () { try { sessionStorage.setItem('wattson-lang', 'en'); } catch {} });
+  });
   try {
     var urlLang = new URLSearchParams(location.search).get('lang');
     if (urlLang === 'ru' || urlLang === 'en') { setLang(urlLang); }

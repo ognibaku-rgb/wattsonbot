@@ -210,7 +210,7 @@
   }
   /* ?embed=1: only the map card, for the iframe on the home page */
   html.embed { --accent: #0369a1; --accent-hover: #075985; }
-  html.embed body > *:not(.replay-wrap):not(script) { display: none; }
+  html.embed body > *:not(main):not(script), html.embed main > *:not(.replay-wrap) { display: none; }
   html.embed .replay-wrap { max-width: none; padding: 0; }
   html.embed .replay-card { border: 0; border-radius: 0; margin: 0; }
 </style>

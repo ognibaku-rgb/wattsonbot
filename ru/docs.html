@@ -179,7 +179,7 @@
     font-size: 18px; font-weight: 600; letter-spacing: -0.015em;
     margin: 40px 0 10px; color: var(--ink);
   }
-  .doc-section h3:first-of-type { margin-top: 32px; }
+  .doc-section > h3:first-of-type { margin-top: 32px; }
 
   /* ── STEPS ── */
   .steps { display: flex; flex-direction: column; gap: 2px; margin-top: 8px; }
@@ -209,10 +209,9 @@
   .step-body a:hover { text-decoration: underline; }
 
   /* ── COMMANDS TABLE ── */
-  .table-wrap { overflow-x: auto; }
+  .table-wrap { overflow-x: auto; margin-top: 8px; }
   .cmd-table {
     width: 100%; border-collapse: collapse;
-    margin-top: 8px;
     font-size: 15px;
   }
   .cmd-table th {
@@ -372,7 +371,8 @@
     .cmd-table td:first-child { width: 130px; }
   }
 
-  .doc-section[id], h3[id], .faq-item[id] { scroll-margin-top: 120px; }
+  /* two sticky bars here; "html" outranks the 72px default in tokens.v1.css, which loads later */
+  html .doc-section[id], html h3[id], html .faq-item[id] { scroll-margin-top: 120px; }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
@@ -498,6 +498,7 @@
         <tr><td>🟢 /live</td><td>Открыть дашборд Mini App (Сейчас, Поездки, Зарядки, Тренды)</td></tr>
         <tr><td>🧮 /calc</td><td>Калькулятор зарядки, например <code>/calc 32 80</code> — с 32% до 80%, по вашей собственной истории зарядок</td></tr>
         <tr><td>📄 /report</td><td>HTML-отчёт по поездке или за последние 30 дней</td></tr>
+        <tr><td>📤 /export</td><td>Поездки и зарядки в файлах CSV для Excel за выбранный период</td></tr>
         <tr><td>🔬 /profiler</td><td>Снимок всех сигналов, которые отправляет машина, по разделам</td></tr>
         <tr><td>💳 /billing</td><td>Текущий план, срок, ссылка на управление подпиской</td></tr>
       </tbody>
@@ -660,7 +661,7 @@
         <div class="plan-price"><sup>$</sup>5<span>/мес</span></div>
         <ul class="plan-features">
           <li>✅ Все уведомления</li>
-          <li>✅ Все 20 команд</li>
+          <li>✅ Все команды</li>
           <li>✅ Статистика, графики, история</li>
           <li>✅ Один автомобиль</li>
         </ul>

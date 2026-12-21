@@ -179,7 +179,7 @@
     font-size: 18px; font-weight: 600; letter-spacing: -0.015em;
     margin: 40px 0 10px; color: var(--ink);
   }
-  .doc-section h3:first-of-type { margin-top: 32px; }
+  .doc-section > h3:first-of-type { margin-top: 32px; }
 
   /* ── STEPS ── */
   .steps { display: flex; flex-direction: column; gap: 2px; margin-top: 8px; }
@@ -209,10 +209,9 @@
   .step-body a:hover { text-decoration: underline; }
 
   /* ── COMMANDS TABLE ── */
-  .table-wrap { overflow-x: auto; }
+  .table-wrap { overflow-x: auto; margin-top: 8px; }
   .cmd-table {
     width: 100%; border-collapse: collapse;
-    margin-top: 8px;
     font-size: 15px;
   }
   .cmd-table th {
@@ -372,7 +371,8 @@
     .cmd-table td:first-child { width: 130px; }
   }
 
-  .doc-section[id], h3[id], .faq-item[id] { scroll-margin-top: 120px; }
+  /* two sticky bars here; "html" outranks the 72px default in tokens.v1.css, which loads later */
+  html .doc-section[id], html h3[id], html .faq-item[id] { scroll-margin-top: 120px; }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
@@ -497,6 +497,7 @@
         <tr><td>🟢 /live</td><td>Open the Mini App dashboard (Now, Drives, Charges, Trends)</td></tr>
         <tr><td>🧮 /calc</td><td>Charge-time calculator, e.g. <code>/calc 32 80</code> for 32% → 80%, based on your own charging history</td></tr>
         <tr><td>📄 /report</td><td>HTML report for a trip or for the last 30 days</td></tr>
+        <tr><td>📤 /export</td><td>Drives and charges as CSV files for Excel, for a chosen period</td></tr>
         <tr><td>🔬 /profiler</td><td>Snapshot of every signal the car is sending, by section</td></tr>
         <tr><td>💳 /billing</td><td>Current plan, expiry date, and link to manage subscription</td></tr>
       </tbody>
@@ -659,7 +660,7 @@
         <div class="plan-price"><sup>$</sup>5<span>/mo</span></div>
         <ul class="plan-features">
           <li>✅ All alerts</li>
-          <li>✅ All 20 commands</li>
+          <li>✅ All commands</li>
           <li>✅ Stats, charts, history</li>
           <li>✅ Single vehicle</li>
         </ul>
