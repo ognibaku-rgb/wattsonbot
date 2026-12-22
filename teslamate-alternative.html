@@ -55,7 +55,7 @@
       "name": "Is WattsonBot based on TeslaMate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — under the hood it runs the same open-source TeslaMate engine (an unmodified official release) in a private instance dedicated to you. We maintain the servers, updates and backups. Credit where due: the TeslaMate project is what makes this data possible."
+        "text": "No. WattsonBot runs its own data engine: the car sends data through Tesla's official Fleet Telemetry, and we turn it into alerts, trips and charging history. There is no TeslaMate instance behind it. Your data is kept in a shared telemetry database with access separated per car. We maintain the servers, updates and backups. TeslaMate is a separate open-source project."
       }
     },
     {
@@ -424,12 +424,13 @@
 <!-- HERO -->
 <header class="page-hero">
   <div class="eyebrow">TeslaMate Alternative</div>
-  <h1>TeslaMate, minus<br/>the server.</h1>
+  <h1>A TeslaMate alternative<br/>without the server.</h1>
   <p>All the Tesla alerts you'd set up TeslaMate for — charging, battery, tyres, drives — delivered in Telegram and hosted for you.</p>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=seo_tm_alt" class="btn btn-primary" data-cta="hero">Start in Telegram</a>
     <a href="#compare" class="btn btn-link">See the comparison</a>
   </div>
+  <p class="limits-note" style="margin:14px auto 0;font-size:12px;line-height:1.5;color:var(--ink-faint);">Ages 16+ · not for residents of the EU, EEA, UK or Switzerland · <a style="color:inherit;text-decoration:underline;" href="/#limits">full list</a></p>
 </header>
 
 <!-- CONTENT -->
@@ -438,7 +439,7 @@
   <!-- SHORT ANSWER -->
   <div class="doc-section" id="answer">
     <h2>Do I need my own TeslaMate?</h2>
-    <p class="doc-lead"><strong>No.</strong> WattsonBot runs its own isolated TeslaMate instance for you, so you need no server, Docker or backups. You connect your Tesla with Tesla's official sign-in and get alerts and stats in Telegram. Self-host TeslaMate instead if you want full Grafana dashboards and control of the data on your own hardware.</p>
+    <p class="doc-lead"><strong>No.</strong> WattsonBot is a hosted service with its own data engine, so you need no TeslaMate, server, Docker or backups. You connect your Tesla with Tesla's official sign-in and get alerts and stats in Telegram. Self-host TeslaMate instead if you want full Grafana dashboards and control of the data on your own hardware.</p>
   </div>
 
   <!-- THE TRADE-OFF -->
@@ -470,7 +471,7 @@
           <tr><td>Push alerts</td><td>DIY via MQTT + Node-RED/scripts</td><td>9 alert types built in: charging, battery, TPMS, drives, Sentry, left-unlocked</td></tr>
           <tr><td>Where you look</td><td>Grafana dashboards in a browser</td><td>Telegram chat you already have open</td></tr>
           <tr><td>Stats &amp; history</td><td>Full Grafana suite, raw SQL access</td><td>20+ chat commands: trips, charts, monthly reports, costs</td></tr>
-          <tr><td>Data &amp; control</td><td>Everything on your hardware</td><td>Isolated private instance; read-only bot, access revoked in your Tesla account</td></tr>
+          <tr><td>Data &amp; control</td><td>Everything on your hardware</td><td>Stored on our servers, access separated per car; read-only bot, access revoked in your Tesla account</td></tr>
           <tr><td>Best for</td><td>Tinkerers who want dashboards and full ownership</td><td>Owners who want the alerts, not the ops</td></tr>
         </tbody>
       </table>
@@ -489,8 +490,8 @@
   <!-- HOW IT WORKS -->
   <div class="doc-section" id="how">
     <div class="section-eyebrow">03 / Under the hood</div>
-    <h2>The same engine. Zero ops.</h2>
-    <p>WattsonBot isn't a TeslaMate clone — it runs the real thing. Every subscriber gets a <strong>private, isolated instance of the open-source TeslaMate engine</strong> (unmodified official release) with its own database and MQTT broker, plus our notification bot on top. We keep it updated, backed up and running; you get the output in Telegram.</p>
+    <h2>Our own engine. Zero ops.</h2>
+    <p>WattsonBot isn't hosted TeslaMate. It has <strong>its own engine built on Tesla's official Fleet Telemetry</strong>: after you approve access, the car streams its data to our servers, and we build alerts, trips, charging history and stats from it. We keep it updated, backed up and running; you get the output in Telegram.</p>
     <div class="steps">
       <div class="step-card">
         <div class="step-num">1</div>
@@ -530,7 +531,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <h3>Is WattsonBot based on TeslaMate?</h3>
-        <p>Yes — under the hood it runs the same open-source TeslaMate engine (an unmodified official release) in a private instance dedicated to you. We maintain the servers, updates and backups. Credit where due: the TeslaMate project is what makes this data possible.</p>
+        <p>No. WattsonBot runs its own data engine: the car sends data through Tesla's official Fleet Telemetry, and we turn it into alerts, trips and charging history. There is no TeslaMate instance behind it. Your data is kept in a shared telemetry database with access separated per car. We maintain the servers, updates and backups. TeslaMate is a separate open-source project.</p>
       </div>
       <div class="faq-item">
         <h3>Do I need a VPS or Docker?</h3>
