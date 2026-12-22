@@ -10,7 +10,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Tesla Sentry Mode Telegram Alerts | WattsonBot</title>
-<meta name="description" content="Get a Telegram alert the moment Sentry Mode turns on or off on your Tesla — plus alerts for charging, battery, TPMS, drives and unlocked doors. Confirm it activated at your destination without opening the app. $5/month.">
+<meta name="description" content="Get a Telegram alert when Sentry Mode turns on or off on your Tesla, so you know it is active without opening the app. Free trial, then $5/month, one plan.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/tesla-sentry-mode-alerts.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-sentry-mode-alerts.html" />
@@ -52,34 +52,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does WattsonBot send an alert when Sentry Mode turns on?",
+      "name": "Does it alert when Sentry Mode turns on?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. WattsonBot sends a Telegram message whenever Sentry Mode is enabled or disabled on your car, so you can confirm it activated at your destination without opening the Tesla app."
+        "text": "Yes — a Telegram message is sent whenever Sentry Mode is enabled or disabled, so you can confirm it activated without opening the app."
       }
     },
     {
       "@type": "Question",
-      "name": "Can WattsonBot turn Sentry Mode on or off for me?",
+      "name": "Can it turn Sentry Mode on or off for me?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. WattsonBot only reads data and can only observe and report state — it cannot send commands to the car, including toggling Sentry Mode."
+        "text": "No. WattsonBot only reads data: it can observe and report state, not send commands."
       }
     },
     {
       "@type": "Question",
-      "name": "Does it alert on Sentry Mode events like recordings or incidents?",
+      "name": "Does it forward Sentry's camera recordings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "WattsonBot alerts on the Sentry Mode on/off state itself. It does not access or forward Sentry Mode's camera recordings — those remain on the car's USB drive and in the Tesla app, as usual."
+        "text": "No. It alerts on the on/off state only. Recordings stay on the car's USB drive and in the Tesla app."
       }
     },
     {
       "@type": "Question",
-      "name": "What other alerts come with Sentry Mode notifications?",
+      "name": "What other alerts come with it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The same Telegram chat also gets charging alerts, low battery, TPMS/tyre pressure warnings, car left unlocked, and drive-ended summaries with cost and efficiency — all part of the same $5/month plan."
+        "text": "Charging, low battery, TPMS/tyre pressure, car left unlocked, and drive-ended summaries with cost — all in the same $5/month plan."
       }
     },
     {
@@ -87,15 +87,15 @@
       "name": "Is my Tesla password shared with WattsonBot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Authentication happens on Tesla's own login page. WattsonBot only ever receives a revocable access grant, never your password."
+        "text": "No. You log in on Tesla's own page; WattsonBot only ever receives revocable read access to vehicle data."
       }
     },
     {
       "@type": "Question",
-      "name": "How much does it cost?",
+      "name": "What does it cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "$5/month for the Solo plan, with a free trial — includes Sentry Mode alerts plus all other notification types and 16 chat commands."
+        "text": "$5/month for the Solo plan — one car, all 9 alert types, 20+ commands, stats and history. Free trial included."
       }
     }
   ]
@@ -398,7 +398,7 @@
 
 <main id="main">
 <!-- HERO -->
-<div class="page-hero">
+<header class="page-hero">
   <div class="eyebrow">Sentry Mode Alerts</div>
   <h1>Know Sentry Mode<br/>is on. Without checking.</h1>
   <p>A Telegram message the instant Sentry Mode turns on or off — confirm it activated at your destination without pulling out the Tesla app. The alert covers the on/off state only: WattsonBot does not detect incidents or forward camera recordings.</p>
@@ -406,7 +406,7 @@
     <a href="https://t.me/WattsonEVBot?start=seo_sentry_alerts" class="btn btn-primary" data-cta="hero">Start in Telegram</a>
     <a href="#alerts" class="btn btn-link">See all alerts</a>
   </div>
-</div>
+</header>
 
 <!-- CONTENT -->
 <div class="doc-body">

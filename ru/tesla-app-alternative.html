@@ -10,7 +10,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Альтернатива приложению Tesla для уведомлений | WattsonBot</title>
-<meta name="description" content="Приложение Tesla показывает статус, только когда вы его открыли. WattsonBot присылает уведомления о зарядке, батарее, давлении в шинах, поездках и Sentry Mode прямо в Telegram — плюс отчёты по расходам, которых нет в приложении. Бесплатный триал, затем $5/мес.">
+<meta name="description" content="Приложение Tesla показывает статус, когда вы его открыли. WattsonBot сам пишет в Telegram о зарядке, батарее, шинах и поездках. Есть триал, затем $5/мес.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/tesla-app-alternative.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-app-alternative.html" />
@@ -55,23 +55,23 @@
       "name": "WattsonBot заменяет приложение Tesla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Приложение Tesla по-прежнему нужно для блокировки/разблокировки, прогрева салона и управления машиной. WattsonBot добавляет только слой уведомлений и отчётности, которого в приложении нет."
+        "text": "Нет. Приложение Tesla по-прежнему нужно для блокировки, разблокировки, прогрева и управления машиной. WattsonBot добавляет слой уведомлений и отчётности, которого в приложении нет."
       }
     },
     {
       "@type": "Question",
-      "name": "Зачем это нужно, если уже есть приложение Tesla?",
+      "name": "Зачем это нужно, если уже есть приложение?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Приложение показывает статус, когда вы его открыли. Оно не сообщает само о прерванной ночью зарядке, медленно падающем давлении в шине или не присылает месячный отчёт по расходам — WattsonBot делает это в Telegram."
+        "text": "Приложение показывает статус, когда вы его открыли. Оно не сообщает само о прерванной ночью зарядке, медленно падающем давлении в шине или месячных расходах — WattsonBot делает это в Telegram."
       }
     },
     {
       "@type": "Question",
-      "name": "Может ли WattsonBot управлять машиной или открыть её?",
+      "name": "Может ли он управлять машиной или открыть её?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Бот только читает данные и никогда не отправляет машине команд. Вход происходит на странице Tesla, а доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений."
+        "text": "Нет. WattsonBot только читает данные и никогда не отправляет машине команд. Доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений."
       }
     },
     {
@@ -84,7 +84,7 @@
     },
     {
       "@type": "Question",
-      "name": "Какие уведомления присылает WattsonBot, которых нет в приложении?",
+      "name": "Какие уведомления есть у бота, которых нет в приложении?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Прерванная зарядка, низкое давление по каждой шине, незапертая машина, включение/выключение Sentry Mode, итоги поездок со стоимостью и полный месячный отчёт."
@@ -411,7 +411,7 @@
 
 <main id="main">
 <!-- HERO -->
-<div class="page-hero">
+<header class="page-hero">
   <div class="eyebrow">Альтернатива приложению Tesla</div>
   <h1>Приложение Tesla<br/>промолчит. Мы — нет.</h1>
   <p>Официальное приложение показывает статус, только когда вы его открыли. WattsonBot сам присылает уведомления — и отчёты по расходам — прямо в Telegram.</p>
@@ -419,7 +419,7 @@
     <a href="https://t.me/WattsonEVBot?start=seo_tesla_app_alt_ru" class="btn btn-primary" data-cta="hero">Начать в Telegram</a>
     <a href="#compare" class="btn btn-link">Смотреть сравнение</a>
   </div>
-</div>
+</header>
 
 <!-- CONTENT -->
 <div class="doc-body">

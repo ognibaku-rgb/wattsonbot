@@ -10,7 +10,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>WattsonBot — Документация: команды, уведомления и настройка</title>
-<meta name="description" content="Документация WattsonBot: список команд, типы уведомлений, настройки и подключение мониторинга Tesla в Telegram. Полный справочник команд для тарифа Solo.">
+<meta name="description" content="Документация WattsonBot: как подключить Tesla без передачи пароля, команды бота, уведомления о зарядке, батарее, давлении в шинах и поездках, настройки.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/docs.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/docs.html" />
@@ -415,11 +415,11 @@
 
 <main id="main">
 <!-- HERO -->
-<div class="page-hero">
+<header class="page-hero">
   <div class="eyebrow">Руководство пользователя</div>
   <h1>Всё, что нужно<br/>знать.</h1>
   <p>Настройка за несколько минут. Команды, уведомления, настройки и биллинг — всё здесь.</p>
-</div>
+</header>
 
 <!-- CONTENT -->
 <div class="doc-body">
@@ -534,7 +534,7 @@
       <div class="alert-card">
         <div class="alert-icon" aria-hidden="true">🚗</div>
         <div class="alert-body">
-          <h3>Поездка началась</h3>
+          <h3 id="drive-alerts">Поездка началась</h3>
           <p>Когда машина начинает движение (смещение &gt;300 м или скорость &gt;30 км/ч).</p>
         </div>
       </div>
@@ -548,7 +548,7 @@
       <div class="alert-card">
         <div class="alert-icon" aria-hidden="true">⚡</div>
         <div class="alert-body">
-          <h3>Зарядка началась</h3>
+          <h3 id="charging-alerts">Зарядка началась</h3>
           <p>Через ~35 сек после подключения кабеля. Задержка исключает ложные срабатывания.</p>
         </div>
       </div>
@@ -569,14 +569,14 @@
       <div class="alert-card">
         <div class="alert-icon" aria-hidden="true">🔋</div>
         <div class="alert-body">
-          <h3>Низкий заряд</h3>
+          <h3 id="battery-alerts">Низкий заряд</h3>
           <p>Ниже настроенного порога (по умолчанию 20%). Кулдаун: 1 час.</p>
         </div>
       </div>
       <div class="alert-card">
         <div class="alert-icon" aria-hidden="true">🛞</div>
         <div class="alert-body">
-          <h3>TPMS тревога</h3>
+          <h3 id="tpms-alerts">TPMS тревога</h3>
           <p>Давление в шине ниже минимума. Кулдаун: 30 минут.</p>
         </div>
       </div>
@@ -723,7 +723,7 @@
         <p>Нажмите 🔄 /reconnect. Если машина спит, данные обновятся только при пробуждении — попробуйте открыть приложение Tesla.</p>
       </div>
       <div class="faq-item">
-        <h3>Хранится ли мой пароль Tesla?</h3>
+        <h3 id="security">Хранится ли мой пароль Tesla?</h3>
         <p>Нет. Вы входите на официальной странице Tesla, поэтому пароль нам никогда не передаётся. Доступ WattsonBot можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений.</p>
       </div>
     </div>

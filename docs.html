@@ -9,8 +9,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
-<title>WattsonBot Documentation — Commands, Alerts & Setup Guide</title>
-<meta name="description" content="WattsonBot documentation: available commands, alert types, notification settings, and how to set up Tesla monitoring in Telegram. Full command reference for the Solo plan.">
+<title>WattsonBot Docs — Commands, Alerts &amp; Tesla Setup Guide</title>
+<meta name="description" content="WattsonBot documentation: how to connect your Tesla without sharing a password, bot commands, charging, battery, TPMS and drive alerts, settings, billing.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/docs.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/docs.html" />
@@ -21,7 +21,7 @@
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://wattsonbot.org/docs.html">
 <meta property="og:site_name" content="WattsonBot">
-<meta property="og:title" content="WattsonBot Documentation — Commands & Setup">
+<meta property="og:title" content="WattsonBot Docs — Commands, Alerts &amp; Tesla Setup Guide">
 <meta property="og:description" content="Full command reference, alert types, and setup guide for WattsonBot — Tesla monitoring in Telegram.">
 <meta property="og:image" content="https://wattsonbot.org/og-image.jpg">
 <meta property="og:locale" content="en_US">
@@ -29,10 +29,10 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="WattsonBot Documentation — Commands & Setup">
+<meta name="twitter:title" content="WattsonBot Docs — Commands, Alerts &amp; Tesla Setup Guide">
 <meta name="twitter:description" content="Full command reference, alert types, and setup guide for WattsonBot — Tesla monitoring in Telegram.">
 <meta name="twitter:image" content="https://wattsonbot.org/og-image.jpg">
-<meta name="twitter:image:alt" content="WattsonBot Documentation — Commands & Setup">
+<meta name="twitter:image:alt" content="WattsonBot Docs — Commands, Alerts &amp; Tesla Setup Guide">
 <style>
   :root {
     --bg: #ffffff;
@@ -414,11 +414,11 @@
 
 <main id="main">
 <!-- HERO -->
-<div class="page-hero">
+<header class="page-hero">
   <div class="eyebrow">User Guide</div>
   <h1>Everything you need<br/>to know.</h1>
   <p>Get set up in minutes. Reference commands, alerts, settings and billing — all in one place.</p>
-</div>
+</header>
 
 <!-- CONTENT -->
 <div class="doc-body">
@@ -533,7 +533,7 @@
       <div class="alert-card">
         <div class="alert-icon" aria-hidden="true">🚗</div>
         <div class="alert-body">
-          <h3>Drive started</h3>
+          <h3 id="drive-alerts">Drive started</h3>
           <p>Sent when the car begins moving (displacement &gt;300 m or speed &gt;30 km/h).</p>
         </div>
       </div>
@@ -547,7 +547,7 @@
       <div class="alert-card">
         <div class="alert-icon" aria-hidden="true">⚡</div>
         <div class="alert-body">
-          <h3>Charging started</h3>
+          <h3 id="charging-alerts">Charging started</h3>
           <p>Sent after the plug is connected and charging begins.</p>
         </div>
       </div>
@@ -568,14 +568,14 @@
       <div class="alert-card">
         <div class="alert-icon" aria-hidden="true">🔋</div>
         <div class="alert-body">
-          <h3>Low battery</h3>
+          <h3 id="battery-alerts">Low battery</h3>
           <p>Sent when battery drops below your configured threshold (default 20%). Cooldown: 1 hour.</p>
         </div>
       </div>
       <div class="alert-card">
         <div class="alert-icon" aria-hidden="true">🛞</div>
         <div class="alert-body">
-          <h3>TPMS alert</h3>
+          <h3 id="tpms-alerts">TPMS alert</h3>
           <p>Sent when any tyre pressure drops below your configured minimum. Cooldown: 30 minutes.</p>
         </div>
       </div>
@@ -722,7 +722,7 @@
         <p>Tap 🔄 /reconnect. If the car is asleep, data only updates when it wakes — try opening the Tesla app or starting a drive.</p>
       </div>
       <div class="faq-item">
-        <h3>Is my Tesla password stored?</h3>
+        <h3 id="security">Is my Tesla password stored?</h3>
         <p>No. You sign in on Tesla's own page, so your password is never sent to us. You can revoke WattsonBot's access at any time in your Tesla account under third-party apps.</p>
       </div>
     </div>

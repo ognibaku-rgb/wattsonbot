@@ -9,8 +9,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
-<title>Tesla App Alternative for Notifications — Alerts the App Won't Send | WattsonBot</title>
-<meta name="description" content="The Tesla app only tells you what's happening when you open it. WattsonBot pushes charging, battery, TPMS, drive and Sentry Mode alerts straight to Telegram — plus cost reports the app doesn't have. Free trial, then $5/month.">
+<title>Tesla App Alternative for Notifications | WattsonBot</title>
+<meta name="description" content="The Tesla app shows status when you open it. WattsonBot pushes charging, battery, TPMS, drive and Sentry alerts to Telegram. Free trial, then $5/month.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/tesla-app-alternative.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-app-alternative.html" />
@@ -55,23 +55,23 @@
       "name": "Does WattsonBot replace the Tesla app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, and it isn't trying to. You still use the Tesla app to lock/unlock, precondition or control the car. WattsonBot only adds the notification layer the app is thin on — proactive alerts in Telegram plus cost and efficiency reporting."
+        "text": "No. You still use the Tesla app to lock, unlock, precondition or control the car. WattsonBot adds the notification and reporting layer the app doesn't have."
       }
     },
     {
       "@type": "Question",
-      "name": "Why would I need alerts if I already have the Tesla app?",
+      "name": "Why would I need this if I already have the app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The app tells you state when you open it. It doesn't proactively message you for things like a charge interrupted overnight, a slow tyre pressure drop, or send you a monthly cost report — WattsonBot does, in the Telegram chat you already check constantly."
+        "text": "The app tells you state when you open it. It doesn't proactively message you about a charge interrupted overnight, a slow tyre pressure drop, or send a monthly cost report — WattsonBot does, in Telegram."
       }
     },
     {
       "@type": "Question",
-      "name": "Can WattsonBot control or unlock my Tesla?",
+      "name": "Can it control or unlock my car?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. WattsonBot only reads vehicle data — it never sends commands, unlocks doors or drives the car. You sign in on Tesla's own page and can revoke access at any time in your Tesla account under third-party apps."
+        "text": "No. WattsonBot only reads vehicle data and never sends commands to the car. You can revoke access at any time in your Tesla account under third-party apps."
       }
     },
     {
@@ -79,23 +79,23 @@
       "name": "Is my Tesla password shared with WattsonBot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Authentication happens on Tesla's own login page. WattsonBot only ever receives a revocable access grant, never your password."
+        "text": "No. You log in on Tesla's own page; WattsonBot only ever receives revocable read access to vehicle data."
       }
     },
     {
       "@type": "Question",
-      "name": "What alerts does WattsonBot send that the Tesla app doesn't?",
+      "name": "What alerts does it send that the app doesn't?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Charge interrupted before reaching your limit, low tyre pressure per wheel, car left unlocked, Sentry Mode toggled, drive-ended summaries with distance/efficiency/cost, and a full monthly report — all pushed automatically to Telegram."
+        "text": "Charge interrupted, low tyre pressure per wheel, car left unlocked, Sentry Mode toggled, drive-ended summaries with cost, and a full monthly report."
       }
     },
     {
       "@type": "Question",
-      "name": "How much does WattsonBot cost?",
+      "name": "What does it cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "$5/month for the Solo plan, with a free trial. No extra hardware, no separate app to install — it runs entirely through Telegram."
+        "text": "$5/month for the Solo plan — one car, all alerts, all commands, stats and history. Free trial included."
       }
     }
   ]
@@ -410,7 +410,7 @@
 
 <main id="main">
 <!-- HERO -->
-<div class="page-hero">
+<header class="page-hero">
   <div class="eyebrow">Tesla App Alternative</div>
   <h1>Your Tesla app<br/>won't tell you. We will.</h1>
   <p>The official app shows you what's happening when you open it. WattsonBot pushes the alerts — and the cost reports — straight to Telegram, automatically.</p>
@@ -418,7 +418,7 @@
     <a href="https://t.me/WattsonEVBot?start=seo_tesla_app_alt" class="btn btn-primary" data-cta="hero">Start in Telegram</a>
     <a href="#compare" class="btn btn-link">See the comparison</a>
   </div>
-</div>
+</header>
 
 <!-- CONTENT -->
 <div class="doc-body">
