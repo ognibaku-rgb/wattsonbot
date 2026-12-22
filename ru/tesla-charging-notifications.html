@@ -10,7 +10,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Уведомления о зарядке Tesla в Telegram | WattsonBot</title>
-<meta name="description" content="Уведомление в Telegram в момент, когда Tesla начинает заряжаться, достигает цели или отключается раньше времени — плюс батарея, TPMS, Sentry Mode и поездки. Бесплатный триал, затем $5/мес.">
+<meta name="description" content="Сообщение в Telegram, когда Tesla начала заряжаться, достигла лимита или зарядка прервалась. Плюс батарея, шины и поездки. Бесплатный триал, затем $5/мес.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/tesla-charging-notifications.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-charging-notifications.html" />
@@ -71,7 +71,7 @@
       "name": "Придёт ли уведомление, если зарядка прервётся неожиданно?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да. Если зарядка остановилась раньше установленного лимита — отключился кабель, сработал автомат, проблема с разъёмом — WattsonBot пришлёт уведомление о прерывании, чтобы вы узнали об этом сразу, а не утром с разряженной батареей."
+        "text": "Да. Если зарядка остановилась раньше установленного лимита — отключился кабель, сработал автомат, проблема с разъёмом — придёт уведомление о прерывании, чтобы вы узнали сразу, а не утром с разряженной батареей."
       }
     },
     {
@@ -79,7 +79,7 @@
       "name": "Заменяет ли это уведомления о зарядке из приложения Tesla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Скорее дополняет. WattsonBot доставляет то же самое событие в Telegram — чат, который у многих и так открыт — вместе с уведомлениями о батарее, давлении в шинах, Sentry Mode и поездках, плюс статистика и история по запросу через команды."
+        "text": "Скорее дополняет. WattsonBot доставляет то же событие в Telegram — чат, который у многих и так открыт — вместе с уведомлениями о батарее, давлении в шинах, Sentry Mode и поездках, плюс статистика и история по запросу."
       }
     },
     {
@@ -87,7 +87,7 @@
       "name": "Передаётся ли пароль от Tesla в WattsonBot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Вход происходит на официальной странице Tesla. WattsonBot получает только отзываемый доступ на чтение данных, но не пароль."
+        "text": "Нет. Вход происходит на официальной странице Tesla. WattsonBot получает только отзываемый доступ на чтение данных, но не пароль и только читает данные — удалённо запустить или остановить зарядку он не может."
       }
     },
     {
@@ -95,7 +95,7 @@
       "name": "Сколько это стоит?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "$5/месяц за план Solo, есть бесплатный триал — включает уведомления о зарядке и все остальные типы алертов, плюс 20+ команд в чате."
+        "text": "$5/месяц за план Solo — одна машина, все 9 типов уведомлений, 20+ команд, статистика и история. Бесплатный триал включён."
       }
     }
   ]
@@ -399,7 +399,7 @@
 
 <main id="main">
 <!-- HERO -->
-<div class="page-hero">
+<header class="page-hero">
   <div class="eyebrow">Уведомления о зарядке</div>
   <h1>Уведомления о зарядке Tesla в Telegram</h1>
   <p class="hero-kicker">Зарядка идёт. Без захода в приложение.</p>
@@ -408,7 +408,7 @@
     <a href="https://t.me/WattsonEVBot?start=seo_charge_alerts_ru" class="btn btn-primary" data-cta="hero">Начать в Telegram</a>
     <a href="#alerts" class="btn btn-link">Все уведомления</a>
   </div>
-</div>
+</header>
 
 <!-- CONTENT -->
 <div class="doc-body">

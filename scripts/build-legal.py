@@ -36,6 +36,13 @@ LANGS = {
                       'октября', 'ноября', 'декабря'],
            'date': lambda d, m: f'{d.day} {m[d.month - 1]} {d.year} г.', 'previous': 'Прежние редакции'},
 }
+# <meta name="description"> / og:description of the published page, 140-155 characters.
+DESCRIPTIONS = {
+    ('privacy', 'en'): 'WattsonBot privacy policy: what Telegram and Tesla data the bot collects, why it is needed, how it is stored and protected, and how to have it deleted.',
+    ('privacy', 'ru'): 'Политика конфиденциальности WattsonBot: какие данные Telegram и Tesla собирает бот, зачем они нужны, как хранятся и защищаются и как их можно удалить.',
+    ('terms', 'en'): 'WattsonBot terms of service: who can use the Tesla monitoring bot, how to connect a car, payments and refunds, limits of notifications and data access.',
+    ('terms', 'ru'): 'Условия использования WattsonBot: кто может пользоваться ботом мониторинга Tesla, как подключить машину, оплата, возврат и ограничения уведомлений.',
+}
 EXTRA_CSS = """
   .doc-body table { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 15px; }
   .doc-body th, .doc-body td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink-mute); }
@@ -109,6 +116,10 @@ def build(src, version, date, lang, doc):
     head = re.sub(r'<link rel="alternate" hreflang="x-default"[^>]*>', f'<link rel="alternate" hreflang="x-default" href="{en_url}" />', head)
     head = re.sub(r'<title>.*?</title>', f'<title>{html.escape(title)} ({doc}-{version})</title>', head)
     head = re.sub(r'(<meta name="twitter:(?:title|image:alt)" content=")[^"]*', lambda m: m.group(1) + html.escape(title), head)
+    desc = html.escape(DESCRIPTIONS[doc, lang])
+    head = re.sub(r'(<meta (?:name="(?:twitter:)?|property="og:)description" content=")[^"]*', lambda m: m.group(1) + desc, head)
+    head = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + html.escape(title), head)
+    head = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, head)
     head = re.sub(r'<h1>.*?</h1>', f'<h1>{html.escape(title)}</h1>', head)
     head = re.sub(r'<div class="updated">.*?</div>', f'<div class="updated">{html.escape(effective)}</div>', head)
     head = re.sub(r'<div class="eyebrow">.*?</div>', f'<div class="eyebrow">{meta["eyebrow"]}</div>', head)
@@ -120,7 +131,27 @@ def build(src, version, date, lang, doc):
     out = ROOT / rel
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding='utf-8')
+    for name in older:
+        retire(out.parent / name)
+    update_sitemap(meta['dir'], doc, version, date)
     return rel
+
+
+def retire(path):
+    """Only the version in force is indexed: older ones stay readable but get noindex (their text is untouched)."""
+    page = path.read_text(encoding='utf-8')
+    path.write_text(page.replace('<meta name="robots" content="index, follow">',
+                                 '<meta name="robots" content="noindex, follow">'), encoding='utf-8')
+
+
+def update_sitemap(directory, doc, version, date):
+    """Point the sitemap entry of this document (loc, hreflang, lastmod) at the new version."""
+    path = ROOT / 'sitemap.xml'
+    xml = path.read_text(encoding='utf-8')
+    xml = re.sub(rf'(<loc>{re.escape(SITE)}/{directory}/{doc}-)[^<]*(</loc>\s*<lastmod>)[^<]*',
+                 lambda m: f'{m.group(1)}{version}.html{m.group(2)}{date}', xml)
+    xml = re.sub(rf'(href="{re.escape(SITE)}/{directory}/{doc}-)[^"]*', lambda m: f'{m.group(1)}{version}.html', xml)
+    path.write_text(xml, encoding='utf-8')
 
 
 def main():

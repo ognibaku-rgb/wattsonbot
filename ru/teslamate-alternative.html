@@ -9,8 +9,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
-<title>Альтернатива TeslaMate — уведомления Tesla без сервера | WattsonBot</title>
-<meta name="description" content="Ищете альтернативу TeslaMate без VPS, Docker и обслуживания? WattsonBot присылает те же уведомления Tesla — зарядка, батарея, давление в шинах, поездки — прямо в Telegram. Хостинг на нас. Бесплатный триал, затем $5/мес.">
+<title>Альтернатива TeslaMate без своего сервера | WattsonBot</title>
+<meta name="description" content="Альтернатива TeslaMate без VPS и Docker: уведомления Tesla о зарядке, батарее, шинах и поездках прямо в Telegram. Хостинг на нас. Триал, затем $5/мес.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/teslamate-alternative.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/teslamate-alternative.html" />
@@ -55,47 +55,47 @@
       "name": "WattsonBot основан на TeslaMate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да — под капотом WattsonBot запускает тот же open-source движок TeslaMate (немодифицированный официальный релиз) в приватном изолированном инстансе, выделенном лично вам. Серверы, база данных, MQTT, обновления и бэкапы — на нас; вы просто получаете уведомления в Telegram."
+        "text": "Да — под капотом работает тот же open-source движок TeslaMate (немодифицированный официальный релиз) в приватном инстансе, выделенном лично вам. Серверы, обновления и бэкапы — на нас. Отдаём должное: без проекта TeslaMate этих данных бы не было."
       }
     },
     {
       "@type": "Question",
-      "name": "Нужен ли VPS, Docker или свой сервер для WattsonBot?",
+      "name": "Нужен VPS или Docker?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Ничего не нужно устанавливать и хостить. Открываете бота в Telegram, входите через Tesla — и уведомления начинают приходить в тот же чат."
+        "text": "Нет. Ничего не нужно устанавливать и хостить. Умеете открыть чат в Telegram — умеете пользоваться WattsonBot."
       }
     },
     {
       "@type": "Question",
-      "name": "Может ли WattsonBot управлять машиной или открыть её?",
+      "name": "Бот может управлять машиной или открыть её?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Бот только читает данные: не отправляет машине команд, не открывает двери и не управляет ею. Вход происходит на странице Tesla, а доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений."
+        "text": "Нет. Бот только читает данные и никогда не отправляет машине команд. Доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений."
       }
     },
     {
       "@type": "Question",
-      "name": "Можно ли потом вернуться на self-hosted TeslaMate?",
+      "name": "Можно потом вернуться на self-hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да, никакого lock-in. Автосписаний нет — просто не продлевайте; отзовите доступ в аккаунте Tesla и разворачивайте собственный TeslaMate когда захотите."
+        "text": "В любой момент. Никакого lock-in: автосписаний нет, доступ отзывается в аккаунте Tesla — и разворачивайте собственный TeslaMate когда угодно."
       }
     },
     {
       "@type": "Question",
-      "name": "Чем WattsonBot отличается от официального приложения Tesla?",
+      "name": "Чем это отличается от приложения Tesla?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Приложение Tesla показывает состояние, когда вы его открыли; WattsonBot сам присылает то, о чём приложение молчит: прерванная зарядка, низкое давление в шинах, незапертая машина, включение Sentry Mode, итоги поездок со стоимостью энергии — плюс статистика и история по запросу."
+        "text": "Приложение Tesla показывает состояние, когда вы его открыли. WattsonBot сам присылает то, о чём приложение молчит: прерванная зарядка, низкое давление в шинах, незапертая машина, Sentry Mode, итоги поездок со стоимостью энергии — без необходимости проверять."
       }
     },
     {
       "@type": "Question",
-      "name": "Сколько стоит WattsonBot по сравнению с self-hosted TeslaMate?",
+      "name": "Сколько стоит?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "WattsonBot стоит $5/мес, есть бесплатный триал. TeslaMate — бесплатный софт, но self-hosting обычно означает VPS за $5–10/мес плюс ваше время на установку, обновления, бэкапы и отладку."
+        "text": "$5/мес за план Solo — одна машина, все уведомления, все команды, статистика и история. Есть бесплатный триал, автосписаний нет: каждый месяц — отдельная оплата в Telegram."
       }
     }
   ]
@@ -423,7 +423,7 @@
 
 <main id="main">
 <!-- HERO -->
-<div class="page-hero">
+<header class="page-hero">
   <div class="eyebrow">Альтернатива TeslaMate</div>
   <h1>TeslaMate,<br/>только без сервера.</h1>
   <p>Те же уведомления Tesla, ради которых ставят TeslaMate — зарядка, батарея, шины, поездки — прямо в Telegram. Хостинг на нас.</p>
@@ -431,7 +431,7 @@
     <a href="https://t.me/WattsonEVBot?start=seo_tm_alt_ru" class="btn btn-primary" data-cta="hero">Открыть в Telegram</a>
     <a href="#compare" class="btn btn-link">Смотреть сравнение</a>
   </div>
-</div>
+</header>
 
 <!-- CONTENT -->
 <div class="doc-body">

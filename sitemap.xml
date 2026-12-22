@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://wattsonbot.org/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/ru/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/" />
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/docs.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/docs.html" />
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/teslamate-alternative.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/teslamate-alternative.html" />
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/ru/teslamate-alternative.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/teslamate-alternative.html" />
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/ru/docs.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/docs.html" />
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/tesla-app-alternative.html</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-app-alternative.html" />
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/ru/tesla-app-alternative.html</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-app-alternative.html" />
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/teslafi-alternative.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/teslafi-alternative.html" />
@@ -84,7 +84,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/ru/teslafi-alternative.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/teslafi-alternative.html" />
@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/tesla-sentry-mode-alerts.html</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-sentry-mode-alerts.html" />
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/ru/tesla-sentry-mode-alerts.html</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-sentry-mode-alerts.html" />
@@ -111,7 +111,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/tesla-charging-notifications.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-charging-notifications.html" />
@@ -120,7 +120,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/ru/tesla-charging-notifications.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-charging-notifications.html" />
@@ -129,7 +129,7 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/route-replay.html</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/route-replay.html" />
@@ -138,11 +138,65 @@
   </url>
   <url>
     <loc>https://wattsonbot.org/ru/route-replay.html</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/route-replay.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/route-replay.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/route-replay.html" />
+  </url>
+  <url>
+    <loc>https://wattsonbot.org/refund.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/refund.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/refund.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/refund.html" />
+  </url>
+  <url>
+    <loc>https://wattsonbot.org/ru/refund.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/refund.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/refund.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/refund.html" />
+  </url>
+  <url>
+    <loc>https://wattsonbot.org/legal/terms-2026-12c.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/legal/terms-2026-12c.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/legal/terms-2026-12c.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/legal/terms-2026-12c.html" />
+  </url>
+  <url>
+    <loc>https://wattsonbot.org/ru/legal/terms-2026-12c.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/legal/terms-2026-12c.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/legal/terms-2026-12c.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/legal/terms-2026-12c.html" />
+  </url>
+  <url>
+    <loc>https://wattsonbot.org/legal/privacy-2026-12e.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/legal/privacy-2026-12e.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/legal/privacy-2026-12e.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/legal/privacy-2026-12e.html" />
+  </url>
+  <url>
+    <loc>https://wattsonbot.org/ru/legal/privacy-2026-12e.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wattsonbot.org/legal/privacy-2026-12e.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://wattsonbot.org/ru/legal/privacy-2026-12e.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wattsonbot.org/legal/privacy-2026-12e.html" />
   </url>
 </urlset>

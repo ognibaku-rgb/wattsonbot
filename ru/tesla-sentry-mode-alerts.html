@@ -10,7 +10,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Уведомления Sentry Mode Tesla в Telegram | WattsonBot</title>
-<meta name="description" content="Получайте уведомление в Telegram в момент включения или выключения Sentry Mode на Tesla — плюс уведомления о зарядке, батарее, шинах, поездках и незапертых дверях. Подтверждение активации без открытия приложения. $5/мес.">
+<meta name="description" content="Сообщение в Telegram, когда Sentry Mode на Tesla включается или выключается: проверять приложение не нужно. Бесплатный пробный период, затем $5 в месяц.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/tesla-sentry-mode-alerts.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/tesla-sentry-mode-alerts.html" />
@@ -52,34 +52,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Присылает ли WattsonBot уведомление при включении Sentry Mode?",
+      "name": "Уведомляет ли он о включении Sentry Mode?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да. WattsonBot отправляет сообщение в Telegram при каждом включении или выключении Sentry Mode на машине, чтобы вы могли подтвердить активацию в пункте назначения без открытия приложения Tesla."
+        "text": "Да — сообщение в Telegram приходит при каждом включении или выключении Sentry Mode, чтобы вы могли подтвердить активацию без открытия приложения."
       }
     },
     {
       "@type": "Question",
-      "name": "Может ли WattsonBot включить или выключить Sentry Mode за меня?",
+      "name": "Может ли он включить или выключить Sentry Mode за меня?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. WattsonBot только читает данные и может только наблюдать и сообщать о статусе — он не может отправлять команды машине, включая переключение Sentry Mode."
+        "text": "Нет. WattsonBot только читает данные: может наблюдать и сообщать о статусе, но не отправлять команды."
       }
     },
     {
       "@type": "Question",
-      "name": "Уведомляет ли он о событиях Sentry Mode вроде записей или инцидентов?",
+      "name": "Пересылает ли он записи с камер Sentry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "WattsonBot уведомляет о самом статусе включения/выключения Sentry Mode. Он не получает и не пересылает записи с камер — они остаются на USB-накопителе машины и в приложении Tesla, как и предусмотрено."
+        "text": "Нет. Он уведомляет только о статусе включения/выключения. Записи остаются на USB-накопителе машины и в приложении Tesla."
       }
     },
     {
       "@type": "Question",
-      "name": "Какие ещё уведомления идут вместе с Sentry Mode?",
+      "name": "Какие ещё уведомления идут вместе с этим?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "В том же чате Telegram также приходят уведомления о зарядке, низком заряде батареи, давлении в шинах, незапертой машине и итогах поездок со стоимостью и эффективностью — всё в рамках одного плана за $5/мес."
+        "text": "Зарядка, низкий заряд батареи, давление в шинах, незапертая машина и итоги поездок со стоимостью — всё в рамках одного плана за $5/мес."
       }
     },
     {
@@ -95,7 +95,7 @@
       "name": "Сколько это стоит?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "$5/мес за план Solo, есть бесплатный триал — включает уведомления Sentry Mode плюс все остальные типы уведомлений и 20+ команд в чате."
+        "text": "$5/мес за план Solo — одна машина, все 9 типов уведомлений, 20+ команд, статистика и история. Есть бесплатный триал."
       }
     }
   ]
@@ -399,7 +399,7 @@
 
 <main id="main">
 <!-- HERO -->
-<div class="page-hero">
+<header class="page-hero">
   <div class="eyebrow">Уведомления Sentry Mode</div>
   <h1>Знайте, что Sentry<br/>включён. Без проверки.</h1>
   <p>Сообщение в Telegram в момент включения или выключения Sentry Mode — подтверждение активации в пункте назначения без открытия приложения Tesla. Уведомление приходит только о состоянии «включён/выключен»: инциденты WattsonBot не определяет и записи с камер не пересылает.</p>
@@ -407,7 +407,7 @@
     <a href="https://t.me/WattsonEVBot?start=seo_sentry_alerts_ru" class="btn btn-primary" data-cta="hero">Начать в Telegram</a>
     <a href="#alerts" class="btn btn-link">Все уведомления</a>
   </div>
-</div>
+</header>
 
 <!-- CONTENT -->
 <div class="doc-body">

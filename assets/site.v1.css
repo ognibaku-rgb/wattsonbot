@@ -95,6 +95,8 @@
     letter-spacing: -0.01em;
     margin-bottom: 6px;
   }
+  /* the key phrase sits inside the h1 but keeps the look of the line above the slogan */
+  h1.display .eyebrow { display: block; line-height: 1.4; margin-bottom: 6px; }
   h1.display {
     font-size: clamp(44px, 6vw, 80px);
     line-height: 1.05;
