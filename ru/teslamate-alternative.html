@@ -76,6 +76,14 @@
     },
     {
       "@type": "Question",
+      "name": "Можно ли выгрузить свои данные?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Отправьте боту /export, выберите период, и он пришлёт поездки и зарядки в файлах CSV, которые открываются в Excel."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Можно потом вернуться на self-hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -266,6 +274,8 @@
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   }
   .cmp-table th:nth-child(3) { color: var(--accent); }
+  .cmp-table.cmp-hosted th:nth-child(2) { color: var(--accent); }
+  .cmp-table.cmp-hosted th:nth-child(3) { color: var(--ink-faint); }
   .cmp-table td {
     padding: 14px; border-bottom: 1px solid var(--line);
     vertical-align: top; line-height: 1.45; color: var(--ink-mute);
@@ -310,6 +320,18 @@
   }
   .step-body a { color: var(--accent); text-decoration: none; }
   .step-body a:hover { text-decoration: underline; }
+
+  /* ── SCREENSHOTS ── */
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+  .shots figure { margin: 0; text-align: center; }
+  .shots img {
+    display: block; width: 100%; max-width: 230px; height: auto; margin: 0 auto; box-sizing: border-box;
+    border: 6px solid #26282b; border-radius: 30px;
+  }
+  .shots figcaption { font-size: 14px; line-height: 1.5; color: var(--ink-mute); margin: 14px auto 0; max-width: 230px; }
+  .doc-section > .fine { font-size: 13px; color: var(--ink-faint); margin: 16px 0 0; line-height: 1.5; max-width: none; }
+  .fine a { color: var(--accent); }
+  @media (max-width: 640px) { .shots { grid-template-columns: 1fr; gap: 32px; } }
 
   /* ── HONEST BOX ── */
   .honest {
@@ -471,12 +493,28 @@
           <tr><td>Обслуживание</td><td>Обновления, миграции, бэкапы, аптайм — всё на вас</td><td>Всё на нас</td></tr>
           <tr><td>Push-уведомления</td><td>Сделай сам: MQTT + Node-RED/скрипты</td><td>9 типов из коробки: зарядка, батарея, шины, поездки, Sentry, незапертая машина</td></tr>
           <tr><td>Куда смотреть</td><td>Grafana-дашборды в браузере</td><td>Telegram-чат, который и так открыт</td></tr>
-          <tr><td>Статистика</td><td>Полный набор Grafana, raw SQL</td><td>20+ команд в чате: поездки, графики, месячные отчёты, стоимость</td></tr>
+          <tr><td>Статистика</td><td>Полный набор Grafana, raw SQL</td><td>20+ команд в чате и мини-апп: поездки, графики, месячные отчёты, стоимость</td></tr>
           <tr><td>Данные и контроль</td><td>Всё на вашем железе</td><td>На наших серверах, доступ разграничен по машинам; бот только читает, доступ отзывается в аккаунте Tesla</td></tr>
+          <tr><td>Выгрузка</td><td>Прямой доступ к своей базе</td><td>Поездки и зарядки в файлах CSV командой <code>/export</code></td></tr>
           <tr><td>Кому подходит</td><td>Энтузиастам, которым нужны дашборды и полный контроль</td><td>Владельцам, которым нужны уведомления, а не DevOps</td></tr>
         </tbody>
       </table>
     </div>
+
+    <h3>Готовые сервисы: WattsonBot, TeslaFi и Tessie</h3>
+    <p style="font-size:15px;color:var(--ink-mute);line-height:1.55;margin:0 0 12px;">Чтобы вести историю Tesla, свой сервер не обязателен. Эти сервисы тоже берут его на себя, а отличаются в основном тем, где вы видите данные.</p>
+    <div class="cmp-wrap">
+      <table class="cmp-table cmp-hosted">
+        <thead><tr><th scope="col"></th><th scope="col">WattsonBot</th><th scope="col">TeslaFi</th><th scope="col">Tessie</th></tr></thead>
+        <tbody>
+          <tr><td>Цена</td><td>$5 в месяц, одна машина</td><td>$7.99 в месяц или $79.99 в год</td><td>$6.99 в месяц за машину, Pro — $12.99</td></tr>
+          <tr><td>Пробный период</td><td>7 дней с первых данных</td><td>14 дней</td><td>Есть, срок на странице цен не указан</td></tr>
+          <tr><td>Где смотреть</td><td>Чат и мини-апп в Telegram</td><td>Сайт, приложения для iOS и Android</td><td>Веб, приложения для телефона и часов</td></tr>
+          <tr><td>Подойдёт, если нужны</td><td>Уведомления и быстрые ответы в Telegram</td><td>Подробный журнал с картами и отчётами</td><td>Отдельное приложение и автоматизации (Pro)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">Цены в долларах США, источники: <a href="https://www.teslafi.com/signup.php" rel="nofollow">teslafi.com</a> и <a href="https://www.tessie.com/pricing" rel="nofollow">tessie.com</a>, проверено 22.12.2026. Подробнее о TeslaFi: <a href="teslafi-alternative.html">TeslaFi и WattsonBot</a>.</p>
 
     <div class="honest">
       <h3>Когда self-hosting — правильный выбор</h3>
@@ -488,9 +526,22 @@
     </div>
   </div>
 
+  <!-- SCREENSHOTS -->
+  <div class="doc-section" id="screens">
+    <div class="section-eyebrow">03 / Что вы видите</div>
+    <h2>Ваша история — внутри Telegram.</h2>
+    <p>Уведомления приходят сообщениями в чат. Для остального есть мини-апп: он открывается прямо в Telegram, устанавливать ничего не нужно.</p>
+    <div class="shots">
+      <figure><img src="/assets/miniapp/ru-trips.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Поездки»: поездки Tesla с расстоянием, временем и расходом энергии"><figcaption>Поездки: расстояние, время и расход каждой</figcaption></figure>
+      <figure><img src="/assets/miniapp/ru-charging.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Зарядка»: сессии зарядки Tesla и добавленная энергия"><figcaption>Зарядка: сессии и добавленная энергия</figcaption></figure>
+      <figure><img src="/assets/miniapp/ru-battery.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Батарея»: пробег, расход и заряженная энергия Tesla за 30 дней"><figcaption>Батарея: расход и итоги за период</figcaption></figure>
+    </div>
+    <p class="fine" style="text-align:center;margin-top:28px;">Настоящие экраны приложения с примерами данных.</p>
+  </div>
+
   <!-- HOW IT WORKS -->
   <div class="doc-section" id="how">
-    <div class="section-eyebrow">03 / Под капотом</div>
+    <div class="section-eyebrow">04 / Под капотом</div>
     <h2>Свой движок. Ноль DevOps.</h2>
     <p>WattsonBot — это не TeslaMate на нашем хостинге. У него <strong>собственный движок на официальном Tesla Fleet Telemetry</strong>: после вашего разрешения машина передаёт данные на наши серверы, а мы строим из них уведомления, поездки, историю зарядок и статистику. Обновления, бэкапы и аптайм — наша забота; вы получаете результат в Telegram.</p>
     <div class="steps">
@@ -519,7 +570,7 @@
         <div class="step-num">4</div>
         <div class="step-body">
           <h3>Уведомления пошли</h3>
-          <p>Зарядка, батарея, шины, итоги поездок со стоимостью — в том же чате, плюс 20+ команд для статистики и истории.</p>
+          <p><a href="tesla-charging-notifications.html">Зарядка</a>, батарея, шины, итоги поездок со стоимостью — в том же чате, плюс 20+ команд для статистики и истории.</p>
         </div>
       </div>
     </div>
@@ -527,7 +578,7 @@
 
   <!-- FAQ -->
   <div class="doc-section" id="faq">
-    <div class="section-eyebrow">04 / FAQ</div>
+    <div class="section-eyebrow">05 / FAQ</div>
     <h2>Честные вопросы.</h2>
     <div class="faq-list">
       <div class="faq-item">
@@ -541,6 +592,10 @@
       <div class="faq-item">
         <h3>Бот может управлять машиной или открыть её?</h3>
         <p>Нет. Бот только читает данные и никогда не отправляет машине команд. Доступ можно отозвать в любой момент в аккаунте Tesla в разделе сторонних приложений.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Можно ли выгрузить свои данные?</h3>
+        <p>Да. Отправьте боту /export, выберите период, и он пришлёт поездки и зарядки в файлах CSV, которые открываются в Excel.</p>
       </div>
       <div class="faq-item">
         <h3>Можно потом вернуться на self-hosting?</h3>
