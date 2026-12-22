@@ -26,11 +26,11 @@
 1. Open @WattsonEVBot and press /start
 2. Choose a plan — or start with a free 48-hour trial
 3. Pay with ⭐ Telegram Stars or 💎 USDT (via @CryptoBot)
-4. Tap "Log in with Tesla" (or send a refresh token manually) — your private stack spins up in seconds
+4. Tap "Log in with Tesla" and approve read-only access on Tesla's own page
 5. Receive real-time alerts and use /status, /battery, /location and more
 ```
 
-Your data runs in an **isolated Docker stack** (TeslaMate + PostgreSQL + bot) — no shared infrastructure, no data mixing between users.
+The car sends its data through Tesla's official **Fleet Telemetry**. It is kept in a shared telemetry database with access separated per car.
 
 ---
 
