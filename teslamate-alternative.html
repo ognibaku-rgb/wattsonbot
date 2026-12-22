@@ -76,6 +76,14 @@
     },
     {
       "@type": "Question",
+      "name": "Can I export my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send /export in the bot, pick a period, and it sends your drives and charges as CSV files you can open in Excel."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Can I switch back to self-hosting later?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -266,6 +274,8 @@
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   }
   .cmp-table th:nth-child(3) { color: var(--accent); }
+  .cmp-table.cmp-hosted th:nth-child(2) { color: var(--accent); }
+  .cmp-table.cmp-hosted th:nth-child(3) { color: var(--ink-faint); }
   .cmp-table td {
     padding: 14px; border-bottom: 1px solid var(--line);
     vertical-align: top; line-height: 1.45; color: var(--ink-mute);
@@ -310,6 +320,18 @@
   }
   .step-body a { color: var(--accent); text-decoration: none; }
   .step-body a:hover { text-decoration: underline; }
+
+  /* ── SCREENSHOTS ── */
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+  .shots figure { margin: 0; text-align: center; }
+  .shots img {
+    display: block; width: 100%; max-width: 230px; height: auto; margin: 0 auto; box-sizing: border-box;
+    border: 6px solid #26282b; border-radius: 30px;
+  }
+  .shots figcaption { font-size: 14px; line-height: 1.5; color: var(--ink-mute); margin: 14px auto 0; max-width: 230px; }
+  .doc-section > .fine { font-size: 13px; color: var(--ink-faint); margin: 16px 0 0; line-height: 1.5; max-width: none; }
+  .fine a { color: var(--accent); }
+  @media (max-width: 640px) { .shots { grid-template-columns: 1fr; gap: 32px; } }
 
   /* ── HONEST BOX ── */
   .honest {
@@ -470,12 +492,28 @@
           <tr><td>Maintenance</td><td>Updates, migrations, backups, uptime — all yours</td><td>All handled for you</td></tr>
           <tr><td>Push alerts</td><td>DIY via MQTT + Node-RED/scripts</td><td>9 alert types built in: charging, battery, TPMS, drives, Sentry, left-unlocked</td></tr>
           <tr><td>Where you look</td><td>Grafana dashboards in a browser</td><td>Telegram chat you already have open</td></tr>
-          <tr><td>Stats &amp; history</td><td>Full Grafana suite, raw SQL access</td><td>20+ chat commands: trips, charts, monthly reports, costs</td></tr>
+          <tr><td>Stats &amp; history</td><td>Full Grafana suite, raw SQL access</td><td>20+ chat commands and a Mini App: trips, charts, monthly reports, costs</td></tr>
           <tr><td>Data &amp; control</td><td>Everything on your hardware</td><td>Stored on our servers, access separated per car; read-only bot, access revoked in your Tesla account</td></tr>
+          <tr><td>Export</td><td>Direct access to your own database</td><td>Drives and charges as CSV files with <code>/export</code></td></tr>
           <tr><td>Best for</td><td>Tinkerers who want dashboards and full ownership</td><td>Owners who want the alerts, not the ops</td></tr>
         </tbody>
       </table>
     </div>
+
+    <h3>Hosted alternatives: WattsonBot, TeslaFi and Tessie</h3>
+    <p style="font-size:15px;color:var(--ink-mute);line-height:1.55;margin:0 0 12px;">You don't have to host anything to log a Tesla. These services run the server for you, too, and differ mostly in where you see the data.</p>
+    <div class="cmp-wrap">
+      <table class="cmp-table cmp-hosted">
+        <thead><tr><th scope="col"></th><th scope="col">WattsonBot</th><th scope="col">TeslaFi</th><th scope="col">Tessie</th></tr></thead>
+        <tbody>
+          <tr><td>Price</td><td>$5 a month, one car</td><td>$7.99 a month or $79.99 a year</td><td>$6.99 a month per car, Pro $12.99</td></tr>
+          <tr><td>Free trial</td><td>7 days from the first data</td><td>14 days</td><td>Yes, length not stated on the pricing page</td></tr>
+          <tr><td>Where you see it</td><td>Telegram chat and Mini App</td><td>Website, iOS and Android apps</td><td>Web, phone and smartwatch apps</td></tr>
+          <tr><td>Look here if you want</td><td>Alerts and quick answers in Telegram</td><td>A detailed log with maps and reports</td><td>A separate app with automations (Pro)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">Prices in US dollars, from <a href="https://www.teslafi.com/signup.php" rel="nofollow">teslafi.com</a> and <a href="https://www.tessie.com/pricing" rel="nofollow">tessie.com</a>, checked 22 Dec 2026. More on TeslaFi: <a href="teslafi-alternative.html">TeslaFi vs WattsonBot</a>.</p>
 
     <div class="honest">
       <h3>When self-hosting is the right call</h3>
@@ -487,9 +525,22 @@
     </div>
   </div>
 
+  <!-- SCREENSHOTS -->
+  <div class="doc-section" id="screens">
+    <div class="section-eyebrow">03 / What you see</div>
+    <h2>Your history, inside Telegram.</h2>
+    <p>Alerts arrive as chat messages. For everything else there is a Mini App that opens in Telegram, with nothing to install.</p>
+    <div class="shots">
+      <figure><img src="/assets/miniapp/en-trips.webp" width="640" height="1030" loading="lazy" alt="WattsonBot Mini App, Trips tab: Tesla drives with distance, time and energy used"><figcaption>Trips: distance, time and energy for each drive</figcaption></figure>
+      <figure><img src="/assets/miniapp/en-charging.webp" width="640" height="1030" loading="lazy" alt="WattsonBot Mini App, Charging tab: Tesla charging sessions with energy added"><figcaption>Charging: sessions and energy added</figcaption></figure>
+      <figure><img src="/assets/miniapp/en-battery.webp" width="640" height="1030" loading="lazy" alt="WattsonBot Mini App, Battery tab: Tesla distance, consumption and energy charged over 30 days"><figcaption>Battery: consumption and totals by period</figcaption></figure>
+    </div>
+    <p class="fine" style="text-align:center;margin-top:28px;">Real app screens with sample data.</p>
+  </div>
+
   <!-- HOW IT WORKS -->
   <div class="doc-section" id="how">
-    <div class="section-eyebrow">03 / Under the hood</div>
+    <div class="section-eyebrow">04 / Under the hood</div>
     <h2>Our own engine. Zero ops.</h2>
     <p>WattsonBot isn't hosted TeslaMate. It has <strong>its own engine built on Tesla's official Fleet Telemetry</strong>: after you approve access, the car streams its data to our servers, and we build alerts, trips, charging history and stats from it. We keep it updated, backed up and running; you get the output in Telegram.</p>
     <div class="steps">
@@ -518,7 +569,7 @@
         <div class="step-num">4</div>
         <div class="step-body">
           <h3>Alerts start arriving</h3>
-          <p>Charging, battery, TPMS, drive summaries with cost — all in the same Telegram chat, plus 20+ commands for stats and history.</p>
+          <p><a href="tesla-charging-notifications.html">Charging</a>, battery, TPMS, drive summaries with cost — all in the same Telegram chat, plus 20+ commands for stats and history.</p>
         </div>
       </div>
     </div>
@@ -526,7 +577,7 @@
 
   <!-- FAQ -->
   <div class="doc-section" id="faq">
-    <div class="section-eyebrow">04 / FAQ</div>
+    <div class="section-eyebrow">05 / FAQ</div>
     <h2>Fair questions.</h2>
     <div class="faq-list">
       <div class="faq-item">
@@ -540,6 +591,10 @@
       <div class="faq-item">
         <h3>Can it control or unlock my car?</h3>
         <p>No. WattsonBot only reads vehicle data and never sends commands to the car. You can revoke access at any time in your Tesla account under third-party apps.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I export my data?</h3>
+        <p>Yes. Send /export in the bot, pick a period, and it sends your drives and charges as CSV files you can open in Excel.</p>
       </div>
       <div class="faq-item">
         <h3>Can I switch back to self-hosting later?</h3>
