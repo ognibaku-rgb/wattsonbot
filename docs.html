@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="theme-color" content="#f6f8fa">
+<meta name="theme-color" content="#0a1020">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -280,33 +280,33 @@
     border: 1.5px solid transparent;
   }
   .plan-card.featured {
-    background: var(--bg-dark); color: #f5f5f7;
+    background: var(--bg-dark); color: var(--ink);
     border-color: transparent;
   }
   .plan-name {
     font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em;
     color: var(--ink-mute); font-weight: 600; margin-bottom: 10px;
   }
-  .plan-card.featured .plan-name { color: #a1a1a6; }
+  .plan-card.featured .plan-name { color: var(--ink-mute); }
   .plan-price {
     font-size: 34px; font-weight: 700; letter-spacing: -0.03em;
     line-height: 1; margin-bottom: 18px; color: var(--ink);
   }
   .plan-price sup { font-size: 16px; font-weight: 600; }
   .plan-price span { font-size: 15px; font-weight: 400; color: var(--ink-mute); letter-spacing: -0.01em; }
-  .plan-card.featured .plan-price { color: #f5f5f7; }
-  .plan-card.featured .plan-price span { color: #a1a1a6; }
+  .plan-card.featured .plan-price { color: var(--ink); }
+  .plan-card.featured .plan-price span { color: var(--ink-mute); }
   .plan-features {
     list-style: none; padding: 0; margin: 0;
     border-top: 1px solid var(--line);
   }
-  .plan-card.featured .plan-features { border-top-color: rgba(255,255,255,.14); }
+  .plan-card.featured .plan-features { border-top-color: var(--line); }
   .plan-features li {
     padding: 10px 0; font-size: 13px; color: var(--ink-mute);
     border-bottom: 1px solid var(--line);
     display: flex; align-items: center; gap: 8px;
   }
-  .plan-card.featured .plan-features li { color: #a1a1a6; border-bottom-color: rgba(255,255,255,.1); }
+  .plan-card.featured .plan-features li { color: var(--ink-mute); border-bottom-color: var(--line); }
   .plan-features li:last-child { border-bottom: none; }
 
   /* ── FAQ ── */
@@ -375,7 +375,8 @@
   html .doc-section[id], html h3[id], html .faq-item[id] { scroll-margin-top: 120px; }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
+<link rel="stylesheet" href="/assets/tokens.v2.css">
+<link rel="stylesheet" href="/assets/pages.v2.css">
 
 </head>
 <body>
@@ -460,8 +461,8 @@
       <div class="step-card">
         <div class="step-num">5</div>
         <div class="step-body">
-          <h3>Free trial, then $5/month</h3>
-          <p>The bot confirms when the car sends its first data, and the 7-day free trial starts then. After the trial each month is a separate payment in Telegram (Stars or crypto), with no auto-renewal. Use the keyboard or type commands to query your car anytime.</p>
+          <h3>Free trial, then 500 Telegram Stars a month</h3>
+          <p>The bot confirms when the car sends its first data, and the 7-day free trial starts then. After the trial each month is a separate payment in Telegram Stars, with no auto-renewal. Use the keyboard or type commands to query your car anytime.</p>
         </div>
       </div>
     </div>
@@ -494,7 +495,7 @@
         <tr><td>⚙️ /settings</td><td>Configure language, currency, tariff, battery threshold, tyre pressure</td></tr>
         <tr><td>ℹ️ /status</td><td>Bot and MQTT connectivity status</td></tr>
         <tr><td>🔄 /reconnect</td><td>Force MQTT reconnect if live data has stopped updating</td></tr>
-        <tr><td>🟢 /live</td><td>Open the Mini App dashboard (Now, Drives, Charges, Trends)</td></tr>
+        <tr><td>🟢 /live</td><td>Open the Mini App dashboard (Car, Trips, Charging, Battery)</td></tr>
         <tr><td>🧮 /calc</td><td>Charge-time calculator, e.g. <code>/calc 32 80</code> for 32% → 80%, based on your own charging history</td></tr>
         <tr><td>📄 /report</td><td>HTML report for a trip or for the last 30 days</td></tr>
         <tr><td>📤 /export</td><td>Drives and charges as CSV files for Excel, for a chosen period</td></tr>
@@ -513,15 +514,15 @@
       <caption class="sr-only">Mini App tabs reference</caption>
       <thead><tr><th scope="col">Tab</th><th scope="col">What it shows</th></tr></thead>
       <tbody>
-        <tr><td>Now</td><td>Live speed, charge level, range, power and temperatures while you drive or charge; updates in real time</td></tr>
-        <tr><td>Drives</td><td>Trips with distance and energy used, a route map and details for each trip</td></tr>
-        <tr><td>Charges</td><td>Home and Supercharger sessions: energy added, power curve and cost</td></tr>
-        <tr><td>Trends</td><td>Battery health (usable capacity and state of health against factory spec, monthly), efficiency and charging habits</td></tr>
+        <tr><td>Car</td><td>Live speed, charge level, range, power and temperatures while you drive or charge; updates in real time</td></tr>
+        <tr><td>Trips</td><td>Trips with distance and energy used, a route map and details for each trip</td></tr>
+        <tr><td>Charging</td><td>Home and Supercharger sessions: energy added, power curve and cost</td></tr>
+        <tr><td>Battery</td><td>Battery health (usable capacity and state of health against factory spec, monthly), efficiency and charging habits</td></tr>
       </tbody>
     </table></div>
-    <p><strong>Periods.</strong> Drives and Charges have a <em>Today / Week / Month</em> switch. Month means the calendar month, from the 1st.</p>
-    <p><strong>Charts.</strong> Press and hold a chart (about half a second) to pin a tooltip, drag sideways to scrub it, hold again to remove it. The Now tab tries to keep the screen awake while it is open.</p>
-    <p><strong>Battery health.</strong> State of health is estimated from your charging history. It appears in <code>/stats</code> and on the Trends tab once enough sessions have been recorded.</p>
+    <p><strong>Periods.</strong> Trips and Charging have a <em>Today / Week / Month</em> switch. Month means the calendar month, from the 1st.</p>
+    <p><strong>Charts.</strong> Press and hold a chart (about half a second) to pin a tooltip, drag sideways to scrub it, hold again to remove it. The Car tab tries to keep the screen awake while it is open.</p>
+    <p><strong>Battery health.</strong> State of health is estimated from your charging history. It appears in <code>/stats</code> and on the Battery tab once enough sessions have been recorded.</p>
   </div>
 
   <!-- ALERTS -->
@@ -715,7 +716,7 @@
       </div>
       <div class="faq-item">
         <h3>How do I change my plan?</h3>
-        <p>Use 💳 /billing to see your subscription status and renew. There is no auto-renewal: each month is a separate payment in Telegram (Stars or crypto).</p>
+        <p>Use 💳 /billing to see your subscription status and renew. There is no auto-renewal: each month is a separate payment in Telegram Stars.</p>
       </div>
       <div class="faq-item">
         <h3>Why did I get a false drive alert?</h3>

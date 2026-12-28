@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="theme-color" content="#f6f8fa">
+<meta name="theme-color" content="#0a1020">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; frame-ancestors 'none';">
 
 <title>Альтернатива TeslaMate без своего сервера | WattsonBot</title>
-<meta name="description" content="Альтернатива TeslaMate без VPS и Docker: уведомления Tesla о зарядке, батарее, шинах и поездках прямо в Telegram. Хостинг на нас. Триал, затем $5/мес.">
+<meta name="description" content="Альтернатива TeslaMate без VPS и Docker: уведомления Tesla о зарядке, батарее, шинах и поездках прямо в Telegram. Хостинг на нас. Триал, затем 500 Stars в месяц.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://wattsonbot.org/ru/teslamate-alternative.html">
 <link rel="alternate" hreflang="en" href="https://wattsonbot.org/teslamate-alternative.html" />
@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://wattsonbot.org/ru/teslamate-alternative.html">
 <meta property="og:site_name" content="WattsonBot">
 <meta property="og:title" content="Альтернатива TeslaMate — уведомления Tesla без сервера">
-<meta property="og:description" content="Те же уведомления Tesla, ради которых ставят TeslaMate — но без VPS, Docker и обслуживания. Всё в Telegram. $5/мес.">
+<meta property="og:description" content="Те же уведомления Tesla, ради которых ставят TeslaMate — но без VPS, Docker и обслуживания. Всё в Telegram. 500 Stars в месяц.">
 <meta property="og:image" content="https://wattsonbot.org/og-image.jpg">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:locale:alternate" content="en_US">
@@ -30,7 +30,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Альтернатива TeslaMate — уведомления Tesla без сервера">
-<meta name="twitter:description" content="Те же уведомления Tesla, ради которых ставят TeslaMate — но без VPS, Docker и обслуживания. Всё в Telegram. $5/мес.">
+<meta name="twitter:description" content="Те же уведомления Tesla, ради которых ставят TeslaMate — но без VPS, Docker и обслуживания. Всё в Telegram. 500 Stars в месяц.">
 <meta name="twitter:image" content="https://wattsonbot.org/og-image.jpg">
 <meta name="twitter:image:alt" content="Альтернатива TeslaMate — уведомления Tesla без сервера">
 
@@ -103,7 +103,7 @@
       "name": "Сколько стоит?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "$5/мес за план Solo — одна машина, все уведомления, все команды, статистика и история. Есть бесплатный триал, автосписаний нет: каждый месяц — отдельная оплата в Telegram."
+        "text": "500 Telegram Stars в месяц за план Solo — одна машина, все уведомления, все команды, статистика и история. Есть бесплатный триал, автосписаний нет: каждый месяц — отдельная оплата в Telegram."
       }
     }
   ]
@@ -419,7 +419,8 @@
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
+<link rel="stylesheet" href="/assets/tokens.v2.css">
+<link rel="stylesheet" href="/assets/pages.v2.css">
 
 </head>
 <body>
@@ -489,7 +490,7 @@
         <thead><tr><th scope="col"></th><th scope="col">Self-hosted TeslaMate</th><th scope="col">WattsonBot</th></tr></thead>
         <tbody>
           <tr><td>До первого алерта</td><td>Вечер на установку + MQTT/Node-RED для уведомлений</td><td>Сразу после привязки машины</td></tr>
-          <tr><td>Цена в месяц</td><td>Бесплатный софт + VPS $5–10 + ваше время</td><td>$5, сначала бесплатный триал</td></tr>
+          <tr><td>Цена в месяц</td><td>Бесплатный софт + VPS $5–10 + ваше время</td><td>500 Telegram Stars (около $10 в американском App Store, декабрь 2026; вне магазинов приложений обычно дешевле), сначала бесплатный триал</td></tr>
           <tr><td>Обслуживание</td><td>Обновления, миграции, бэкапы, аптайм — всё на вас</td><td>Всё на нас</td></tr>
           <tr><td>Push-уведомления</td><td>Сделай сам: MQTT + Node-RED/скрипты</td><td>9 типов из коробки: зарядка, батарея, шины, поездки, Sentry, незапертая машина</td></tr>
           <tr><td>Куда смотреть</td><td>Grafana-дашборды в браузере</td><td>Telegram-чат, который и так открыт</td></tr>
@@ -507,7 +508,7 @@
       <table class="cmp-table cmp-hosted">
         <thead><tr><th scope="col"></th><th scope="col">WattsonBot</th><th scope="col">TeslaFi</th><th scope="col">Tessie</th></tr></thead>
         <tbody>
-          <tr><td>Цена</td><td>$5 в месяц, одна машина</td><td>$7.99 в месяц или $79.99 в год</td><td>$6.99 в месяц за машину, Pro — $12.99</td></tr>
+          <tr><td>Цена</td><td>500 Telegram Stars в месяц, одна машина (около $10 в американском App Store, декабрь 2026; вне магазинов приложений обычно дешевле)</td><td>$7.99 в месяц или $79.99 в год</td><td>$6.99 в месяц за машину, Pro — $12.99</td></tr>
           <tr><td>Пробный период</td><td>7 дней с первых данных</td><td>14 дней</td><td>Есть, срок на странице цен не указан</td></tr>
           <tr><td>Где смотреть</td><td>Чат и мини-апп в Telegram</td><td>Сайт, приложения для iOS и Android</td><td>Веб, приложения для телефона и часов</td></tr>
           <tr><td>Подойдёт, если нужны</td><td>Уведомления и быстрые ответы в Telegram</td><td>Подробный журнал с картами и отчётами</td><td>Отдельное приложение и автоматизации (Pro)</td></tr>
@@ -532,9 +533,9 @@
     <h2>Ваша история — внутри Telegram.</h2>
     <p>Уведомления приходят сообщениями в чат. Для остального есть мини-апп: он открывается прямо в Telegram, устанавливать ничего не нужно.</p>
     <div class="shots">
-      <figure><img src="/assets/miniapp/ru-trips.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Поездки»: поездки Tesla с расстоянием, временем и расходом энергии"><figcaption>Поездки: расстояние, время и расход каждой</figcaption></figure>
-      <figure><img src="/assets/miniapp/ru-charging.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Зарядка»: сессии зарядки Tesla и добавленная энергия"><figcaption>Зарядка: сессии и добавленная энергия</figcaption></figure>
-      <figure><img src="/assets/miniapp/ru-battery.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Батарея»: пробег, расход и заряженная энергия Tesla за 30 дней"><figcaption>Батарея: расход и итоги за период</figcaption></figure>
+      <figure><img src="/assets/miniapp/ru-trip.v2.webp" width="624" height="1350" loading="lazy" alt="Мини-апп WattsonBot, поездка Tesla на карте с графиком скорости и расходом"><figcaption>Поездка: маршрут, расход и скорость</figcaption></figure>
+      <figure><img src="/assets/miniapp/ru-charge.v2.webp" width="624" height="1350" loading="lazy" alt="Мини-апп WattsonBot, зарядка Tesla со стоимостью и графиком мощности"><figcaption>Зарядка: сколько добавлено, цена и мощность</figcaption></figure>
+      <figure><img src="/assets/miniapp/ru-battery.v2.webp" width="624" height="1350" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Батарея»: заряд, запас хода, ёмкость и здоровье батареи Tesla"><figcaption>Батарея: заряд, ёмкость и здоровье</figcaption></figure>
     </div>
     <p class="fine" style="text-align:center;margin-top:28px;">Настоящие экраны приложения с примерами данных.</p>
   </div>
@@ -562,8 +563,8 @@
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h3>Бесплатный триал, затем $5/мес</h3>
-          <p>7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний.</p>
+          <h3>Бесплатный триал, затем 500 Telegram Stars в месяц</h3>
+          <p>7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram Stars, без автосписаний.</p>
         </div>
       </div>
       <div class="step-card">
@@ -607,7 +608,7 @@
       </div>
       <div class="faq-item">
         <h3>Сколько стоит?</h3>
-        <p>$5/мес за план Solo — одна машина, все уведомления, все команды, статистика и история. Есть бесплатный триал, автосписаний нет: каждый месяц — отдельная оплата в Telegram.</p>
+        <p>500 Telegram Stars в месяц за план Solo — одна машина, все уведомления, все команды, статистика и история. Есть бесплатный триал, автосписаний нет: каждый месяц — отдельная оплата в Telegram.</p>
       </div>
     </div>
   </div>
@@ -615,13 +616,13 @@
 </div><!-- /doc-body -->
 
 <!-- FINAL CTA -->
-<div class="final-cta">
+<div class="final-cta"><div class="final-in">
   <h2>Без сервера.<br/>Со всеми уведомлениями.</h2>
-  <p>Бесплатный триал, затем $5/мес. Без автосписаний.</p>
+  <p>Бесплатный триал, затем 500 Telegram Stars в месяц. Без автосписаний.</p>
   <div class="cta-row">
     <a href="https://t.me/WattsonEVBot?start=seo_tm_alt_ru" class="btn btn-primary" data-cta="final_cta">Открыть в Telegram</a>
   </div>
-</div>
+</div></div>
 
 </main>
 

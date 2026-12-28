@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="theme-color" content="#f6f8fa">
+<meta name="theme-color" content="#0a1020">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -280,33 +280,33 @@
     border: 1.5px solid transparent;
   }
   .plan-card.featured {
-    background: var(--bg-dark); color: #f5f5f7;
+    background: var(--bg-dark); color: var(--ink);
     border-color: transparent;
   }
   .plan-name {
     font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em;
     color: var(--ink-mute); font-weight: 600; margin-bottom: 10px;
   }
-  .plan-card.featured .plan-name { color: #a1a1a6; }
+  .plan-card.featured .plan-name { color: var(--ink-mute); }
   .plan-price {
     font-size: 34px; font-weight: 700; letter-spacing: -0.03em;
     line-height: 1; margin-bottom: 18px; color: var(--ink);
   }
   .plan-price sup { font-size: 16px; font-weight: 600; }
   .plan-price span { font-size: 15px; font-weight: 400; color: var(--ink-mute); letter-spacing: -0.01em; }
-  .plan-card.featured .plan-price { color: #f5f5f7; }
-  .plan-card.featured .plan-price span { color: #a1a1a6; }
+  .plan-card.featured .plan-price { color: var(--ink); }
+  .plan-card.featured .plan-price span { color: var(--ink-mute); }
   .plan-features {
     list-style: none; padding: 0; margin: 0;
     border-top: 1px solid var(--line);
   }
-  .plan-card.featured .plan-features { border-top-color: rgba(255,255,255,.14); }
+  .plan-card.featured .plan-features { border-top-color: var(--line); }
   .plan-features li {
     padding: 10px 0; font-size: 13px; color: var(--ink-mute);
     border-bottom: 1px solid var(--line);
     display: flex; align-items: center; gap: 8px;
   }
-  .plan-card.featured .plan-features li { color: #a1a1a6; border-bottom-color: rgba(255,255,255,.1); }
+  .plan-card.featured .plan-features li { color: var(--ink-mute); border-bottom-color: var(--line); }
   .plan-features li:last-child { border-bottom: none; }
 
   /* ── FAQ ── */
@@ -376,7 +376,8 @@
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
+<link rel="stylesheet" href="/assets/tokens.v2.css">
+<link rel="stylesheet" href="/assets/pages.v2.css">
 
 </head>
 <body>
@@ -461,8 +462,8 @@
       <div class="step-card">
         <div class="step-num">5</div>
         <div class="step-body">
-          <h3>Бесплатный пробный период, затем $5/месяц</h3>
-          <p>Бот подтвердит, когда машина пришлёт первые данные, и с этого момента идёт 7-дневный пробный период. Дальше каждый месяц — отдельная оплата в Telegram (Stars или крипта), без автосписаний. Управляйте машиной запросами с клавиатуры или командами в любой момент.</p>
+          <h3>Бесплатный пробный период, затем 500 Telegram Stars в месяц</h3>
+          <p>Бот подтвердит, когда машина пришлёт первые данные, и с этого момента идёт 7-дневный пробный период. Дальше каждый месяц — отдельная оплата в Telegram Stars, без автосписаний. Управляйте машиной запросами с клавиатуры или командами в любой момент.</p>
         </div>
       </div>
     </div>
@@ -495,7 +496,7 @@
         <tr><td>⚙️ /settings</td><td>Язык, валюта, тариф, порог заряда, давление шин</td></tr>
         <tr><td>ℹ️ /status</td><td>Состояние бота и MQTT-соединения</td></tr>
         <tr><td>🔄 /reconnect</td><td>Принудительный реконнект MQTT</td></tr>
-        <tr><td>🟢 /live</td><td>Открыть дашборд Mini App (Сейчас, Поездки, Зарядки, Тренды)</td></tr>
+        <tr><td>🟢 /live</td><td>Открыть дашборд Mini App (Авто, Поездки, Зарядка, Батарея)</td></tr>
         <tr><td>🧮 /calc</td><td>Калькулятор зарядки, например <code>/calc 32 80</code> — с 32% до 80%, по вашей собственной истории зарядок</td></tr>
         <tr><td>📄 /report</td><td>HTML-отчёт по поездке или за последние 30 дней</td></tr>
         <tr><td>📤 /export</td><td>Поездки и зарядки в файлах CSV для Excel за выбранный период</td></tr>
@@ -514,15 +515,15 @@
       <caption class="sr-only">Вкладки Mini App</caption>
       <thead><tr><th scope="col">Вкладка</th><th scope="col">Что показывает</th></tr></thead>
       <tbody>
-        <tr><td>Сейчас</td><td>Скорость, заряд, запас хода, мощность и температуры в реальном времени в поездке и на зарядке</td></tr>
+        <tr><td>Авто</td><td>Скорость, заряд, запас хода, мощность и температуры в реальном времени в поездке и на зарядке</td></tr>
         <tr><td>Поездки</td><td>Поездки с расстоянием и расходом энергии, карта маршрута и подробности по каждой поездке</td></tr>
-        <tr><td>Зарядки</td><td>Домашние зарядки и Supercharger: сколько добавлено, кривая мощности и стоимость</td></tr>
-        <tr><td>Тренды</td><td>Здоровье батареи (реальная ёмкость и износ относительно заводской, по месяцам), эффективность и привычки зарядки</td></tr>
+        <tr><td>Зарядка</td><td>Домашние зарядки и Supercharger: сколько добавлено, кривая мощности и стоимость</td></tr>
+        <tr><td>Батарея</td><td>Здоровье батареи (реальная ёмкость и износ относительно заводской, по месяцам), эффективность и привычки зарядки</td></tr>
       </tbody>
     </table></div>
-    <p><strong>Периоды.</strong> На вкладках «Поездки» и «Зарядки» есть переключатель <em>Сегодня / Неделя / Месяц</em>. Месяц — календарный, с 1-го числа.</p>
-    <p><strong>Графики.</strong> Удерживайте палец на графике (около полсекунды), чтобы закрепить подсказку, проведите вбок, чтобы двигать её, и удерживайте снова, чтобы убрать. Пока открыта вкладка «Сейчас», она старается не давать экрану гаснуть.</p>
-    <p><strong>Здоровье батареи.</strong> Оценивается по истории ваших зарядок. Показывается в <code>/stats</code> и на вкладке «Тренды», когда накоплено достаточно сессий.</p>
+    <p><strong>Периоды.</strong> На вкладках «Поездки» и «Зарядка» есть переключатель <em>Сегодня / Неделя / Месяц</em>. Месяц — календарный, с 1-го числа.</p>
+    <p><strong>Графики.</strong> Удерживайте палец на графике (около полсекунды), чтобы закрепить подсказку, проведите вбок, чтобы двигать её, и удерживайте снова, чтобы убрать. Пока открыта вкладка «Авто», она старается не давать экрану гаснуть.</p>
+    <p><strong>Здоровье батареи.</strong> Оценивается по истории ваших зарядок. Показывается в <code>/stats</code> и на вкладке «Батарея», когда накоплено достаточно сессий.</p>
   </div>
 
   <!-- ALERTS -->
