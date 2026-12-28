@@ -24,10 +24,10 @@
 
 ```
 1. Open @WattsonEVBot and press /start
-2. Choose a plan — or start with a free 48-hour trial
-3. Pay with ⭐ Telegram Stars
-4. Tap "Log in with Tesla" and approve read-only access on Tesla's own page
-5. Receive real-time alerts and use /status, /battery, /location and more
+2. Tap "Log in with Tesla" and approve read-only access on Tesla's own page
+3. The free 7-day trial starts with the car's first data
+4. Receive real-time alerts and use /status, /battery, /location and more
+5. To continue after the trial, pay with ⭐ Telegram Stars in /billing
 ```
 
 The car sends its data through Tesla's official **Fleet Telemetry**. It is kept in a shared telemetry database with access separated per car.
