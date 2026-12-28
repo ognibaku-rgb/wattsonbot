@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="theme-color" content="#f6f8fa">
+<meta name="theme-color" content="#0a1020">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -146,8 +146,8 @@
 </script>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
-<link rel="stylesheet" href="/assets/site.v1.css?v=6">
+<link rel="stylesheet" href="/assets/tokens.v2.css">
+<link rel="stylesheet" href="/assets/site.v2.css">
 
 </head>
 <body>
@@ -175,212 +175,106 @@
         <span aria-hidden="true">·</span>
         <a class="on" id="lang-ru" href="/ru/" hreflang="ru" aria-current="page">RU</a>
       </div>
-      <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-link" style="font-size:13px;" data-cta="nav">Открыть в Telegram</a>
+      <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-quiet btn-small" data-cta="nav">Открыть в Telegram</a>
     </div>
   </div>
 </nav>
 
 <main id="main">
+
 <!-- HERO -->
 <header class="hero" data-screen-label="01 Hero">
-  <h1 class="display"><span class="eyebrow">Бот мониторинга Tesla в Telegram</span> Ваша Tesla. <br/>Всегда под рукой.</h1>
-  <p class="lede">Мгновенные уведомления о зарядке, батарее, давлении в шинах и поездках. Прямо в Telegram, в момент события.</p>
-  <div class="cta-row">
-    <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-primary" data-cta="hero">Начать бесплатно в Telegram</a>
-    <a href="#how" class="btn btn-link">Как это работает</a>
-  </div>
-  <p class="hero-note">7 дней бесплатно · без карты · затем 500 Telegram Stars в месяц</p>
-  <ul class="hero-trust">
-    <li>Вход на странице Tesla</li>
-    <li>Пароль не передаётся</li>
-    <li>Отзыв доступа в любой момент</li>
-  </ul>
-  <p class="limits-note">16+ · не для жителей ЕС, ЕЭЗ, Великобритании и Швейцарии · <a href="#limits">все ограничения</a></p>
-
-  <div class="hero-stage">
-    <div class="stage-bg">
-      <div class="stage-tesla">
-        <div class="car-card">
-          <div class="car-card-head">
-            <div>
-              <div class="car-card-name">Model 3 Performance</div>
-              <div class="car-card-sub">Дом · Гараж</div>
-            </div>
-            <div class="car-card-status">Зарядка</div>
-          </div>
-          <div class="car-card-big">62<sup>%</sup></div>
-          <div class="car-card-big-sub">290 км запаса · до 80% — 38 мин</div>
-          <div class="car-card-bar"><span></span></div>
-          <div class="car-card-row">
-            <div><span class="k">Мощность</span><span class="v">11 кВт</span></div>
-            <div><span class="k">Салон</span><span class="v">21°C</span></div>
-            <div><span class="k">Лимит</span><span class="v">80%</span></div>
-          </div>
-        </div>
+  <div class="hero-in">
+    <div>
+      <h1 class="display"><span class="eyebrow">Бот мониторинга Tesla в Telegram</span> Ваша Tesla. <br/>Всегда под рукой.</h1>
+      <p class="lede">Мгновенные уведомления о зарядке, батарее, давлении в шинах и поездках. Прямо в Telegram, в момент события.</p>
+      <div class="cta-row">
+        <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-primary" data-cta="hero">Начать бесплатно в Telegram</a>
+        <a href="#how" class="btn btn-quiet">Как это работает</a>
       </div>
-
-      <div class="phone-card">
-        <div class="phone-head">
-          <div class="phone-avatar" aria-hidden="true">⚡</div>
-          <div>
-            <div class="phone-name">WattsonBot</div>
-            <div class="phone-sub">Пример уведомлений</div>
-          </div>
-        </div>
-        <div class="phone-msg"><span class="t">22:14</span>🔌 <b>Зарядка началась!</b>
-Заряд: 47% → 80% · 11 кВт · ~1 ч 20 мин</div>
-        <div class="phone-msg"><span class="t">23:36</span>✅ <b>Зарядка завершена!</b>
-Заряд: 80%
-⚡ Добавлено: 31.2 кВт·ч
-⏱ Длительность: 1 ч 22 мин
-💰 Стоимость: $4.68</div>
-        <div class="phone-msg"><span class="t">07:52</span>🚗 <b>Поездка началась!</b>
-Заряд: 78% · 320 км запаса</div>
-        <div class="phone-msg"><span class="t">08:10</span>⚠️ Низкое давление в шине (перед-лево): 2.1 бар!</div>
-      </div>
+      <p class="hero-note">7 дней бесплатно · без карты · затем 500 Telegram Stars в месяц</p>
+      <ul class="hero-trust">
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Вход на странице Tesla, пароль не передаётся</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Только чтение: команд машине нет</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Работает в Telegram на iOS, Android, Mac, Windows и в браузере</li>
+      </ul>
+      <p class="limits-note">16+ · не для жителей ЕС, ЕЭЗ, Великобритании и Швейцарии · <a href="#limits">все ограничения</a></p>
     </div>
+    <figure class="stage">
+      <div class="phone"><img src="/assets/miniapp/ru-car.v2.webp" width="624" height="1350" fetchpriority="high" alt="Мини-апп WattsonBot, вкладка «Авто»: заряд, реальный запас хода, замок, температура в салоне и место Tesla"></div>
+      <div class="chat" role="group" aria-label="Пример уведомлений в чате">
+        <div class="msg card"><time>21:12</time>🔌 <b>Зарядка началась!</b>
+Заряд: 42% → 80%</div>
+        <div class="msg card"><time>01:12</time>✅ <b>Зарядка завершена!</b>
+Заряд: 80%
+⚡ Добавлено: 28.4 кВт·ч
+💰 Стоимость: $5.11</div>
+        <div class="msg card"><time>17:31</time>🚗 <b>Поездка началась!</b>
+Заряд: 78% · 358 км запаса</div>
+        <div class="msg card"><time>17:54</time>⚠️ Низкое давление в шине (перед-лево): 2.1 бар!</div>
+      </div>
+      <figcaption>Приложение и уведомления с примерами данных.</figcaption>
+    </figure>
   </div>
 </header>
 
-<!-- BIG TILES -->
-<section id="features" data-screen-label="02 Features">
+<!-- MINI APP -->
+<section id="miniapp" data-screen-label="02 Mini App">
   <div class="wrap">
-    <div class="section-eyebrow">Возможности</div>
-    <h2 class="headline">Всё необходимое. <br/><span style="color:var(--ink-mute)">И ничего лишнего.</span></h2>
-
-    <div class="tile-grid">
-      <!-- Big charging tile -->
-      <div class="tile dark col-7">
-        <div class="tile-top">
-          <div class="tile-meta">Зарядка</div>
-          <h3 class="tile-title">Знайте момент, когда пошёл ток.</h3>
-          <p class="tile-body">Подключили — и забыли. WattsonBot сообщит, когда зарядка началась, остановилась или достигла цели. Из любой точки мира.</p>
-        </div>
-        <div class="tile-art">
-          <div class="art-bolt">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M13 2L4.5 14h6L9 22l9.5-12h-6L13 2z" fill="#38bdf8"/>
-            </svg>
-          </div>
-        </div>
+    <h2 class="headline">Ваша машина — как живой дашборд.</h2>
+    <p class="section-sub">Откройте Mini App из бота одним касанием. Без отдельного приложения и без нового входа.</p>
+    <div class="shots" tabindex="0" role="group" aria-label="Ваша машина — как живой дашборд.">
+      <div class="shot">
+        <div class="phone"><img src="/assets/miniapp/ru-trip.v2.webp" width="624" height="1350" loading="lazy" alt="Мини-апп WattsonBot: поездка Tesla на карте с графиком скорости и расходом"></div>
+        <h3>Поездки</h3><p>Маршрут в цветах скорости, расход и возврат энергии, графики скорости, мощности и нагрева.</p>
       </div>
-
-      <!-- Battery tile -->
-      <div class="tile col-5">
-        <div class="tile-top">
-          <div class="tile-meta">Монитор батареи</div>
-          <h3 class="tile-title">Никогда не застрянете.</h3>
-          <p class="tile-body">Предупреждение о низком заряде до того, как станет поздно. Настраивайте свой порог.</p>
-        </div>
-        <div class="tile-art" style="justify-content: start;">
-          <div class="art-battery">
-            <div class="art-battery-label">78%  ·  320 км</div>
-          </div>
-        </div>
+      <div class="shot">
+        <div class="phone"><img src="/assets/miniapp/ru-charge.v2.webp" width="624" height="1350" loading="lazy" alt="Мини-апп WattsonBot: быстрая зарядка Tesla со стоимостью и графиком мощности"></div>
+        <h3>Зарядка</h3><p>Сколько добавлено, сколько стоило и как падала мощность по мере заряда.</p>
       </div>
-
-      <!-- Stats tile -->
-      <div class="tile col-5">
-        <div class="tile-top">
-          <div class="tile-meta">Статистика и история</div>
-          <h3 class="tile-title">Журнал каждого кВт·ч.</h3>
-          <p class="tile-body">Запас хода, температура, история зарядок — по запросу, в обычной переписке.</p>
-        </div>
-        <div class="tile-art">
-          <div class="art-chart">
-            <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
-              <defs>
-                <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#0284c7" stop-opacity="0.3"/>
-                  <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
-                </linearGradient>
-              </defs>
-              <path d="M0,180 L40,160 L80,170 L120,120 L160,140 L200,90 L240,110 L280,60 L320,80 L360,40 L400,55 L400,240 L0,240 Z" fill="url(#g1)"/>
-              <path d="M0,180 L40,160 L80,170 L120,120 L160,140 L200,90 L240,110 L280,60 L320,80 L360,40 L400,55" fill="none" stroke="#0284c7" stroke-width="2.5"/>
-            </svg>
-          </div>
-        </div>
+      <div class="shot">
+        <div class="phone"><img src="/assets/miniapp/ru-battery.v2.webp" width="624" height="1350" loading="lazy" alt="Мини-апп WattsonBot: заряд, запас хода, ёмкость и здоровье батареи Tesla"></div>
+        <h3>Батарея</h3><p>Ёмкость сейчас по сравнению с новой батареей и как она меняется по месяцам.</p>
       </div>
-
-      <!-- TPMS / Drive / Alerts -->
-      <div class="tile col-7" style="background: var(--bg-dark); color: #f5f5f7;">
-        <div class="tile-top">
-          <div class="tile-meta" style="color:#a1a1a6;">События поездки</div>
-          <h3 class="tile-title">Каждая поездка с отчётом.</h3>
-          <p class="tile-body" style="color:#a1a1a6;">Старт и финиш с локацией, расстоянием и расходом энергии — тихий журнал ваших маршрутов.</p>
-        </div>
-        <div class="tile-art">
-          <svg viewBox="0 0 600 200" style="width:100%; height: 180px;" aria-hidden="true">
-            <path d="M40,160 Q200,40 300,100 T560,80" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
-            <circle cx="40" cy="160" r="6" fill="#38bdf8"/>
-            <circle cx="560" cy="80" r="6" fill="#38bdf8"/>
-            <text x="56" y="180" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">ДОМ</text>
-            <text x="500" y="68" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">ЗАРЯДКА</text>
-          </svg>
-        </div>
+      <div class="shot">
+        <div class="phone"><img src="/assets/miniapp/ru-drive.v2.webp" width="624" height="1350" loading="lazy" alt="Мини-апп WattsonBot: скорость, мощность и карта Tesla во время поездки"></div>
+        <h3>В пути</h3><p>Скорость, мощность и карта в реальном времени, пока вы едете.</p>
       </div>
     </div>
+    <p class="shots-note">Настоящие экраны приложения с примерами данных. Карта © участники OpenStreetMap.</p>
+  </div>
+</section>
 
-    <!-- Everything else in one compact block -->
-    <div class="fc-head">
-      <div class="section-eyebrow">Новое</div>
-      <h2 class="fc-h2">Больше, чем уведомления.</h2>
-      <p class="section-sub">Mini App, здоровье батареи и отчёты — всё в том же чате.</p>
-    </div>
-    <ul class="fc-grid">
-      <li class="fc">
-        <span class="fc-tag">TPMS</span>
-        <h3 class="fc-title">Давление в шинах</h3>
-        <p class="fc-body">Мгновенные оповещения, если давление выходит из нормы. Остановитесь до того, как поедете на спущенной.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">CONTROL</span>
-        <h3 class="fc-title">Гибкая настройка</h3>
-        <p class="fc-body">Включайте и отключайте каждый тип уведомлений прямо в Telegram. Без приложения. Без меню.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">SECURE</span>
-        <h3 class="fc-title">Вход через Tesla</h3>
-        <p class="fc-body">Вход — на официальной странице Tesla. Пароль не передаётся, команд машине нет — только чтение данных, доступ отзывается в аккаунте Tesla в любой момент.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">MINI APP</span>
-        <h3 class="fc-title">Дашборд прямо в Telegram</h3>
-        <p class="fc-body">Поездки, зарядки, тренды и живая вкладка «Сейчас» в одном Mini App. Переключатель: сегодня, неделя, месяц.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">BATTERY HEALTH</span>
-        <h3 class="fc-title">Здоровье батареи под контролем</h3>
-        <p class="fc-body">Реальная ёмкость и износ относительно заводской, помесячный тренд — в /stats и в Mini App.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">CHARGE CALC</span>
-        <h3 class="fc-title">Сколько заряжаться?</h3>
-        <p class="fc-body">/calc 32 80 покажет время и стоимость зарядки с 32% до 80% — по вашей собственной истории зарядок.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">REPORTS</span>
-        <h3 class="fc-title">Отчёты о поездках</h3>
-        <p class="fc-body">Отчёт по любой поездке и сводка за 30 дней со сравнением по дням. Открывается одной кнопкой из карточки поездки.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">CAR MESSAGES</span>
-        <h3 class="fc-title">Сообщения от машины</h3>
-        <p class="fc-body">Предупреждения, которые машина показывает на экране, приходят и в Telegram — не нужно открывать приложение Tesla.</p>
-      </li>
+<!-- FEATURES -->
+<section id="features" data-screen-label="03 Features">
+  <div class="wrap">
+    <h2 class="headline">Всё необходимое. <br/>И ничего лишнего.</h2>
+    <ul class="rows">
+      <li><span class="ico c-green"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5.5 13.5H11L10 21l8-11h-5.5z"/></svg></span><div><h3>Зарядка</h3><p>WattsonBot сообщит, когда зарядка началась, остановилась или достигла цели. Из любой точки мира.</p></div></li>
+      <li><span class="ico c-green"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="17" height="10" rx="2.4"/><path d="M21.5 10.5v3M6 10v4M9.5 10v4"/></svg></span><div><h3>Низкий заряд</h3><p>Предупреждение о низком заряде до того, как станет поздно. Настраивайте свой порог.</p></div></li>
+      <li><span class="ico c-blue"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.2" cy="18" r="2.3"/><circle cx="17.8" cy="6" r="2.3"/><path d="M6.2 15.7C6.2 10.6 17.8 13.4 17.8 8.3"/></svg></span><div><h3>Каждая поездка с отчётом</h3><p>Старт и финиш с локацией, расстоянием и расходом энергии.</p></div></li>
+      <li><span class="ico c-yellow"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="3.4"/></svg></span><div><h3>Давление в шинах</h3><p>Мгновенные оповещения, если давление выходит из нормы. Остановитесь до того, как поедете на спущенной.</p></div></li>
+      <li><span class="ico c-yellow"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5 2.8 20h18.4z"/><path d="M12 10v4.5M12 17.2v.1"/></svg></span><div><h3>Сообщения от машины</h3><p>Предупреждения, которые машина показывает на экране, приходят и в Telegram.</p></div></li>
+      <li><span class="ico c-blue"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3S3.2 15.2 3.2 9.2A4.7 4.7 0 0 1 12 6.9a4.7 4.7 0 0 1 8.8 2.3c0 6-8.8 11.1-8.8 11.1z"/><path d="M6.5 11.8h2.6l1.4-2.5 2.2 4.7 1.4-2.2h3.4"/></svg></span><div><h3>Здоровье батареи под контролем</h3><p>Реальная ёмкость и износ относительно заводской, тренд по месяцам.</p></div></li>
+      <li><span class="ico"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 7v5.3l3.3 2"/></svg></span><div><h3>Сколько заряжаться?</h3><p>/calc 32 80 покажет время и стоимость зарядки с 32% до 80% — по вашей собственной истории зарядок.</p></div></li>
+      <li><span class="ico"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="m7.5 14.5 3.5-4 3 2.5 5-6"/></svg></span><div><h3>Отчёты о поездках</h3><p>Отчёт по любой поездке и сводка за 30 дней со сравнением по дням.</p></div></li>
+      <li><span class="ico"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.4"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg></span><div><h3>Журнал каждого кВт·ч</h3><p>Запас хода, температура и история зарядок — по запросу, в обычной переписке.</p></div></li>
+      <li><span class="ico"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/></svg></span><div><h3>Только нужные уведомления</h3><p>Включайте и отключайте каждый тип уведомлений прямо в Telegram.</p></div></li>
     </ul>
   </div>
 </section>
 
-<!-- ROUTE REPLAY TEASER -->
+<!-- ROUTE REPLAY -->
 <section id="replay">
-  <div class="wrap" style="text-align:center;">
-    <div class="section-eyebrow">Маршрут поездки</div>
-    <h2 class="headline center">Видно, куда ушёл запас хода.</h2>
-    <p class="section-sub center">Каждая поездка возвращается картой в цветах скорости — заряд, маршрут и где машина встала на зарядку. Попробуй интерактивное демо.</p>
-    <div class="replay-embed" data-src="route-replay.html?embed=1">
+  <div class="wrap replay">
+    <div>
+      <h2 class="headline">Видно, куда ушёл запас хода.</h2>
+      <p class="section-sub">Каждая поездка возвращается картой в цветах скорости: заряд, маршрут и где машина встала на зарядку. Попробуйте интерактивное демо.</p>
+      <a href="route-replay.html" class="btn btn-quiet" data-cta="route_replay_teaser">Открыть демо</a>
+    </div>
+    <div class="replay-embed card" data-src="route-replay.html?embed=1">
       <svg viewBox="0 0 900 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Маршрут поездки в цветах скорости, пример">
-        <rect width="900" height="420" fill="#0d1117"/>
+        <rect width="900" height="420" fill="#111b2e"/>
         <g stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" fill="none"><path d="M0,60 H900"/><path d="M0,120 H900"/><path d="M0,180 H900"/><path d="M0,240 H900"/><path d="M0,300 H900"/><path d="M0,360 H900"/><path d="M100,0 V420"/><path d="M200,0 V420"/><path d="M300,0 V420"/><path d="M400,0 V420"/><path d="M500,0 V420"/><path d="M600,0 V420"/><path d="M700,0 V420"/><path d="M800,0 V420"/></g>
         <g fill="none" stroke-width="7" stroke-linecap="round">
         <path d="M70,320 L130,300" stroke="#2ecc71"/>
@@ -396,124 +290,58 @@
         <path d="M720,115 L790,90" stroke="#e67e22"/>
         <path d="M790,90 L850,70" stroke="#3498db"/>
         </g>
-        <circle cx="70" cy="320" r="9" fill="#2ecc71" stroke="#0d1117" stroke-width="3"/>
-        <circle cx="850" cy="70" r="9" fill="#e74c3c" stroke="#0d1117" stroke-width="3"/>
+        <circle cx="70" cy="320" r="9" fill="#2ecc71" stroke="#111b2e" stroke-width="3"/>
+        <circle cx="850" cy="70" r="9" fill="#e74c3c" stroke="#111b2e" stroke-width="3"/>
       </svg>
-      <button type="button" class="replay-open btn btn-primary">▶ Запустить демо</button>
+      <button type="button" class="replay-open btn btn-primary">Запустить демо</button>
     </div>
-    <a href="route-replay.html" class="btn btn-link" data-cta="route_replay_teaser">Открыть демо</a>
-  </div>
-</section>
-
-<!-- MINI APP SHOWCASE -->
-<section class="alt" id="miniapp" data-screen-label="02b Mini App">
-  <div class="wrap">
-    <div style="text-align:center;">
-      <div class="section-eyebrow">Mini App</div>
-      <h2 class="headline center">Ваша машина — как живой дашборд.</h2>
-      <p class="section-sub center">Откройте из бота одним касанием. Четыре вкладки, без отдельного приложения и без нового входа.</p>
-    </div>
-    <div class="mini-grid">
-      <div class="mini-item">
-        <div class="mini-phone"><img src="/assets/miniapp/ru-car.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Машина»: заряд, запас хода и показатели батареи Tesla"></div>
-        <div class="mini-cap"><h3>Авто</h3><p>Заряд, реальный запас хода и показания батареи — в реальном времени в поездке и на зарядке.</p></div>
-      </div>
-      <div class="mini-item">
-        <div class="mini-phone"><img src="/assets/miniapp/ru-trips.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Поездки»: поездки Tesla с расстоянием и расходом энергии"></div>
-        <div class="mini-cap"><h3>Поездки</h3><p>Все поездки с расстоянием и расходом. Переключайтесь: сегодня, неделя, месяц.</p></div>
-      </div>
-      <div class="mini-item">
-        <div class="mini-phone"><img src="/assets/miniapp/ru-charging.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Зарядка»: сессии зарядки Tesla с энергией и мощностью"></div>
-        <div class="mini-cap"><h3>Зарядка</h3><p>Зарядки: сколько добавлено и на какой мощности — за день, неделю или месяц.</p></div>
-      </div>
-      <div class="mini-item">
-        <div class="mini-phone"><img src="/assets/miniapp/ru-battery.webp" width="640" height="1030" loading="lazy" alt="Мини-апп WattsonBot, вкладка «Батарея»: динамика батареи и расхода Tesla"></div>
-        <div class="mini-cap"><h3>Батарея</h3><p>Пробег, расход, зарядки и тренды батареи за 7 дней, 30 дней или всё время.</p></div>
-      </div>
-    </div>
-    <p class="mini-note">Настоящие экраны приложения с примерами данных.</p>
-  </div>
-</section>
-
-<!-- STATEMENT -->
-<section class="statement">
-  <h2>Следите за машиной. <em>Откуда угодно.</em></h2>
-  <p class="section-sub center">Никаких новых приложений. Никаких новых аккаунтов. Знакомый чат — с ещё одной полезной функцией.</p>
-  <div class="ticker">
-    <span>iOS</span>
-    <span>Android</span>
-    <span>Web</span>
-    <span>macOS</span>
-    <span>Telegram Desktop</span>
   </div>
 </section>
 
 <!-- HOW IT WORKS -->
-<section class="dark" id="how" data-screen-label="03 How it works">
+<section id="how" data-screen-label="04 How it works">
   <div class="wrap">
-    <div class="section-eyebrow" style="color:#a1a1a6;">Настройка</div>
-    <h2 class="headline">Готово к работе. <br/><span style="color:#86868b;">За несколько шагов.</span></h2>
-
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">STEP 01</div>
-        <div class="step-title">Откройте бота</div>
-        <p class="step-body">Найдите @WattsonEVBot в Telegram и нажмите Старт.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">STEP 02</div>
-        <div class="step-title">Подключите Tesla</div>
-        <div class="step-body"><ol class="step-list"><li>Нажмите в боте «Подключить Tesla» и откройте страницу.</li><li>Выберите регион аккаунта, примите Условия и Политику конфиденциальности (две галочки) и нажмите «Войти через Tesla». Аккаунт Wattson создаётся на этом же шаге.</li><li>Разрешите доступ к данным и местоположению машины, вернитесь в бота и выберите машину.</li><li>Если бот попросит: добавьте ключ Wattson в приложении Tesla и включите в машине, в разделе «Безопасность», передачу данных.</li></ol>Разрешения на управление машиной Wattson не просит — ни с ключом, ни без него.</div>
-        <a class="btn-link" style="font-size:14px;display:inline-block;margin-top:4px;" href="../ru/docs.html#token-faq">Не знаете как? Смотрите инструкцию (2 минуты)</a>
-      </div>
-      <div class="step">
-        <div class="step-num">STEP 03</div>
-        <div class="step-title">Бесплатный пробный период, затем 500 Telegram Stars в месяц</div>
-        <p class="step-body">7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram Stars, без автосписаний.</p>
-      </div>
-    </div>
+    <h2 class="headline">Готово к работе за несколько шагов.</h2>
+    <ol class="steps">
+      <li class="step"><span class="step-num" aria-hidden="true">1</span><h3>Откройте бота</h3><p class="step-body">Найдите @WattsonEVBot в Telegram и нажмите Старт.</p></li>
+      <li class="step"><span class="step-num" aria-hidden="true">2</span><h3>Подключите Tesla</h3>
+        <div class="step-body"><ol class="step-list"><li>Нажмите в боте «Подключить Tesla» и откройте страницу.</li><li>Выберите регион аккаунта, примите Условия и Политику конфиденциальности (две галочки) и нажмите «Войти через Tesla». Аккаунт Wattson создаётся на этом же шаге.</li><li>Разрешите доступ к данным и местоположению машины, вернитесь в бота и выберите машину.</li><li>Если бот попросит: добавьте ключ Wattson в приложении Tesla и включите в машине, в разделе «Безопасность», передачу данных.</li></ol>Разрешения на управление машиной Wattson не просит — ни с ключом, ни без него.<br><a href="../ru/docs.html#token-faq">Не знаете как? Смотрите инструкцию (2 минуты)</a></div></li>
+      <li class="step"><span class="step-num" aria-hidden="true">3</span><h3>Бесплатный пробный период, затем 500 Telegram Stars в месяц</h3><p class="step-body">7-дневный пробный период начинается, когда машина пришлёт первые данные. Дальше каждый месяц — отдельная оплата в Telegram Stars, без автосписаний.</p></li>
+    </ol>
   </div>
 </section>
 
 <!-- PRICING -->
-<section class="alt" id="pricing" data-screen-label="04 Pricing">
+<section id="pricing" data-screen-label="05 Pricing">
   <div class="wrap">
-    <div style="text-align:center;">
-      <div class="section-eyebrow">Тарифы</div>
-      <h2 class="headline center">Просто. Честно. <br/>Один план.</h2>
-      <p class="section-sub center">7 дней бесплатно, без карты. Всё включено, без доплат. Оплата помесячно — без автосписаний.</p>
-    </div>
-
-    <div class="price-grid">
-      <div class="price featured">
-        <div class="price-name">WattsonBot</div>
-        <div class="price-amt">500<span style="color:#a1a1a6;"> Stars / месяц</span></div>
+    <h2 class="headline">Просто. Честно. Один план.</h2>
+    <p class="section-sub">7 дней бесплатно, без карты. Всё включено, без доплат. Оплата помесячно, без автосписаний.</p>
+    <div class="price card">
+      <div>
+        <div class="price-amt">500 <span>Stars / месяц</span></div>
         <p class="price-desc">Одна Tesla под полным контролем. Всё, что когда-либо понадобится.</p>
         <p class="price-limits">В американском App Store 500 Stars стоят около $10 (декабрь 2026), вне магазинов приложений обычно дешевле. Точную цену при покупке показывает Telegram или магазин приложений.</p>
-        <ul class="price-list">
-          <li>Уведомления о зарядке в реальном времени</li>
-          <li>Предупреждения об уровне заряда</li>
-          <li>Уведомления о давлении в шинах (TPMS)</li>
-          <li>Сводки по поездкам</li>
-          <li>Статистика и история по запросу</li>
-          <li>Команды Telegram с гибкой настройкой</li>
-          <li>Дашборд Mini App и отчёты о поездках</li>
-          <li>Здоровье батареи</li>
-        </ul>
+        <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-primary" data-cta="pricing">Начать бесплатно</a>
         <p class="price-limits">Перед началом: 16+; не для жителей ЕС, ЕЭЗ, Великобритании и Швейцарии; аккаунты Tesla китайского региона не поддерживаются; часть старых Model S и X не может передавать данные.</p>
-        <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-light" data-cta="pricing">Начать бесплатно</a>
       </div>
+      <ul class="price-list">
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Уведомления о зарядке в реальном времени</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Предупреждения об уровне заряда</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Уведомления о давлении в шинах (TPMS)</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Сводки по поездкам</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Статистика и история по запросу</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Команды Telegram с гибкой настройкой</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Дашборд Mini App и отчёты о поездках</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Здоровье батареи</li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" data-screen-label="05 FAQ">
+<section id="faq" data-screen-label="06 FAQ">
   <div class="wrap">
-    <div style="text-align:center;">
-      <div class="section-eyebrow">Вопросы и ответы</div>
-      <h2 class="headline center">Отвечаем<br/>на вопросы.</h2>
-    </div>
+    <h2 class="headline">Отвечаем на вопросы.</h2>
     <div class="faq-list">
       <details class="faq-item">
         <summary>Какой телеграм-бот лучше всего подходит для мониторинга Tesla?</summary>
@@ -556,13 +384,18 @@
 </section>
 
 <!-- FINAL CTA -->
-<section data-screen-label="06 CTA" style="padding: 160px 22px; text-align:center;">
-  <h2 class="headline center" style="margin-bottom:30px;">Подключите. Уходите. <br/>А мы присмотрим.</h2>
-  <div class="cta-row">
-    <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-primary" data-cta="final_cta">Открыть в Telegram</a>
-    <a href="../ru/docs.html" class="btn btn-link">Читать документацию</a>
+<section data-screen-label="07 CTA">
+  <div class="wrap">
+    <div class="final card">
+      <h2>Подключите. Уходите. А мы присмотрим.</h2>
+      <div class="cta-row">
+        <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-primary" data-cta="final_cta">Начать в Telegram</a>
+        <a href="../ru/docs.html" class="btn btn-quiet">Документация</a>
+      </div>
+    </div>
   </div>
 </section>
+
 </main>
 
 <!-- FOOTER -->
@@ -619,6 +452,7 @@
       f.addEventListener('load', function () { f.focus(); }, { once: true });
       box.replaceChildren(f);
       box.classList.add('live');
+      box.parentNode.classList.add('open');
     });
   })();
 </script>
@@ -627,7 +461,7 @@
   (function () {
     var bar = document.querySelector('.sticky-cta');
     var heroCta = document.querySelector('.hero .cta-row');
-    var endCta = document.querySelector('[data-screen-label="06 CTA"]');
+    var endCta = document.querySelector('[data-screen-label="07 CTA"]');
     if (!bar || !heroCta || !('IntersectionObserver' in window)) return;
     var heroOut = false, endIn = false;
     function sync() {

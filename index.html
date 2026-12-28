@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="theme-color" content="#f6f8fa">
+<meta name="theme-color" content="#0a1020">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -161,8 +161,8 @@
 }
 </script>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.v1.css?v=2">
-<link rel="stylesheet" href="/assets/site.v1.css?v=6">
+<link rel="stylesheet" href="/assets/tokens.v2.css">
+<link rel="stylesheet" href="/assets/site.v2.css">
 
 </head>
 <body>
@@ -190,212 +190,106 @@
         <span aria-hidden="true">·</span>
         <a id="lang-ru" href="/ru/" hreflang="ru">RU</a>
       </div>
-      <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-link" style="font-size:13px;" data-cta="nav">Open in Telegram</a>
+      <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-quiet btn-small" data-cta="nav">Open in Telegram</a>
     </div>
   </div>
 </nav>
 
 <main id="main">
+
 <!-- HERO -->
 <header class="hero" data-screen-label="01 Hero">
-  <h1 class="display"><span class="eyebrow">Tesla Monitoring Bot for Telegram</span> Your Tesla. <br/>Always in your pocket.</h1>
-  <p class="lede">Real-time alerts for charging, battery, tire pressure and drive events. Delivered to Telegram, the moment they happen.</p>
-  <div class="cta-row">
-    <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" data-cta="hero">Start free trial in Telegram</a>
-    <a href="#how" class="btn btn-link">Learn how it works</a>
-  </div>
-  <p class="hero-note">7-day free trial · no card needed · then 500 Telegram Stars a month</p>
-  <ul class="hero-trust">
-    <li>Sign-in on Tesla's own page</li>
-    <li>No password shared</li>
-    <li>Revoke any time</li>
-  </ul>
-  <p class="limits-note">Ages 16+ · not for residents of the EU, EEA, UK or Switzerland · <a href="#limits">full list</a></p>
-
-  <div class="hero-stage">
-    <div class="stage-bg">
-      <div class="stage-tesla">
-        <div class="car-card">
-          <div class="car-card-head">
-            <div>
-              <div class="car-card-name">Model 3 Performance</div>
-              <div class="car-card-sub">Home · Garage</div>
-            </div>
-            <div class="car-card-status">Charging</div>
-          </div>
-          <div class="car-card-big">62<sup>%</sup></div>
-          <div class="car-card-big-sub">290 km est. · 80% in 38 min</div>
-          <div class="car-card-bar"><span></span></div>
-          <div class="car-card-row">
-            <div><span class="k">Rate</span><span class="v">11 kW</span></div>
-            <div><span class="k">Cabin</span><span class="v">21°C</span></div>
-            <div><span class="k">Limit</span><span class="v">80%</span></div>
-          </div>
-        </div>
+  <div class="hero-in">
+    <div>
+      <h1 class="display"><span class="eyebrow">Tesla Monitoring Bot for Telegram</span> Your Tesla. <br/>Always in your pocket.</h1>
+      <p class="lede">Real-time alerts for charging, battery, tire pressure and drive events. Delivered to Telegram, the moment they happen.</p>
+      <div class="cta-row">
+        <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" data-cta="hero">Start free trial in Telegram</a>
+        <a href="#how" class="btn btn-quiet">Learn how it works</a>
       </div>
-
-      <div class="phone-card">
-        <div class="phone-head">
-          <div class="phone-avatar" aria-hidden="true">⚡</div>
-          <div>
-            <div class="phone-name">WattsonBot</div>
-            <div class="phone-sub">Sample alerts</div>
-          </div>
-        </div>
-        <div class="phone-msg"><span class="t">22:14</span>🔌 <b>Charging started!</b>
-Battery: 47% → 80% · 11 kW · ~1 h 20 min</div>
-        <div class="phone-msg"><span class="t">23:36</span>✅ <b>Charging complete!</b>
-Battery: 80%
-⚡ Added: 31.2 kWh
-⏱ Duration: 1 h 22 min
-💰 Cost: $4.68</div>
-        <div class="phone-msg"><span class="t">07:52</span>🚗 <b>Trip started!</b>
-Battery: 78% · 320 km range</div>
-        <div class="phone-msg"><span class="t">08:10</span>⚠️ Low tire pressure (front-left): 2.1 bar!</div>
-      </div>
+      <p class="hero-note">7-day free trial · no card needed · then 500 Telegram Stars a month</p>
+      <ul class="hero-trust">
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Sign-in on Tesla's own page, no password shared</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Read-only: no commands to the car</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Works in Telegram on iOS, Android, Mac, Windows and the web</li>
+      </ul>
+      <p class="limits-note">Ages 16+ · not for residents of the EU, EEA, UK or Switzerland · <a href="#limits">full list</a></p>
     </div>
+    <figure class="stage">
+      <div class="phone"><img src="/assets/miniapp/en-car.v2.webp" width="624" height="1350" fetchpriority="high" alt="WattsonBot Mini App, Car tab: Tesla charge level, real range, lock, cabin temperature and location"></div>
+      <div class="chat" role="group" aria-label="Sample alerts in the chat">
+        <div class="msg card"><time>21:12</time>🔌 <b>Charging started!</b>
+Battery: 42% → 80%</div>
+        <div class="msg card"><time>01:12</time>✅ <b>Charging complete!</b>
+Battery: 80%
+⚡ Added: 28.4 kWh
+💰 Cost: $5.11</div>
+        <div class="msg card"><time>17:31</time>🚗 <b>Trip started!</b>
+Battery: 78% · 358 km range</div>
+        <div class="msg card"><time>17:54</time>⚠️ Low tire pressure (front-left): 2.1 bar!</div>
+      </div>
+      <figcaption>The app and the alerts, with sample data.</figcaption>
+    </figure>
   </div>
 </header>
 
-<!-- BIG TILES -->
-<section id="features" data-screen-label="02 Features">
+<!-- MINI APP -->
+<section id="miniapp" data-screen-label="02 Mini App">
   <div class="wrap">
-    <div class="section-eyebrow">Features</div>
-    <h2 class="headline">Everything you need. <br/><span style="color:var(--ink-mute)">Nothing you don't.</span></h2>
-
-    <div class="tile-grid">
-      <!-- Big charging tile -->
-      <div class="tile dark col-7">
-        <div class="tile-top">
-          <div class="tile-meta">Charging</div>
-          <h3 class="tile-title">Know the moment current flows.</h3>
-          <p class="tile-body">Plug in, walk away. WattsonBot pings you when charging starts, stops, or hits your target — anywhere in the world.</p>
-        </div>
-        <div class="tile-art">
-          <div class="art-bolt">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M13 2L4.5 14h6L9 22l9.5-12h-6L13 2z" fill="#38bdf8"/>
-            </svg>
-          </div>
-        </div>
+    <h2 class="headline">Your car, as a live dashboard.</h2>
+    <p class="section-sub">Open the Mini App from the bot with one tap. No extra app, no extra login.</p>
+    <div class="shots" tabindex="0" role="group" aria-label="Your car, as a live dashboard.">
+      <div class="shot">
+        <div class="phone"><img src="/assets/miniapp/en-trip.v2.webp" width="624" height="1350" loading="lazy" alt="WattsonBot Mini App: a Tesla trip on the map with speed chart, consumption and energy used"></div>
+        <h3>Trips</h3><p>The route in the colours of speed, energy used and energy gained back, with charts of speed, power and heat.</p>
       </div>
-
-      <!-- Battery tile -->
-      <div class="tile col-5">
-        <div class="tile-top">
-          <div class="tile-meta">Battery monitor</div>
-          <h3 class="tile-title">Never get stranded.</h3>
-          <p class="tile-body">Low-battery warnings before you're in trouble. Set your own threshold.</p>
-        </div>
-        <div class="tile-art" style="justify-content: start;">
-          <div class="art-battery">
-            <div class="art-battery-label">78%  ·  320 km</div>
-          </div>
-        </div>
+      <div class="shot">
+        <div class="phone"><img src="/assets/miniapp/en-charge.v2.webp" width="624" height="1350" loading="lazy" alt="WattsonBot Mini App: a Tesla fast charging session with cost and power curve"></div>
+        <h3>Charging</h3><p>Energy added, cost, and how the power fell as the battery filled up.</p>
       </div>
-
-      <!-- Stats tile -->
-      <div class="tile col-5">
-        <div class="tile-top">
-          <div class="tile-meta">Stats &amp; history</div>
-          <h3 class="tile-title">A log of every kWh.</h3>
-          <p class="tile-body">Query range, temperature, charging history. On demand, in plain chat.</p>
-        </div>
-        <div class="tile-art">
-          <div class="art-chart">
-            <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
-              <defs>
-                <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#0284c7" stop-opacity="0.3"/>
-                  <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
-                </linearGradient>
-              </defs>
-              <path d="M0,180 L40,160 L80,170 L120,120 L160,140 L200,90 L240,110 L280,60 L320,80 L360,40 L400,55 L400,240 L0,240 Z" fill="url(#g1)"/>
-              <path d="M0,180 L40,160 L80,170 L120,120 L160,140 L200,90 L240,110 L280,60 L320,80 L360,40 L400,55" fill="none" stroke="#0284c7" stroke-width="2.5"/>
-            </svg>
-          </div>
-        </div>
+      <div class="shot">
+        <div class="phone"><img src="/assets/miniapp/en-battery.v2.webp" width="624" height="1350" loading="lazy" alt="WattsonBot Mini App: Tesla battery charge, range, capacity and health"></div>
+        <h3>Battery</h3><p>Capacity now against the new pack, and how it changes from month to month.</p>
       </div>
-
-      <!-- TPMS / Drive / Alerts -->
-      <div class="tile col-7" style="background: var(--bg-dark); color: #f5f5f7;">
-        <div class="tile-top">
-          <div class="tile-meta" style="color:#a1a1a6;">Drive events</div>
-          <h3 class="tile-title">Every trip, summarised.</h3>
-          <p class="tile-body" style="color:#a1a1a6;">Start and end notifications with location, distance and energy used — a quiet ledger of your travel.</p>
-        </div>
-        <div class="tile-art">
-          <svg viewBox="0 0 600 200" style="width:100%; height: 180px;" aria-hidden="true">
-            <path d="M40,160 Q200,40 300,100 T560,80" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
-            <circle cx="40" cy="160" r="6" fill="#38bdf8"/>
-            <circle cx="560" cy="80" r="6" fill="#38bdf8"/>
-            <text x="56" y="180" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">HOME</text>
-            <text x="500" y="68" fill="#86868b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.1em">SUPERCHARGER</text>
-          </svg>
-        </div>
+      <div class="shot">
+        <div class="phone"><img src="/assets/miniapp/en-drive.v2.webp" width="624" height="1350" loading="lazy" alt="WattsonBot Mini App: live speed, power dial and map while a Tesla is driving"></div>
+        <h3>Driving</h3><p>Speed, power and the map, live while you drive.</p>
       </div>
     </div>
+    <p class="shots-note">Real app screens with sample data. Map © OpenStreetMap contributors.</p>
+  </div>
+</section>
 
-    <!-- Everything else in one compact block -->
-    <div class="fc-head">
-      <div class="section-eyebrow">New</div>
-      <h2 class="fc-h2">More than alerts.</h2>
-      <p class="section-sub">Mini App, battery health and reports — all inside the same chat.</p>
-    </div>
-    <ul class="fc-grid">
-      <li class="fc">
-        <span class="fc-tag">TPMS</span>
-        <h3 class="fc-title">Tire pressure alerts</h3>
-        <p class="fc-body">Instant warnings when a tire drops out of range. Stop before you're driving on a flat.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">CONTROL</span>
-        <h3 class="fc-title">Configurable, per-channel</h3>
-        <p class="fc-body">Toggle each alert type directly from Telegram commands. No app to install. No menu to dig through.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">SECURE</span>
-        <h3 class="fc-title">Log in with Tesla</h3>
-        <p class="fc-body">Sign-in happens on Tesla's own page. No password shared, no commands to the car — read-only data access you can revoke in your Tesla account at any time.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">MINI APP</span>
-        <h3 class="fc-title">Live dashboard in Telegram</h3>
-        <p class="fc-body">Trips, charges, trends and a live “Now” tab in one Mini App. Switch between Today, Week and Month.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">BATTERY HEALTH</span>
-        <h3 class="fc-title">Battery health, tracked</h3>
-        <p class="fc-body">Usable capacity and state of health against factory spec, with a monthly trend in /stats and the Mini App.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">CHARGE CALC</span>
-        <h3 class="fc-title">How long to charge?</h3>
-        <p class="fc-body">/calc 32 80 tells you the time and cost to go from 32% to 80%, based on your own charging history.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">REPORTS</span>
-        <h3 class="fc-title">Trip and 30-day reports</h3>
-        <p class="fc-body">A shareable report for any drive, plus a 30-day summary with day-by-day comparison. One tap from the trip card.</p>
-      </li>
-      <li class="fc">
-        <span class="fc-tag">CAR MESSAGES</span>
-        <h3 class="fc-title">Messages from the car</h3>
-        <p class="fc-body">Warnings and notices the car shows on its own screen arrive in Telegram too, so you see them without opening the Tesla app.</p>
-      </li>
+<!-- FEATURES -->
+<section id="features" data-screen-label="03 Features">
+  <div class="wrap">
+    <h2 class="headline">Everything you need. <br/>Nothing you don't.</h2>
+    <ul class="rows">
+      <li><span class="ico c-green"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5.5 13.5H11L10 21l8-11h-5.5z"/></svg></span><div><h3>Charging</h3><p>WattsonBot pings you when charging starts, stops, or hits your target, anywhere in the world.</p></div></li>
+      <li><span class="ico c-green"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="17" height="10" rx="2.4"/><path d="M21.5 10.5v3M6 10v4M9.5 10v4"/></svg></span><div><h3>Low battery</h3><p>Low-battery warnings before you're in trouble. Set your own threshold.</p></div></li>
+      <li><span class="ico c-blue"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.2" cy="18" r="2.3"/><circle cx="17.8" cy="6" r="2.3"/><path d="M6.2 15.7C6.2 10.6 17.8 13.4 17.8 8.3"/></svg></span><div><h3>Every trip, summarised</h3><p>Start and end notifications with location, distance and energy used.</p></div></li>
+      <li><span class="ico c-yellow"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="3.4"/></svg></span><div><h3>Tire pressure alerts</h3><p>Instant warnings when a tire drops out of range. Stop before you're driving on a flat.</p></div></li>
+      <li><span class="ico c-yellow"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5 2.8 20h18.4z"/><path d="M12 10v4.5M12 17.2v.1"/></svg></span><div><h3>Messages from the car</h3><p>Warnings the car shows on its own screen arrive in Telegram too.</p></div></li>
+      <li><span class="ico c-blue"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3S3.2 15.2 3.2 9.2A4.7 4.7 0 0 1 12 6.9a4.7 4.7 0 0 1 8.8 2.3c0 6-8.8 11.1-8.8 11.1z"/><path d="M6.5 11.8h2.6l1.4-2.5 2.2 4.7 1.4-2.2h3.4"/></svg></span><div><h3>Battery health, tracked</h3><p>Usable capacity and state of health against factory spec, with a monthly trend.</p></div></li>
+      <li><span class="ico"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 7v5.3l3.3 2"/></svg></span><div><h3>How long to charge?</h3><p>/calc 32 80 tells you the time and cost to go from 32% to 80%, based on your own charging history.</p></div></li>
+      <li><span class="ico"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="m7.5 14.5 3.5-4 3 2.5 5-6"/></svg></span><div><h3>Trip and 30-day reports</h3><p>A shareable report for any drive, plus a 30-day summary with day-by-day comparison.</p></div></li>
+      <li><span class="ico"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.4"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg></span><div><h3>A log of every kWh</h3><p>Range, temperature and charging history on demand, in plain chat.</p></div></li>
+      <li><span class="ico"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/></svg></span><div><h3>Alerts you choose</h3><p>Toggle each alert type directly from Telegram.</p></div></li>
     </ul>
   </div>
 </section>
 
-<!-- ROUTE REPLAY TEASER -->
+<!-- ROUTE REPLAY -->
 <section id="replay">
-  <div class="wrap" style="text-align:center;">
-    <div class="section-eyebrow">Trip route replay</div>
-    <h2 class="headline center">See where the range went.</h2>
-    <p class="section-sub center">Every drive comes back as a speed-coloured map — battery, route, and where the car plugged in. Try the interactive demo.</p>
-    <div class="replay-embed" data-src="route-replay.html?embed=1">
+  <div class="wrap replay">
+    <div>
+      <h2 class="headline">See where the range went.</h2>
+      <p class="section-sub">Every drive comes back as a speed-coloured map: battery, route, and where the car plugged in. Try the interactive demo.</p>
+      <a href="route-replay.html" class="btn btn-quiet" data-cta="route_replay_teaser">Open the replay demo</a>
+    </div>
+    <div class="replay-embed card" data-src="route-replay.html?embed=1">
       <svg viewBox="0 0 900 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Speed-coloured route map from a sample drive">
-        <rect width="900" height="420" fill="#0d1117"/>
+        <rect width="900" height="420" fill="#111b2e"/>
         <g stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" fill="none"><path d="M0,60 H900"/><path d="M0,120 H900"/><path d="M0,180 H900"/><path d="M0,240 H900"/><path d="M0,300 H900"/><path d="M0,360 H900"/><path d="M100,0 V420"/><path d="M200,0 V420"/><path d="M300,0 V420"/><path d="M400,0 V420"/><path d="M500,0 V420"/><path d="M600,0 V420"/><path d="M700,0 V420"/><path d="M800,0 V420"/></g>
         <g fill="none" stroke-width="7" stroke-linecap="round">
         <path d="M70,320 L130,300" stroke="#2ecc71"/>
@@ -411,124 +305,58 @@ Battery: 78% · 320 km range</div>
         <path d="M720,115 L790,90" stroke="#e67e22"/>
         <path d="M790,90 L850,70" stroke="#3498db"/>
         </g>
-        <circle cx="70" cy="320" r="9" fill="#2ecc71" stroke="#0d1117" stroke-width="3"/>
-        <circle cx="850" cy="70" r="9" fill="#e74c3c" stroke="#0d1117" stroke-width="3"/>
+        <circle cx="70" cy="320" r="9" fill="#2ecc71" stroke="#111b2e" stroke-width="3"/>
+        <circle cx="850" cy="70" r="9" fill="#e74c3c" stroke="#111b2e" stroke-width="3"/>
       </svg>
-      <button type="button" class="replay-open btn btn-primary">▶ Play the demo</button>
+      <button type="button" class="replay-open btn btn-primary">Play the demo</button>
     </div>
-    <a href="route-replay.html" class="btn btn-link" data-cta="route_replay_teaser">Open the replay demo</a>
-  </div>
-</section>
-
-<!-- MINI APP SHOWCASE -->
-<section class="alt" id="miniapp" data-screen-label="02b Mini App">
-  <div class="wrap">
-    <div style="text-align:center;">
-      <div class="section-eyebrow">Mini App</div>
-      <h2 class="headline center">Your car, as a live dashboard.</h2>
-      <p class="section-sub center">Open it from the bot with one tap. 4 tabs, no extra app, no extra login.</p>
-    </div>
-    <div class="mini-grid">
-      <div class="mini-item">
-        <div class="mini-phone"><img src="/assets/miniapp/en-car.webp" width="640" height="1030" loading="lazy" alt="WattsonBot Mini App, Car tab: Tesla charge level, range and battery readings"></div>
-        <div class="mini-cap"><h3>Car</h3><p>Charge level, real range and battery readings, live while you drive or charge.</p></div>
-      </div>
-      <div class="mini-item">
-        <div class="mini-phone"><img src="/assets/miniapp/en-trips.webp" width="640" height="1030" loading="lazy" alt="WattsonBot Mini App, Trips tab: list of Tesla drives with distance and energy used"></div>
-        <div class="mini-cap"><h3>Trips</h3><p>Every trip with distance and energy. Switch between Today, Week and Month.</p></div>
-      </div>
-      <div class="mini-item">
-        <div class="mini-phone"><img src="/assets/miniapp/en-charging.webp" width="640" height="1030" loading="lazy" alt="WattsonBot Mini App, Charging tab: Tesla charging sessions with energy added and power"></div>
-        <div class="mini-cap"><h3>Charging</h3><p>Charging sessions with energy added and power, by day, week or month.</p></div>
-      </div>
-      <div class="mini-item">
-        <div class="mini-phone"><img src="/assets/miniapp/en-battery.webp" width="640" height="1030" loading="lazy" alt="WattsonBot Mini App, Battery tab: Tesla battery and consumption trends"></div>
-        <div class="mini-cap"><h3>Battery</h3><p>Distance, consumption, charging and battery trends over 7 days, 30 days or all time.</p></div>
-      </div>
-    </div>
-    <p class="mini-note">Real app screens with sample data.</p>
-  </div>
-</section>
-
-<!-- STATEMENT -->
-<section class="statement">
-  <h2>Watch your car. <em>From anywhere.</em></h2>
-  <p class="section-sub center">No new app. No new account. The chat you already use, doing one more useful thing.</p>
-  <div class="ticker">
-    <span>iOS</span>
-    <span>Android</span>
-    <span>Web</span>
-    <span>macOS</span>
-    <span>Telegram Desktop</span>
   </div>
 </section>
 
 <!-- HOW IT WORKS -->
-<section class="dark" id="how" data-screen-label="03 How it works">
+<section id="how" data-screen-label="04 How it works">
   <div class="wrap">
-    <div class="section-eyebrow" style="color:#a1a1a6;">Setup</div>
-    <h2 class="headline">Up and running. <br/><span style="color:#86868b;">In a few steps.</span></h2>
-
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">STEP 01</div>
-        <div class="step-title">Open the bot</div>
-        <p class="step-body">Find @WattsonEVBot on Telegram and press Start.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">STEP 02</div>
-        <div class="step-title">Connect your Tesla</div>
-        <div class="step-body"><ol class="step-list"><li>Tap Connect Tesla in the bot and open the page.</li><li>Choose your account region, accept the Terms and Privacy Policy (two boxes) and tap Log in with Tesla. This also creates your Wattson account.</li><li>Allow access to vehicle data and location, return to the bot and pick your car.</li><li>If asked: add the Wattson key in the Tesla app, and turn on data sharing under Safety in the car.</li></ol>Wattson never asks for permission to send commands, with or without the key.</div>
-        <a class="btn-link" style="font-size:14px;display:inline-block;margin-top:4px;" href="docs.html#token-faq">Not sure how? See the connection guide</a>
-      </div>
-      <div class="step">
-        <div class="step-num">STEP 03</div>
-        <div class="step-title">Free trial, then 500 Telegram Stars a month</div>
-        <p class="step-body">The 7-day trial starts when the car sends its first data. After that each month is a separate payment in Telegram Stars — no auto-renewal.</p>
-      </div>
-    </div>
+    <h2 class="headline">Up and running in a few steps.</h2>
+    <ol class="steps">
+      <li class="step"><span class="step-num" aria-hidden="true">1</span><h3>Open the bot</h3><p class="step-body">Find @WattsonEVBot on Telegram and press Start.</p></li>
+      <li class="step"><span class="step-num" aria-hidden="true">2</span><h3>Connect your Tesla</h3>
+        <div class="step-body"><ol class="step-list"><li>Tap Connect Tesla in the bot and open the page.</li><li>Choose your account region, accept the Terms and Privacy Policy (two boxes) and tap Log in with Tesla. This also creates your Wattson account.</li><li>Allow access to vehicle data and location, return to the bot and pick your car.</li><li>If asked: add the Wattson key in the Tesla app, and turn on data sharing under Safety in the car.</li></ol>Wattson never asks for permission to send commands, with or without the key.<br><a href="docs.html#token-faq">Not sure how? See the connection guide</a></div></li>
+      <li class="step"><span class="step-num" aria-hidden="true">3</span><h3>Free trial, then 500 Telegram Stars a month</h3><p class="step-body">The 7-day trial starts when the car sends its first data. After that each month is a separate payment in Telegram Stars — no auto-renewal.</p></li>
+    </ol>
   </div>
 </section>
 
 <!-- PRICING -->
-<section class="alt" id="pricing" data-screen-label="04 Pricing">
+<section id="pricing" data-screen-label="05 Pricing">
   <div class="wrap">
-    <div style="text-align:center;">
-      <div class="section-eyebrow">Pricing</div>
-      <h2 class="headline center">Simple. Honest. <br/>One plan.</h2>
-      <p class="section-sub center">7-day free trial, no card needed. Everything included, no add-ons. You pay month by month — no auto-renewal.</p>
-    </div>
-
-    <div class="price-grid">
-      <div class="price featured">
-        <div class="price-name">WattsonBot</div>
-        <div class="price-amt">500<span style="color:#a1a1a6;"> Stars / month</span></div>
+    <h2 class="headline">Simple. Honest. One plan.</h2>
+    <p class="section-sub">7-day free trial, no card needed. Everything included, no add-ons. You pay month by month, with no auto-renewal.</p>
+    <div class="price card">
+      <div>
+        <div class="price-amt">500 <span>Stars / month</span></div>
         <p class="price-desc">One Tesla, fully monitored. Everything you'll ever need.</p>
         <p class="price-limits">500 Stars cost about $10 in the US App Store (December 2026) and are usually cheaper outside the app stores. Telegram or the app store shows the exact price when you buy them.</p>
-        <ul class="price-list">
-          <li>Real-time charging alerts</li>
-          <li>Battery &amp; range warnings</li>
-          <li>Tire pressure (TPMS) alerts</li>
-          <li>Drive event summaries</li>
-          <li>Stats &amp; history on demand</li>
-          <li>Configurable Telegram commands</li>
-          <li>Live Mini App dashboard &amp; trip reports</li>
-          <li>Battery health</li>
-        </ul>
+        <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" data-cta="pricing">Start free trial</a>
         <p class="price-limits">Before you start: ages 16+; not for residents of the EU, EEA, UK or Switzerland; China-region Tesla accounts are not supported; some older Model S and X cannot send data.</p>
-        <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-light" data-cta="pricing">Start free trial</a>
       </div>
+      <ul class="price-list">
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Real-time charging alerts</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Battery &amp; range warnings</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Tire pressure (TPMS) alerts</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Drive event summaries</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Stats &amp; history on demand</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Configurable Telegram commands</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Live Mini App dashboard &amp; trip reports</li>
+        <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Battery health</li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" data-screen-label="05 FAQ">
+<section id="faq" data-screen-label="06 FAQ">
   <div class="wrap">
-    <div style="text-align:center;">
-      <div class="section-eyebrow">FAQ</div>
-      <h2 class="headline center">Questions, <br/>answered.</h2>
-    </div>
+    <h2 class="headline">Questions, answered.</h2>
     <div class="faq-list">
       <details class="faq-item">
         <summary>What is the best Telegram bot for Tesla monitoring?</summary>
@@ -571,13 +399,18 @@ Battery: 78% · 320 km range</div>
 </section>
 
 <!-- FINAL CTA -->
-<section data-screen-label="06 CTA" style="padding: 160px 22px; text-align:center;">
-  <h2 class="headline center" style="margin-bottom:30px;">Plug in. Walk away. <br/>We'll keep an eye on it.</h2>
-  <div class="cta-row">
-    <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" data-cta="final_cta">Start in Telegram</a>
-    <a href="docs.html" class="btn btn-link">Read the docs</a>
+<section data-screen-label="07 CTA">
+  <div class="wrap">
+    <div class="final card">
+      <h2>Plug in. Walk away. We'll keep an eye on it.</h2>
+      <div class="cta-row">
+        <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" data-cta="final_cta">Start in Telegram</a>
+        <a href="docs.html" class="btn btn-quiet">Read the docs</a>
+      </div>
+    </div>
   </div>
 </section>
+
 </main>
 
 <!-- FOOTER -->
@@ -638,6 +471,7 @@ Battery: 78% · 320 km range</div>
       f.addEventListener('load', function () { f.focus(); }, { once: true });
       box.replaceChildren(f);
       box.classList.add('live');
+      box.parentNode.classList.add('open');
     });
   })();
 </script>
@@ -646,7 +480,7 @@ Battery: 78% · 320 km range</div>
   (function () {
     var bar = document.querySelector('.sticky-cta');
     var heroCta = document.querySelector('.hero .cta-row');
-    var endCta = document.querySelector('[data-screen-label="06 CTA"]');
+    var endCta = document.querySelector('[data-screen-label="07 CTA"]');
     if (!bar || !heroCta || !('IntersectionObserver' in window)) return;
     var heroOut = false, endIn = false;
     function sync() {
