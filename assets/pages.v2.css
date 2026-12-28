@@ -81,6 +81,11 @@ footer { margin-top: 80px; padding: 56px 24px 32px; background: none; border-top
   .nav-inner { padding: 0 18px; }
   .anchor-nav-inner { padding: 0 4px; }
   .cmd-table td, .cmd-table td:first-child, .cmp-table td { font-size: 15px; }
+  .foot-top a[href^="mailto:"] { font-size: 13px; letter-spacing: -.02em; }
+  .cmp-table:not(.cmp-hosted) { min-width: 0; table-layout: fixed; }
+  .cmp-table:not(.cmp-hosted) th:first-child, .cmp-table:not(.cmp-hosted) td:first-child { width: 29%; }
+  .cmp-table:not(.cmp-hosted) th, .cmp-table:not(.cmp-hosted) td { padding: 12px 10px 12px 0; font-size: 14px; overflow-wrap: break-word; hyphens: auto; }
+  .cmp-table:not(.cmp-hosted) td:first-child { font-size: 13px; padding-right: 6px; letter-spacing: -.01em; }
   footer { padding: 44px 18px 32px; }
 }
 @media (max-width: 480px) { .cta-row .btn { width: 100%; } }
