@@ -25,7 +25,7 @@
 ```
 1. Open @WattsonEVBot and press /start
 2. Choose a plan — or start with a free 48-hour trial
-3. Pay with ⭐ Telegram Stars or 💎 USDT (via @CryptoBot)
+3. Pay with ⭐ Telegram Stars
 4. Tap "Log in with Tesla" and approve read-only access on Tesla's own page
 5. Receive real-time alerts and use /status, /battery, /location and more
 ```
@@ -36,16 +36,14 @@ The car sends its data through Tesla's official **Fleet Telemetry**. It is kept 
 
 ## Pricing
 
-| Plan | Price | Stars | USDT | Vehicles |
-|------|-------|-------|------|----------|
-| **Solo** | $5/mo | ⭐ 500 XTR | 💎 5 USDT | 1 car |
-| **Fleet** | $20/mo | ⭐ 2000 XTR | 💎 20 USDT | up to 5 cars |
+| Plan | Price | Vehicles |
+|------|-------|----------|
+| **WattsonBot** | ⭐ 500 Telegram Stars a month | 1 car |
 
-🎁 **Free 48-hour trial** available — no payment required upfront.
+🎁 **Free 7-day trial** — no payment required upfront. There is no auto-renewal: each month is a separate payment.
 
 ### Payment methods
 - **Telegram Stars** — pay directly inside Telegram, no external accounts
-- **USDT via [@CryptoBot](https://t.me/CryptoBot)** — pay with crypto on TON network
 
 ---
 
