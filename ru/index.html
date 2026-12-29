@@ -187,12 +187,12 @@
   <div class="hero-in">
     <div>
       <h1 class="display"><span class="eyebrow">Бот мониторинга Tesla в Telegram</span> Ваша Tesla. <br/>Всегда под рукой.</h1>
-      <p class="lede">Мгновенные уведомления о зарядке, батарее, давлении в шинах и поездках. Прямо в Telegram, в момент события.</p>
+      <p class="lede">Приложение Tesla управляет машиной и показывает её сейчас. WattsonBot хранит историю: маршрут и расход каждой поездки, стоимость зарядок, износ батареи. И сразу пишет в Telegram, если что-то случилось.</p>
       <div class="cta-row">
         <a href="https://t.me/WattsonEVBot?start=lp_home_ru" class="btn btn-primary" data-cta="hero">Начать бесплатно в Telegram</a>
         <a href="#how" class="btn btn-quiet">Как это работает</a>
       </div>
-      <p class="hero-note">7 дней бесплатно · без карты · затем 500 Telegram Stars в месяц</p>
+      <p class="hero-note">7 дней бесплатно · без карты · затем 500 Telegram Stars в месяц, около $10 в App Store США</p>
       <ul class="hero-trust">
         <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Вход на странице Tesla, пароль не передаётся</li>
         <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Только чтение: команд машине нет, доступ можно отозвать в любой момент</li>
@@ -270,7 +270,6 @@
     <div>
       <h2 class="headline">Видно, куда ушёл запас хода.</h2>
       <p class="section-sub">Каждая поездка возвращается картой в цветах скорости: заряд, маршрут и где машина встала на зарядку. Попробуйте интерактивное демо.</p>
-      <a href="route-replay.html" class="btn btn-quiet" data-cta="route_replay_teaser">Открыть демо</a>
     </div>
     <div class="replay-embed card" data-src="route-replay.html?embed=1">
       <svg viewBox="0 0 900 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Маршрут поездки в цветах скорости, пример">
@@ -293,7 +292,7 @@
         <circle cx="70" cy="320" r="9" fill="#2ecc71" stroke="#111b2e" stroke-width="3"/>
         <circle cx="850" cy="70" r="9" fill="#e74c3c" stroke="#111b2e" stroke-width="3"/>
       </svg>
-      <button type="button" class="replay-open btn btn-primary">Запустить демо</button>
+      <a href="route-replay.html" class="replay-open btn btn-primary" data-cta="route_replay_teaser">Запустить демо</a>
     </div>
   </div>
 </section>
@@ -444,7 +443,8 @@
   (function () {
     var box = document.querySelector('.replay-embed');
     if (!box) return;
-    box.querySelector('.replay-open').addEventListener('click', function () {
+    box.querySelector('.replay-open').addEventListener('click', function (e) {
+      e.preventDefault();
       var f = document.createElement('iframe');
       f.src = box.getAttribute('data-src');
       f.title = 'Демо: воспроизведение маршрута поездки';
