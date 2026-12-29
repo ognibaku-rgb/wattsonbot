@@ -202,12 +202,12 @@
   <div class="hero-in">
     <div>
       <h1 class="display"><span class="eyebrow">Tesla Monitoring Bot for Telegram</span> Your Tesla. <br/>Always in your pocket.</h1>
-      <p class="lede">Real-time alerts for charging, battery, tire pressure and drive events. Delivered to Telegram, the moment they happen.</p>
+      <p class="lede">The Tesla app controls the car and shows it right now. WattsonBot keeps the history: the route and energy use of every trip, what each charge cost, how the battery ages. And it messages you in Telegram when something happens.</p>
       <div class="cta-row">
         <a href="https://t.me/WattsonEVBot?start=lp_home" class="btn btn-primary" data-cta="hero">Start free trial in Telegram</a>
         <a href="#how" class="btn btn-quiet">Learn how it works</a>
       </div>
-      <p class="hero-note">7-day free trial · no card needed · then 500 Telegram Stars a month</p>
+      <p class="hero-note">7-day free trial · no card needed · then 500 Telegram Stars a month, about $10 in the US App Store</p>
       <ul class="hero-trust">
         <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Sign-in on Tesla's own page, no password shared</li>
         <li><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Read-only: no commands to the car, revoke access any time</li>
@@ -285,7 +285,6 @@ Battery: 78% · 358 km range</div>
     <div>
       <h2 class="headline">See where the range went.</h2>
       <p class="section-sub">Every drive comes back as a speed-coloured map: battery, route, and where the car plugged in. Try the interactive demo.</p>
-      <a href="route-replay.html" class="btn btn-quiet" data-cta="route_replay_teaser">Open the replay demo</a>
     </div>
     <div class="replay-embed card" data-src="route-replay.html?embed=1">
       <svg viewBox="0 0 900 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Speed-coloured route map from a sample drive">
@@ -308,7 +307,7 @@ Battery: 78% · 358 km range</div>
         <circle cx="70" cy="320" r="9" fill="#2ecc71" stroke="#111b2e" stroke-width="3"/>
         <circle cx="850" cy="70" r="9" fill="#e74c3c" stroke="#111b2e" stroke-width="3"/>
       </svg>
-      <button type="button" class="replay-open btn btn-primary">Play the demo</button>
+      <a href="route-replay.html" class="replay-open btn btn-primary" data-cta="route_replay_teaser">Play the demo</a>
     </div>
   </div>
 </section>
@@ -463,7 +462,8 @@ Battery: 78% · 358 km range</div>
   (function () {
     var box = document.querySelector('.replay-embed');
     if (!box) return;
-    box.querySelector('.replay-open').addEventListener('click', function () {
+    box.querySelector('.replay-open').addEventListener('click', function (e) {
+      e.preventDefault();
       var f = document.createElement('iframe');
       f.src = box.getAttribute('data-src');
       f.title = 'Trip route replay demo';
